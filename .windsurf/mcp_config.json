@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bible-paraphraser": {
+      "command": "python3",
+      "args": ["/projetos/biblia-parafraseada/scripts/mcp_server_stdio.py"],
+      "env": {
+        "PYTHONPATH": "/projetos/biblia-parafraseada/scripts"
+      }
+    }
+  }
+}
