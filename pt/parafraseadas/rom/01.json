@@ -1,511 +1,552 @@
 {
   "livro": "Romanos",
   "capitulo": 1,
-  "contexto_historico": "A carta de Paulo aos Romanos foi escrita por volta de 55-58 d.C., durante sua terceira viagem missionária, enquanto estava em Corinto. O contexto é crucial: Paulo, um judeu helenizado e fariseu convertido, dirige-se à igreja em Roma, uma comunidade mista de cristãos de origem judaica e gentia, estabelecida sem a presença física anterior do apóstolo. Havia tensões inerentes à relação entre a Lei (Judaísmo) e a Graça (Cristianismo) que precisavam ser pacificadas. Paulo desejava ir a Roma como ponto de partida para sua missão na Hispânia (Espanha) e precisava consolidar a unidade doutrinária antes de chegar. 🌍 A igreja romana era vibrante, mas provavelmente carecia de uma apresentação sistemática da sua teologia central. 🏛️",
-  "bloco_tematico": "A Universalidade da Condenação e a Necessidade da Justiça de Deus (Romanos 1:1 - 3:20) ⚖️⛓️",
+  "contexto_historico": "Escrita por Paulo provavelmente entre 55 e 57 d.C., durante sua estada em Corinto (Atos 20:2-3), antes de levar a coleta das igrejas gentílicas a Jerusalém (Romanos 15:25-28). Paulo ainda não havia visitado a comunidade cristã em Roma, formada por judeus e gentios, e abre a carta apresentando sua comissão apostólica, o tema central do evangelho e o diagnóstico moral da humanidade que rejeita o conhecimento de Deus.",
+  "bloco_tematico": "Saudação, tema do evangelho e a condição humana diante de Deus",
   "versiculos": {
     "1": {
-      "parafrase": "Eu, Paulo, servo dedicado de Jesus Cristo, chamado por um propósito divino para ser apóstolo, fui separado para proclamar a grande notícia do Evangelho, aquela que Deus já havia prometido através de seus profetas nas Sagradas Escrituras antigas.",
+      "parafrase": "Eu, Paulo, servidor dedicado a Jesus Cristo, convocado para atuar como apóstolo e separado exclusivamente para anunciar o evangelho de Deus,",
       "referencias": [
-        "Atos 9:15",
-        "Gálatas 1:1"
+        "Atos 13:2",
+        "Gálatas 1:15"
       ],
-      "comentario": "Paulo estabelece imediatamente sua autoridade, não por mérito próprio, mas por um chamado divino ('chamado para ser apóstolo'). O termo grego para servo é 'doulos', indicando escravidão voluntária a Cristo. O Evangelho prometido remonta ao Antigo Testamento.",
+      "comentario": "Abre uma longa frase de saudação que se estende até o versículo 7. Paulo apresenta-se com três termos de peso: servo (doulos, no sentido de servidor inteiramente pertencente a um senhor, ecoando servos de Deus no Antigo Testamento como Moisés e Davi), apóstolo (apostolos, enviado com autoridade oficial) e separado (aphorizo, posto à parte para uma missão específica, cf. Atos 13:2; Gálatas 1:15) para o evangelho (euangelion, boa notícia).",
       "temas": [
-        "Autoridade Apostólica",
-        "Chamado Divino",
-        "Propósito do Evangelho"
-      ],
-      "personagens": [
-        "Paulo"
-      ]
-    },
-    "2": {
-      "parafrase": "Essa boa notícia, este evangelho, não nasceu ontem; ela já havia sido anunciada de forma velada e parcial pelos profetas de Deus, conforme registrado nas Escrituras Sagradas há muito tempo.",
-      "referencias": [
-        "Lucas 1:70",
-        "Hebreus 1:1"
-      ],
-      "comentario": "O Evangelho não é uma invenção nova, mas o cumprimento das expectativas estabelecidas no Antigo Testamento. A palavra 'profetas' aponta para a continuidade da revelação de Deus.",
-      "temas": [
-        "Continuidade da Revelação",
-        "Antigo Testamento",
-        "Promessa"
-      ],
-      "personagens": []
-    },
-    "3": {
-      "parafrase": "Essa mensagem central trata de Seu Filho, Jesus Cristo, nosso Senhor. Sobre Ele, a linhagem humana e terrena é clara: Ele nasceu de acordo com a promessa feita à descendência do Rei Davi.",
-      "referencias": [
-        "Mateus 1:1",
-        "Lucas 1:32-33",
-        "2 Timóteo 2:8"
-      ],
-      "comentario": "Cristo é apresentado em sua dupla natureza. O aspecto humano é enfatizado: descendente de Davi ('segundo a carne'), cumprindo as promessas messiânicas sobre a realeza de Israel. 'Senhor' (Kyrios) estabelece Sua soberania.",
-      "temas": [
-        "Cristologia",
-        "Descendência Davídica",
-        "Messianismo"
-      ],
-      "personagens": [
-        "Jesus Cristo"
-      ]
-    },
-    "4": {
-      "parafrase": "Contudo, sua verdadeira identidade e poder foram revelados de forma avassaladora: Ele foi declarado Filho de Deus com tremenda autoridade, através da Sua ressurreição dentre os mortos, demonstrando Seu poder supremo sobre a morte, pelo Espírito da santidade.",
-      "referencias": [
-        "Atos 13:33",
-        "1 Pedro 1:21",
-        "Colossenses 1:18"
-      ],
-      "comentario": "O contraste com o v. 3 é crucial. O aspecto divino ('segundo o Espírito da santidade') é confirmado pela ressurreição, que não é apenas um evento histórico, mas a declaração oficial de Sua filiação divina. O Espírito Santo está envolvido na santificação e na confirmação de Sua identidade.",
-      "temas": [
-        "Ressurreição",
-        "Divindade de Cristo",
-        "Poder do Espírito Santo"
-      ],
-      "personagens": [
-        "Jesus Cristo"
-      ]
-    },
-    "5": {
-      "parafrase": "Por meio de Cristo, Deus me concedeu a graça e a missão de ser um apóstolo, com a finalidade de levar todos os povos, gentios e judeus, à obediência completa e sincera da fé, para a glória do nome d'Ele.",
-      "referencias": [
-        "Romanos 15:15",
-        "Gálatas 2:7-9"
-      ],
-      "comentario": "O propósito da missão de Paulo é claro: obter a 'obediência da fé' (hypakoē pisteōs). Não é mera crença intelectual, mas uma entrega prática da vida em submissão a Cristo. Isso é feito em nome de Cristo, para a glória de Deus.",
-      "temas": [
-        "Missão",
-        "Graça",
-        "Obediência da Fé"
+        "Chamado apostólico",
+        "Evangelho de Deus",
+        "Serviço a Cristo"
       ],
       "personagens": [
         "Paulo",
+        "Jesus Cristo",
         "Deus"
       ]
     },
-    "6": {
-      "parafrase": "E vocês, os que vivem em Roma, que foram chamados a pertencer a Cristo, também estão incluídos neste grupo privilegiado de pessoas que Deus escolheu.",
+    "2": {
+      "parafrase": "o mesmo evangelho que Deus já havia prometido no passado por meio dos seus profetas nas Sagradas Escrituras,",
       "referencias": [
-        "1 Coríntios 1:2",
-        "Atos 18:2"
+        "Lucas 24:44",
+        "Romanos 3:21"
       ],
-      "comentario": "Paulo reconhece a comunidade em Roma, um grupo provavelmente composto por judeus e gentios, como 'chamados para serem santos' (ver v. 7). Eles já pertencem a Cristo.",
+      "comentario": "Continua a frase iniciada no versículo 1. Paulo destaca que o evangelho não é uma novidade desligada da história de Israel, mas o cumprimento das promessas anunciadas pelos profetas e registradas nas Sagradas Escrituras, isto é, no Antigo Testamento.",
       "temas": [
-        "Chamado à Santidade",
-        "Igreja em Roma",
-        "Eleição"
-      ],
-      "personagens": []
-    },
-    "7": {
-      "parafrase": "Saúdo a todos vocês aí em Roma, que Deus ama profundamente e que Ele chamou para serem Dele, separados para uma vida santa. Que a paz genuína e o favor imerecido de Deus Pai e do Senhor Jesus Cristo estejam com cada um de vocês!",
-      "referencias": [
-        "1 Coríntios 1:3",
-        "Filipenses 4:7"
-      ],
-      "comentario": "A saudação (kairō) é adaptada ao contexto cristão. A menção de 'Deus Pai e Senhor Jesus Cristo' reafirma a unidade da divindade e a fonte da graça e da paz. 'Amados de Deus' (agapētois) indica um amor ativo e escolha.",
-      "temas": [
-        "Saudação Apostólica",
-        "Graça e Paz",
-        "Amor de Deus"
-      ],
-      "personagens": [
-        "Deus Pai",
-        "Senhor Jesus Cristo"
-      ]
-    },
-    "8": {
-      "parafrase": "Primeiramente, eu agradeço ao meu Deus, através de Jesus Cristo, por causa de todos vocês, pois a fé que vocês têm é falada por todo o mundo, ecoando por todos os lugares.",
-      "referencias": [
-        "1 Tessalonicenses 1:8",
-        "Filipenses 1:3"
-      ],
-      "comentario": "A fama da fé dos romanos era notória, o que é surpreendente, visto que Paulo ainda não havia visitado a cidade. A fé deles era um testemunho público de como o Evangelho estava se espalhando.",
-      "temas": [
-        "Gratidão",
-        "Fama da Fé",
-        "Testemunho"
+        "Promessas proféticas",
+        "Sagradas Escrituras",
+        "Continuidade bíblica"
       ],
       "personagens": [
         "Deus",
-        "Jesus Cristo"
+        "Profetas"
       ]
     },
-    "9": {
-      "parafrase": "Pois Deus, a quem sirvo com meu espírito no anúncio do Evangelho de Seu Filho, é minha testemunha de que não paro de orar por vocês incessantemente, sempre pedindo em minhas súplicas.",
+    "3": {
+      "parafrase": "a respeito do seu Filho, que, quanto à sua origem humana, nasceu da linhagem de Davi",
       "referencias": [
-        "Filipenses 1:8",
-        "2 Timóteo 1:3"
+        "2 Samuel 7:12-16",
+        "Isaías 11:1",
+        "Atos 13:22-23"
       ],
-      "comentario": "Paulo invoca Deus como testemunha de sua sinceridade (uma prática comum para validar um juramento). O serviço é feito 'no espírito' (pneumati), indicando dedicação total e espiritual na pregação do Evangelho.",
+      "comentario": "Prossegue a sentença iniciada no versículo 1. O conteúdo central do evangelho prometido é o Filho de Deus. A expressão 'segundo a carne' refere-se à sua origem humana e histórica como descendente do rei Davi, cumprindo a promessa feita a Davi acerca de um herdeiro real cujo trono seria estabelecido (2 Samuel 7:12-16; Isaías 11:1).",
       "temas": [
-        "Oração Fervorosa",
-        "Sinceridade",
-        "Serviço Espiritual"
+        "Filho de Deus",
+        "Descendência de Davi",
+        "Cumprimento das promessas"
+      ],
+      "personagens": [
+        "Filho de Deus",
+        "Davi"
+      ]
+    },
+    "4": {
+      "parafrase": "e foi constituído Filho de Deus com poder, conforme o espírito de santidade, mediante a ressurreição dentre os mortos — isto é, Jesus Cristo, nosso Senhor,",
+      "referencias": [
+        "Salmos 2:7",
+        "Atos 13:33",
+        "Atos 2:36"
+      ],
+      "comentario": "Continua a frase dos versículos 1 a 3, completando a identificação de Jesus Cristo. O verbo grego horizo (designado, constituído) indica que a ressurreição dentre os mortos inaugurou publicamente a condição de Jesus como Filho de Deus investido de poder (cf. Salmos 2:7; Atos 13:33). A expressão 'segundo o espírito de santidade', de feição semítica, contrasta com 'segundo a carne' (v. 3), distinguindo a esfera de sua origem humana da esfera de vida e poder inaugurada na ressurreição.",
+      "temas": [
+        "Filho de Deus",
+        "Ressurreição de Cristo",
+        "Senhorio de Jesus"
+      ],
+      "personagens": [
+        "Jesus Cristo",
+        "Deus"
+      ]
+    },
+    "5": {
+      "parafrase": "por meio de quem recebemos graça e a missão apostólica, em honra ao seu nome, a fim de conduzir pessoas de todas as nações gentílicas à obediência que nasce da fé,",
+      "referencias": [
+        "Atos 9:15",
+        "Gálatas 2:7-8",
+        "Romanos 16:26"
+      ],
+      "comentario": "Prossegue a longa frase de abertura (vv. 1–7). Paulo vincula a graça (charis) recebida ao seu ministério apostólico voltado especialmente aos gentios (Atos 9:15; Gálatas 2:7-8). A expressão 'obediência por fé' (hupakoe e pistis), retomada no fecho da carta (Romanos 16:26), mostra que a fé autêntica se expressa em resposta obediente ao evangelho.",
+      "temas": [
+        "Graça",
+        "Missão aos gentios",
+        "Obediência da fé"
+      ],
+      "personagens": [
+        "Paulo",
+        "Jesus Cristo",
+        "Gentios"
+      ]
+    },
+    "6": {
+      "parafrase": "grupo do qual vocês também fazem parte, pois foram chamados para pertencer a Jesus Cristo.",
+      "referencias": [
+        "Romanos 11:13",
+        "1 Coríntios 1:9"
+      ],
+      "comentario": "Ainda dentro da sentença iniciada no versículo 1, Paulo inclui os destinatários em Roma entre os gentios alcançados pelo evangelho (cf. Romanos 11:13), embora a comunidade também contasse com crentes judeus. A identidade dos crentes decorre do chamado para pertencer a Jesus Cristo.",
+      "temas": [
+        "Chamado cristão",
+        "Pertença a Cristo",
+        "Igreja em Roma"
+      ],
+      "personagens": [
+        "Jesus Cristo",
+        "Cristãos em Roma"
+      ]
+    },
+    "7": {
+      "parafrase": "Escrevo a todos os que estão em Roma, amados por Deus e chamados para viver como santos: que a graça e a paz vindas de Deus, nosso Pai, e do Senhor Jesus Cristo estejam com vocês.",
+      "referencias": [
+        "1 Coríntios 1:2",
+        "Números 6:24-26"
+      ],
+      "comentario": "Conclui a saudação iniciada no versículo 1. O termo 'santos' (hagios) designa todos os crentes consagrados a Deus, não uma categoria especial (1 Coríntios 1:2). A bênção combina charis (graça, adaptando a saudação grega comum) e paz (ecoando a bênção hebraica de Números 6:24-26), procedentes de Deus, o Pai, e do Senhor Jesus Cristo.",
+      "temas": [
+        "Santidade",
+        "Graça e paz",
+        "Amor de Deus"
       ],
       "personagens": [
         "Deus",
         "Jesus Cristo",
-        "Paulo"
+        "Cristãos em Roma"
       ]
     },
-    "10": {
-      "parafrase": "Meu desejo constante é que, se for da vontade de Deus, eu finalmente consiga ir até vocês. Quero muito visitar Roma para poder visitá-los pessoalmente.",
+    "8": {
+      "parafrase": "Antes de tudo, agradeço ao meu Deus, por meio de Jesus Cristo, por todos vocês, pois a notícia da fé que vocês têm já se espalhou pelo mundo inteiro.",
       "referencias": [
-        "Atos 19:21",
-        "1 Tessalonicenses 3:10"
+        "Romanos 16:19",
+        "1 Tessalonicenses 1:8"
       ],
-      "comentario": "Paulo submete seus planos de viagem à soberania divina ('se Deus quiser'). Isso demonstra humildade e dependência do plano providencial de Deus para a expansão do ministério.",
+      "comentario": "Seguindo o formato epistolar antigo, Paulo abre o corpo da carta com ação de graças dirigida a Deus por intermédio de Jesus Cristo. Como Roma era a capital do império e centro de rotas comerciais e administrativas, o testemunho de fé da comunidade local repercutia rapidamente pelas províncias (cf. Romanos 16:19).",
       "temas": [
-        "Soberania Divina",
-        "Desejo de Visitação",
-        "Planejamento Ministerial"
+        "Ação de graças",
+        "Testemunho de fé",
+        "Igreja em Roma"
       ],
       "personagens": [
         "Paulo",
-        "Deus"
+        "Deus",
+        "Jesus Cristo",
+        "Cristãos em Roma"
+      ]
+    },
+    "9": {
+      "parafrase": "Pois Deus, a quem presto serviço de todo o meu espírito anunciando o evangelho de seu Filho, é testemunha de que me lembro de vocês sem cessar",
+      "referencias": [
+        "Romanos 12:1",
+        "Filipenses 3:3",
+        "2 Timóteo 1:3"
+      ],
+      "comentario": "Inicia uma frase que se completa no versículo 10. O verbo traduzido por 'sirvo' (latreuo) refere-se originalmente ao culto e ao serviço sagrado prestado a Deus; Paulo aplica essa linguagem à proclamação do evangelho, tratando seu ministério como adoração espiritual (cf. Romanos 12:1; Filipenses 3:3). Sem conhecer pessoalmente a maioria dos romanos, invoca Deus como testemunha de sua intercessão constante.",
+      "temas": [
+        "Serviço a Deus",
+        "Oração intercessória",
+        "Evangelho"
+      ],
+      "personagens": [
+        "Paulo",
+        "Deus",
+        "Filho de Deus"
+      ]
+    },
+    "10": {
+      "parafrase": "sempre que oro, pedindo que, enfim, segundo a vontade de Deus, se abra um caminho favorável para que eu consiga ir até vocês.",
+      "referencias": [
+        "Atos 19:21",
+        "Romanos 15:22-24",
+        "Atos 28:14-16"
+      ],
+      "comentario": "Completa a frase iniciada no versículo 9. Paulo manifesta o desejo antigo de visitar Roma, mas submete seus planos à vontade de Deus (cf. Atos 19:21; Romanos 15:22-24). Historicamente, sua ida a Roma acabaria acontecendo de maneira inesperada, como prisioneiro enviado a César (Atos 28:14-16).",
+      "temas": [
+        "Oração",
+        "Vontade de Deus",
+        "Planos missionários"
+      ],
+      "personagens": [
+        "Paulo",
+        "Deus",
+        "Cristãos em Roma"
       ]
     },
     "11": {
-      "parafrase": "Eu anseio muito por vê-los, para poder compartilhar algum dom espiritual com vocês, algo que possa fortalecê-los e firmá-los na fé que já possuem.",
+      "parafrase": "Pois tenho grande anseio de encontrá-los pessoalmente, para compartilhar com vocês algum dom espiritual que os fortaleça na fé,",
       "referencias": [
-        "Atos 15:32",
-        "Romanos 15:29"
+        "Romanos 16:25",
+        "1 Tessalonicenses 3:2"
       ],
-      "comentario": "O 'dom espiritual' (charisma) pode se referir tanto a um dom específico (como profecia ou ensino) quanto ao benefício geral do ministério apostólico. O objetivo é o fortalecimento mútuo na fé estabelecida.",
+      "comentario": "Inicia uma sentença que continua e se esclarece no versículo 12. O termo 'dom espiritual' (charisma) designa alguma bênção ou capacitação concedida pelo Espírito por meio do ministério apostólico, com o propósito de firmar a comunidade na fé (cf. Romanos 16:25).",
       "temas": [
-        "Dons Espirituais",
-        "Edificação",
-        "Fortalecimento da Fé"
+        "Dons espirituais",
+        "Edificação da igreja",
+        "Comunhão cristã"
       ],
       "personagens": [
-        "Paulo"
+        "Paulo",
+        "Cristãos em Roma"
       ]
     },
     "12": {
-      "parafrase": "O que quero dizer é isto: que eu possa ser encorajado pela fé mútua que compartilhamos, tanto a minha por vocês quanto a de vocês por mim. Isso nos trará alegria recíproca.",
+      "parafrase": "ou melhor, para que, estando juntos, sejamos encorajados mutuamente pela fé que compartilhamos, tanto a de vocês quanto a minha.",
       "referencias": [
-        "2 Coríntios 7:13",
-        "Filemom 1:7"
+        "Romanos 15:32",
+        "1 Tessalonicenses 5:11"
       ],
-      "comentario": "Paulo define a reciprocidade da bênção. A fé não é um recurso unilateral; o apóstolo também é fortalecido e encorajado pela fé daqueles que ele serve. É uma comunhão dinâmica.",
+      "comentario": "Continua e matiza imediatamente o versículo 11. Para não soar paternalista diante de uma igreja que ele não havia fundado, Paulo acrescenta com sensibilidade pastoral que a visita será de encorajamento mútuo: ele também espera ser fortalecido pela fé dos irmãos em Roma.",
       "temas": [
-        "Reciprocidade",
-        "Encorajamento Mútuo",
-        "Comunhão"
+        "Encorajamento mútuo",
+        "Humildade pastoral",
+        "Fé compartilhada"
       ],
       "personagens": [
-        "Paulo"
+        "Paulo",
+        "Cristãos em Roma"
       ]
     },
     "13": {
-      "parafrase": "Amigos, eu quero que saibam que muitas vezes tentei visitá-los, para colher algum fruto entre vocês, assim como tenho colhido entre outros gentios, mas até agora fui impedido de ir.",
+      "parafrase": "Irmãos, quero que vocês saibam que muitas vezes planejei ir visitá-los — embora até hoje tenha sido impedido —, com o objetivo de colher algum fruto também entre vocês, assim como tem acontecido entre os demais gentios.",
       "referencias": [
-        "Atos 16:6-7",
-        "1 Tessalonicenses 2:18"
+        "Romanos 15:22",
+        "Colossenses 1:6"
       ],
-      "comentario": "Paulo reitera que a visita a Roma era um plano antigo, não um pensamento tardio. O 'fruto' se refere à conversão ou ao crescimento espiritual dos ouvintes, o objetivo principal de seu apostolado entre os gentios.",
+      "comentario": "Paulo explica sua demora em chegar a Roma; mais adiante, esclarece que o empenho em pregar o evangelho em regiões ainda não alcançadas do Mediterrâneo oriental o havia impedido até então (Romanos 15:19-22). A metáfora de 'fruto' indica conversões e crescimento espiritual (cf. Colossenses 1:6).",
       "temas": [
-        "Fruto Ministerial",
-        "Obstáculos no Ministério",
-        "Missão aos Gentios"
+        "Missão aos gentios",
+        "Fruto espiritual",
+        "Planos missionários"
       ],
       "personagens": [
-        "Paulo"
+        "Paulo",
+        "Cristãos em Roma",
+        "Gentios"
       ]
     },
     "14": {
-      "parafrase": "Eu tenho uma dívida de honra e responsabilidade tanto com os cultos quanto com os incultos, com os sábios e com os ignorantes. Todos eles, em princípio, são meus destinatários.",
+      "parafrase": "Sinto-me sob obrigação tanto para com os gregos quanto para com os povos de outras línguas, tanto para com os instruídos quanto para com os sem instrução;",
       "referencias": [
-        "1 Coríntios 1:20-24",
-        "Colossenses 4:5"
+        "1 Coríntios 9:16",
+        "Colossenses 3:11"
       ],
-      "comentario": "Paulo descreve seu dever universal. Ele se vê como devedor da mensagem do Evangelho a 'gregos e bárbaros' (que denotava gregos versus não-gregos, ou civilizados versus incivilizados). A mensagem é para todos os espectros sociais e culturais.",
+      "comentario": "Inicia uma frase que se conclui no versículo 15. No uso grego antigo, 'bárbaros' (barbaros) designava os povos que não falavam grego nem partilhavam a cultura helênica, sem o sentido moderno de selvageria. Junto do par 'sábios e ignorantes', Paulo indica que sua responsabilidade missionária alcança todos os grupos culturais e sociais, como alguém encarregado de entregar uma mensagem recebida de Deus (1 Coríntios 9:16).",
       "temas": [
-        "Dever Universal",
-        "Inclusão Cultural",
-        "Universalidade do Evangelho"
+        "Responsabilidade missionária",
+        "Alcance universal do evangelho"
       ],
       "personagens": [
-        "Paulo"
+        "Paulo",
+        "Gregos",
+        "Bárbaros"
       ]
     },
     "15": {
-      "parafrase": "Por isso, com todo o meu desejo, estou ansioso para pregar o Evangelho também para vocês que estão na cidade de Roma, a capital do mundo.",
+      "parafrase": "por essa razão, no que depender de mim, estou plenamente disposto a proclamar o evangelho também a vocês que vivem em Roma.",
       "referencias": [
-        "Atos 20:22-24",
-        "Atos 28:15"
+        "Atos 23:11",
+        "Romanos 15:20-24"
       ],
-      "comentario": "Roma era o centro político e cultural do mundo conhecido. Paulo via a cidade como um ponto estratégico crucial para o avanço da mensagem cristã para o Ocidente.",
+      "comentario": "Conclui a frase do versículo 14 e prepara a tese central da carta nos versículos 16 e 17. Mesmo dirigindo-se a pessoas que já criam em Cristo, Paulo entende que o evangelho continua essencial para firmar e edificar a igreja na capital do império.",
       "temas": [
-        "Missão Estratégica",
-        "Evangelização de Centros Urbanos"
+        "Proclamação do evangelho",
+        "Disposição missionária"
       ],
       "personagens": [
-        "Paulo"
+        "Paulo",
+        "Cristãos em Roma"
       ]
     },
     "16": {
-      "parafrase": "Pois não me envergonho do poder transformador do Evangelho! Ele é, na verdade, o poder de Deus para trazer salvação a todos os que creem, começando pelo judeu, mas estendendo-se também ao estrangeiro, ao não-judeu.",
+      "parafrase": "De fato, não tenho vergonha alguma do evangelho, pois ele é o poder de Deus para salvar todo aquele que crê — primeiro o judeu e igualmente o grego.",
       "referencias": [
         "1 Coríntios 1:18",
-        "Gálatas 3:28"
+        "1 Coríntios 1:23-24",
+        "Atos 13:46"
       ],
-      "comentario": "Este é um ponto de virada. A frase 'Não me envergonho' (ou melhor, 'não me envergonho') contrasta com a vergonha social associada à pregação de um Messias crucificado. O Evangelho é 'poder de Deus' (dynamis tou theou), a fonte de toda a autoridade e salvação para quem crê, sem distinção étnica.",
+      "comentario": "Inicia a proposição central de toda a carta, concluída no versículo 17. Na cultura greco-romana, anunciar um messias crucificado parecia vergonhoso (1 Coríntios 1:18, 23), mas Paulo declara que o evangelho é o poder eficaz (dunamis) de Deus para a salvação (soteria) de quem crê. A ordem 'primeiro do judeu' reconhece a prioridade histórica das promessas feitas a Israel (Atos 13:46; Romanos 9:4-5), enquanto 'e também do grego' afirma a abertura a todas as nações.",
       "temas": [
-        "Poder de Deus",
-        "Salvação pela Fé",
-        "Universalidade da Salvação"
+        "Poder do evangelho",
+        "Salvação pela fé",
+        "Judeus e gentios"
       ],
-      "personagens": []
+      "personagens": [
+        "Paulo",
+        "Deus",
+        "Judeus",
+        "Gregos"
+      ]
     },
     "17": {
-      "parafrase": "Porque é neste Evangelho que a justiça perfeita de Deus é revelada, uma justiça que não se alcança por cumprir a Lei, mas que se recebe pela fé, como está escrito nas Escrituras: 'O justo viverá pela fé'.",
+      "parafrase": "Porque é no evangelho que a justiça de Deus se manifesta, do princípio ao fim pela fé, exatamente como está registrado nas Escrituras: O justo viverá pela fé.",
       "referencias": [
         "Habacuque 2:4",
-        "Gálatas 3:11",
-        "Hebreus 10:38"
+        "Salmos 98:2",
+        "Romanos 3:21-22",
+        "Gálatas 3:11"
       ],
-      "comentario": "A citação chave de Habacuque 2:4 define o tema central de Romanos: a justificação pela fé. A 'justiça de Deus' (dikaiosyne theou) é o padrão divino, que Deus provê aos homens pela fé em Cristo, e não pela observância das obras da Lei.",
+      "comentario": "Completa a tese iniciada no versículo 16. A expressão 'justiça de Deus' (dikaiosyne) retoma a linguagem dos Salmos e dos profetas sobre a fidelidade salvadora de Deus, que cumpre sua aliança e declara justo quem confia nele (Salmos 98:2; Romanos 3:21-22). A locução 'de fé em fé' ressalta que a fé (pistis) é o princípio integral da salvação do começo ao fim, fundamentado na citação de Habacuque 2:4 (cf. Gálatas 3:11).",
       "temas": [
         "Justiça de Deus",
-        "Justificação pela Fé",
-        "Fé vs. Obras"
+        "Vida pela fé",
+        "Evangelho"
       ],
-      "personagens": []
+      "personagens": [
+        "Deus"
+      ]
     },
     "18": {
-      "parafrase": "Pois a ira de Deus, aquela retribuição justa e santa, está sendo revelada do céu contra toda a impiedade e toda a injustiça das pessoas, aquelas que reprimem a verdade com suas vidas erradas.",
+      "parafrase": "Por outro lado, do céu se manifesta a ira de Deus contra toda falta de reverência e toda injustiça praticada por seres humanos que sufocam a verdade por meio da sua maldade.",
       "referencias": [
         "Efésios 5:6",
-        "Colossenses 3:6"
+        "Colossenses 3:6",
+        "Romanos 2:5-8"
       ],
-      "comentario": "Transição para a condenação. A 'ira de Deus' (orgē theou) não é um acesso de raiva, mas Sua reação justa e constante contra o pecado. Esta ira é revelada tanto no julgamento final quanto nas consequências deste mundo, onde a verdade é suprimida ('retêm injustamente a verdade').",
+      "comentario": "Abre a primeira grande seção argumentativa da carta (1:18–3:20), demonstrando por que todos necessitam do evangelho apresentado nos versículos 16 e 17. Em paralelo à revelação da justiça de Deus (v. 17), revela-se sua ira (orge) — a oposição santa e judicial ao mal, não um impulso descontrolado — contra a impiedade (rejeição a Deus) e a perversão (injustiça nas relações). O verbo katecho (detêm) indica reter ou suprimir deliberadamente a verdade. A frase prossegue nos versículos 19 e 20.",
       "temas": [
         "Ira de Deus",
-        "Pecado e Injustiça",
-        "Revelação do Juízo"
+        "Impiedade e injustiça",
+        "Supressão da verdade"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "19": {
-      "parafrase": "Isso acontece porque tudo o que se pode conhecer sobre Deus está claramente visível para eles, pois o próprio Deus fez questão de tornar isso manifesto em seus corações e mentes.",
+      "parafrase": "Isso porque aquilo que pode ser conhecido acerca de Deus está claro diante deles, já que o próprio Deus tornou isso evidente.",
       "referencias": [
-        "Salmos 19:1-4",
-        "Atos 14:17"
+        "Atos 14:17",
+        "Atos 17:27"
       ],
-      "comentario": "A base para a condenação (v. 18) é que a revelação geral de Deus é inescapável. O conhecimento de Deus é 'manifesto' (phaneros), visível. Isso aponta para a revelação através da natureza.",
+      "comentario": "Continua a explicação iniciada no versículo 18. A culpa humana não nasce de uma ignorância invencível, mas da rejeição de um conhecimento básico que o próprio Deus tornou manifesto e acessível a todos os povos (cf. Atos 14:17; 17:27).",
       "temas": [
-        "Revelação Geral",
-        "Conhecimento de Deus na Criação",
-        "Clareza da Verdade"
+        "Revelação de Deus",
+        "Responsabilidade humana"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "20": {
-      "parafrase": "Desde a criação do mundo, Suas qualidades invisíveis, como Seu poder eterno e Sua natureza divina, podem ser vistas e claramente entendidas através do que foi criado, de modo que ninguém terá desculpa para não saber que Ele existe.",
+      "parafrase": "Pois desde a criação do mundo as qualidades invisíveis de Deus — tanto o seu poder eterno quanto a sua própria divindade — são percebidas com clareza pela mente humana, por meio de tudo o que ele criou. Por isso, essas pessoas não têm nenhuma desculpa;",
       "referencias": [
-        "Salmos 8:3",
-        "Jó 12:7-9",
-        "Hebreus 11:3"
+        "Salmos 19:1-4",
+        "Isaías 40:26",
+        "Atos 14:17"
       ],
-      "comentario": "Este é o argumento da 'teologia natural'. As 'coisas criadas' (ta poiēmata) revelam o poder e a divindade de Deus. A implicação é: se você reconhece a complexidade do relógio (a criação), deve reconhecer o relojoeiro (o Criador).",
+      "comentario": "Esclarece o versículo 19 e continua o argumento no versículo 21. As obras criadas dão testemunho permanente do Criador, tornando perceptíveis seu poder eterno e sua divindade (theiotes, a natureza e majestade próprias de Deus), em consonância com Salmos 19:1-4 e Isaías 40:26. Diante dessa evidência acessível desde a criação, a humanidade não tem desculpa para rejeitar a Deus.",
       "temas": [
-        "Teologia Natural",
-        "Eternidade de Deus",
-        "Inexcusabilidade Humana"
+        "Revelação na criação",
+        "Poder eterno de Deus",
+        "Responsabilidade humana"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "21": {
-      "parafrase": "Embora conhecessem a Deus, as pessoas não O glorificaram como Deus, nem Lhe agradeceram devidamente. Pelo contrário, seus pensamentos se tornaram vazios, e seu coração insensato se obscureceu com trevas.",
+      "parafrase": "porque, embora tenham conhecido a Deus, não o honraram como Deus nem foram gratos a ele; pelo contrário, perderam-se em pensamentos vazios, e a mente sem entendimento deles ficou mergulhada em trevas.",
       "referencias": [
         "Jeremias 2:5",
-        "Efésios 4:17-18"
+        "Efésios 4:17-18",
+        "Salmos 50:23"
       ],
-      "comentario": "O pecado original da humanidade, segundo Paulo, não é apenas a desobediência, mas a falha em render a Deus a glória devida. O resultado é a progressiva escuridão intelectual e espiritual ('coração insensato' ou 'obscurecido').",
+      "comentario": "Prossegue a sentença do versículo 20. Paulo aponta a raiz da decadência espiritual na recusa em glorificar a Deus e em render-lhe gratidão (cf. Salmos 50:23). Ao rejeitar o Criador, o raciocínio humano torna-se estéril (Jeremias 2:5; Efésios 4:17-18) e o 'coração' — que na Bíblia abrange intelecto, vontade e afetos — perde o discernimento.",
       "temas": [
-        "Idolatria Intelectual",
         "Ingratidão",
-        "Escuridão Espiritual"
+        "Cegueira espiritual",
+        "Rejeição a Deus"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "22": {
-      "parafrase": "Eles se diziam sábios e filósofos, mas, na realidade, estavam mergulhados na tolice, trocando a glória do Deus imortal, que não muda, pela adoração de imagens feitas à semelhança de seres mortais, como pássaros, animais de quatro patas ou répteis.",
+      "parafrase": "Afirmando ser sábios, acabaram se comportando como insensatos",
       "referencias": [
-        "1 Coríntios 1:20-22",
-        "Atos 17:29"
+        "Jeremias 10:14",
+        "1 Coríntios 1:20",
+        "Salmos 14:1"
       ],
-      "comentario": "Paulo critica a filosofia pagã que, apesar de sua pretensão de sabedoria, falhou no ponto mais fundamental: reconhecer a natureza não-representável de Deus. A 'troca' é a essência da idolatria.",
+      "comentario": "Inicia uma frase que se completa no versículo 23. A ironia retoma o tema bíblico de que a pretensa sabedoria humana divorciada do temor de Deus conduz à insensatez (cf. Jeremias 10:14; 1 Coríntios 1:20).",
       "temas": [
-        "Falsa Sabedoria",
-        "Idolatria da Imagem",
-        "Transição do Culto"
+        "Falsa sabedoria",
+        "Insensatez humana"
       ],
       "personagens": []
     },
     "23": {
-      "parafrase": "Para agravar, eles chegaram ao ponto de trocar a glória do Deus imutável pela representação de coisas que morrem, sejam elas representações de seres humanos, pássaros, quadrúpedes ou répteis.",
+      "parafrase": "e trocaram a glória do Deus imortal por imagens modeladas à semelhança de seres humanos mortais, além de aves, animais de quatro patas e répteis.",
       "referencias": [
-        "Isaías 40:18-20",
-        "Atos 17:29"
+        "Deuteronômio 4:15-18",
+        "Salmos 106:20",
+        "Jeremias 2:11"
       ],
-      "comentario": "Este versículo detalha o objeto da idolatria, sublinhando a insanidade de trocar o Eterno (o imutável) pelo transitório (as criaturas que morrem).",
+      "comentario": "Completa a frase iniciada no versículo 22. A enumeração de seres humanos, aves, quadrúpedes e répteis ecoa tanto a ordem da criação em Gênesis 1:20-26 quanto a proibição de imagens em Deuteronômio 4:15-18 e a troca da glória de Deus no episódio do bezerro de ouro (Salmos 106:20). Em vez de refletir a glória do Criador, a idolatria rebaixa Deus à forma de criaturas mortais.",
       "temas": [
-        "Idolatria Material",
-        "Mudança e Transitoriedade",
-        "Consequências da Apostasia"
+        "Idolatria",
+        "Glória de Deus",
+        "Inversão da criação"
       ],
-      "personagens": []
+      "personagens": [
+        "Deus"
+      ]
     },
     "24": {
-      "parafrase": "Por causa disso, Deus os entregou aos desejos impuros de seus próprios corações, permitindo que sua honra corporal fosse profanada entre si, como resultado de suas escolhas pecaminosas.",
+      "parafrase": "Diante disso, Deus os entregou à impureza, conforme os desejos desordenados do próprio coração deles, de modo que passaram a degradar o próprio corpo uns com os outros;",
       "referencias": [
-        "Efésios 4:19",
-        "Salmos 81:12"
+        "Salmos 81:12",
+        "Atos 7:42",
+        "Efésios 4:19"
       ],
-      "comentario": "O primeiro estágio da retribuição divina: Deus 'os entregou' (paradidōken). Isso não significa que Ele os forçou ao pecado, mas retirou Sua restrição, permitindo que experimentassem as consequências naturais e destrutivas de seus desejos depravados ('as paixões de seus corações').",
+      "comentario": "Traz a primeira de três ocorrências solenes do verbo grego paradidomi ('entregou', vv. 24, 26 e 28), numa frase que prossegue no versículo 25. Na linguagem bíblica, Deus 'entregar' alguém aos desejos do próprio coração indica um juízo em que ele retira a contenção e deixa a pessoa colher as consequências de sua escolha (cf. Salmos 81:12; Atos 7:42). Paulo relaciona diretamente a idolatria religiosa à degradação moral.",
       "temas": [
-        "Entrega Divina (Judicial)",
-        "Consequências do Pecado",
-        "Imoralidade Sexual"
+        "Juízo de Deus",
+        "Impureza moral",
+        "Consequências da idolatria"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "25": {
-      "parafrase": "Porque eles trocaram a verdade de Deus por uma mentira descarada, preferindo adorar e servir à criatura em vez do Criador, que é digno de toda honra e louvor eternos. Amém a isso!",
+      "parafrase": "porque substituíram a verdade acerca de Deus pela mentira, passando a venerar e cultuar a criatura em vez do Criador, que é digno de louvor para sempre. Amém!",
       "referencias": [
-        "Jeremias 10:14",
-        "Apocalipse 14:7"
+        "Isaías 44:20",
+        "Êxodo 20:3-5",
+        "2 Coríntios 11:31"
       ],
-      "comentario": "Este versículo encapsula a raiz de todo o mal: a troca da adoração. A mentira ('o falso') substitui a verdade ('Deus'). A adoração deve ser dirigida ao Criador, não à criação. O 'Amém' finaliza a descrição da condenação com um tom de afirmação solene da verdade exposta.",
+      "comentario": "Completa a frase iniciada no versículo 24, sintetizando o desvio central: trocar o Criador pela criatura (cf. Isaías 44:20). O verbo 'servindo' (latreuo) é o mesmo empregado no versículo 9 para o culto devido somente a Deus. A doxologia imediata ('o qual é bendito eternamente. Amém!') segue o costume judaico de louvar a Deus ao mencionar ofensas contra sua honra (cf. 2 Coríntios 11:31).",
       "temas": [
-        "Adoração Invertida",
-        "Criador vs. Criação",
-        "Verdade Absoluta"
+        "Idolatria",
+        "Verdade e mentira",
+        "Louvor ao Criador"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "26": {
-      "parafrase": "Em consequência direta dessa rejeição à sabedoria divina, Deus permitiu que essas pessoas mergulhassem em paixões profundas e vergonhosas. As mulheres, em especial, trocaram a ordem natural dos relacionamentos – aquela estabelecida pela Criação – por práticas que iam contra a própria natureza humana. Foi uma entrega completa a desejos que desvirtuavam a intenção original do Criador. 🔥",
+      "parafrase": "Por esse motivo, Deus os entregou a desejos vergonhosos; pois até as mulheres trocaram as relações íntimas naturais por práticas contrárias à ordem natural;",
       "referencias": [
         "Gênesis 1:27",
+        "Gênesis 2:24",
         "Levítico 18:22"
       ],
-      "comentario": "O termo grego para 'paixões vergonhosas' é 'pathē akimias' (paixões indignas ou degradantes). A palavra 'natureza' aqui (physis) refere-se ao desígnio original e inerente estabelecido por Deus no universo, não à natureza humana caída. Paulo estabelece um contraste claro: a troca da glória divina pela idolatria traz uma degradação moral progressiva que afeta até mesmo a sexualidade humana, vista como um selo da ordem criada.",
+      "comentario": "Segunda ocorrência de paradidomi ('entregou'), abrindo uma sentença que se completa no versículo 27. Paulo descreve o afastamento da ordem estabelecida na criação (Gênesis 1:27; 2:24) como paralelo visível da inversão espiritual anterior: assim como trocaram o Criador pela criatura (vv. 23, 25), também trocaram o padrão relacional criado por Deus.",
       "temas": [
-        "Degradação Moral",
-        "Sexualidade",
-        "Rejeição a Deus"
+        "Juízo de Deus",
+        "Ordem da criação",
+        "Conduta sexual"
       ],
       "personagens": [
-        "Deus",
-        "Mulheres"
-      ]
-    },
-    "27": {
-      "parafrase": "E os homens, de igual modo, abandonaram as relações naturais e íntimas com as mulheres, sendo consumidos pelo fogo da luxúria mútua. Eles se entregaram a atos impuros e vergonhosos entre si, homens com homens, gerando em sua própria constituição física o castigo inevitável e visível pela confusão que haviam criado em suas mentes. 💔",
-      "referencias": [
-        "Levítico 20:13",
-        "1 Coríntios 6:9"
-      ],
-      "comentario": "O grego usa a expressão 'pathos atimias' (paixões de desonra) para descrever a intensidade do desejo. O fogo ('pyroō') sugere um desejo ardente e destrutivo. O ponto crucial é que a punição não é um decreto externo arbitrário, mas uma consequência lógica e 'merecida' (to aporisma) que se manifesta dentro deles mesmos, como resultado direto da sua insubmissão à ordem natural (physis).",
-      "temas": [
-        "Luxúria",
-        "Consequência do Pecado",
-        "Comportamento Impuro"
-      ],
-      "personagens": [
-        "Homens",
         "Deus"
       ]
     },
-    "28": {
-      "parafrase": "E, como se toda essa perversão não bastasse, o pensamento deles se tornou tão deturpado que Deus os abandonou a uma mente completamente reprovável. O resultado? Eles foram deixados livres para fazerem aquilo que é absolutamente impróprio e inaceitável para seres humanos. 🤯",
+    "27": {
+      "parafrase": "da mesma forma, também os homens abandonaram a relação natural com a mulher e arderam em desejo uns pelos outros, praticando atos vergonhosos entre homens e sofrendo em si mesmos a consequência devida ao seu desvio.",
       "referencias": [
-        "Salmos 81:12",
-        "2 Tessalonicenses 2:10"
+        "Levítico 18:22",
+        "Levítico 20:13",
+        "1 Coríntios 6:9"
       ],
-      "comentario": "Esta é a entrega final: o abandono por parte de Deus. A frase chave é 'entregou-os a uma mente reprovável' (eis adokimon noun). 'Adokimos' significa não testado, não aprovado, falho. Isso não é uma maldição inicial, mas a permissão para que a mente, já corrompida pela idolatria, opere sem os freios da consciência ou da iluminação divina, levando a atos 'inconvenientes' (ta me kathēkonta).",
+      "comentario": "Completa a frase iniciada no versículo 26. A avaliação de Paulo está alinhada às proibições bíblicas anteriores (Levítico 18:22; 20:13; cf. 1 Coríntios 6:9). A expressão 'recebendo, em si mesmos, a merecida punição' indica que o próprio desvio acarreta em si uma degradação como parte do juízo divino já em curso descrito desde o versículo 18.",
       "temas": [
-        "Mente Corrompida",
-        "Abandono Divino",
-        "Consequências Espirituais"
+        "Conduta sexual",
+        "Consequências do pecado",
+        "Juízo de Deus"
+      ],
+      "personagens": []
+    },
+    "28": {
+      "parafrase": "Além disso, visto que não consideraram digno manter o conhecimento de Deus, o próprio Deus os entregou a uma mente reprovada, levando-os a praticar ações impróprias,",
+      "referencias": [
+        "Efésios 4:17-19",
+        "2 Timóteo 3:8",
+        "Tito 1:16"
+      ],
+      "comentario": "Terceira ocorrência de paradidomi ('entregou'), iniciando uma longa frase que enumera as consequências sociais dessa rejeição até o versículo 31. Há um jogo de palavras no grego: por não 'aprovarem' reter Deus em seu conhecimento, foram entregues a uma mente 'reprovável' (adokimos, incapaz de passar no teste), comprometendo o discernimento moral cotidiano.",
+      "temas": [
+        "Juízo de Deus",
+        "Mente reprovável",
+        "Rejeição ao conhecimento de Deus"
       ],
       "personagens": [
         "Deus"
       ]
     },
     "29": {
-      "parafrase": "A vida deles se tornou um catálogo sombrio de todas as formas de injustiça, maldade, ganância insaciável, depravação, inveja destrutiva, brigas constantes, enganos astutos e uma malícia venenosa. Era uma existência repleta de intrigas e sussurros destrutivos nas costas alheias. 🐍",
+      "parafrase": "repletos de toda sorte de injustiça, perversidade, ganância e depravação; tomados de inveja, assassinato, discórdia, engano e má intenção; tornando-se mexeriqueiros,",
       "referencias": [
-        "Efésios 4:19",
-        "Colossenses 3:8"
+        "Marcos 7:21-22",
+        "Gálatas 5:19-21",
+        "2 Timóteo 3:2-5"
       ],
-      "comentario": "Paulo começa a enumerar uma lista de vícios morais que caracterizam a vida sob o domínio da mente reprovável. A lista é exaustiva e cobre tanto atos externos (injustiça, assassinato - embora 'phonous' possa significar causar a morte) quanto traços de caráter internos (maqlosa - malícia, dolos - engano). É a manifestação prática da rejeição a Deus no cotidiano.",
+      "comentario": "Continua a frase iniciada no versículo 28, abrindo um catálogo de vícios — recurso literário frequente tanto nas Escrituras quanto na ética antiga (cf. Marcos 7:21-22; Gálatas 5:19-21). A lista amplia o diagnóstico para incluir pecados sociais, econômicos e de linguagem que corroem a convivência humana.",
       "temas": [
-        "Vícios Morais",
-        "Injustiça",
-        "Comportamento Social"
+        "Catálogo de vícios",
+        "Injustiça social",
+        "Corrupção humana"
       ],
       "personagens": []
     },
     "30": {
-      "parafrase": "Eram fofoqueiros maldosos, difamadores que arruinavam reputações, ímpios que odiavam a Deus por Sua retidão, arrogantes que se vangloriavam de sua própria força, inventores de novas formas de fazer o mal, e desobedientes aos seus próprios pais. 😠",
+      "parafrase": "difamadores, hostis a Deus, arrogantes, orgulhosos, gabolas, criadores de novas maldades, rebeldes contra os próprios pais,",
       "referencias": [
-        "Provérbios 6:16-19",
-        "2 Timóteo 3:2"
+        "Êxodo 20:12",
+        "2 Timóteo 3:2",
+        "Provérbios 6:16-19"
       ],
-      "comentario": "A lista se aprofunda na desintegração das relações interpessoais e familiares. 'Diabolous' (caluniadores ou difamadores) e 'bakchtes' (orgulhosos, vangloriosos) mostram o caráter destrutivo do indivíduo isolado. O ódio a Deus ('theostugeis') é o ponto central que justifica todos os outros vícios.",
+      "comentario": "Prossegue o catálogo de vícios iniciado no versículo 28. A expressão 'aborrecidos de Deus' pode ser lida tanto como pessoas que odeiam a Deus quanto como detestadas por Deus em razão de sua rebeldia; o contexto sublinha a hostilidade ativa contra o Criador. A desobediência aos pais evoca a ruptura de um mandamento basilar da aliança (Êxodo 20:12).",
       "temas": [
-        "Arrogância",
-        "Desobediência Familiar",
-        "Inimizade contra Deus"
+        "Soberba",
+        "Hostilidade a Deus",
+        "Ruptura familiar"
       ],
       "personagens": [
-        "Pais"
+        "Deus"
       ]
     },
     "31": {
-      "parafrase": "Eram também pessoas sem um pingo de senso comum, que não cumpriam seus acordos, indiferentes aos sentimentos dos outros e totalmente desprovidos de qualquer compaixão ou misericórdia natural. 🥶",
+      "parafrase": "sem discernimento, desleais aos compromissos, desprovidos de afeto familiar e incapazes de ter compaixão.",
       "referencias": [
-        "Mateus 5:7",
-        "2 Timóteo 3:3"
+        "2 Timóteo 3:3",
+        "Oséias 4:1-2"
       ],
-      "comentario": "A lista culmina na ausência de virtudes básicas. 'Asynnetoi' (sem entendimento/senso comum) descreve a incapacidade de perceber a realidade moral óbvia. 'Aspondos' significa a quebra de pactos ou alianças, indicando a total falta de confiabilidade. A ausência de 'philagastos' (sem afeição ou misericórdia) mostra a esterilidade emocional resultante da vida centrada no eu e na idolatria.",
+      "comentario": "Encerra a frase e a lista de vícios iniciadas no versículo 28. Os quatro traços finais descrevem o colapso dos vínculos humanos elementares: ausência de sensatez, quebra de palavra e pactos, falta de afeição familiar e dureza de coração sem misericórdia (cf. 2 Timóteo 3:3).",
       "temas": [
-        "Falta de Misericórdia",
-        "Quebra de Confiança",
-        "Insensibilidade"
+        "Deslealdade",
+        "Falta de compaixão",
+        "Degradação moral"
       ],
       "personagens": []
     },
     "32": {
-      "parafrase": "O ápice de tudo isso é que, apesar de conhecerem profundamente a justiça de Deus – sabendo que tudo o que faziam era merecedor da morte –, eles não apenas persistiam nesses atos condenáveis, mas passavam a se alegrar e aplaudir aqueles que também os praticavam, tornando-se cúmplices ativos na maldade. 💀",
+      "parafrase": "Embora tenham consciência do decreto justo de Deus — de que quem pratica tais ações merece a morte —, eles não apenas continuam a cometê-las, mas também aplaudem os outros que agem do mesmo modo.",
       "referencias": [
-        "Ezequiel 16:63",
-        "João 3:19"
+        "Romanos 2:1",
+        "Romanos 6:23",
+        "Salmos 50:18"
       ],
-      "comentario": "Este versículo é a conclusão devastadora do argumento de Paulo. Eles tinham conhecimento ('gnontes') da justiça de Deus (o padrão moral revelado). Sabiam que suas ações mereciam a pena capital ('thanatophoros'). O termo mais forte é 'euneudokountes' – não apenas tolerar, mas 'aprovar com prazer' ou 'dar o selo de aprovação' a essas práticas. Eles se tornaram promotores ativos da destruição moral que eles próprios abraçaram.",
+      "comentario": "Conclui o capítulo preparando a transição para o juízo tratado em Romanos 2:1. O termo 'sentença' (dikaioma) designa o decreto justo de Deus segundo o qual tais práticas conduzem à morte (cf. Romanos 6:23). O ápice da culpa não é somente praticar o mal, mas aprovar e legitimar socialmente quem age do mesmo modo.",
       "temas": [
-        "Conhecimento vs. Ação",
-        "Aprovação do Mal",
-        "Sentença de Morte"
+        "Sentença de Deus",
+        "Consciência moral",
+        "Cumplicidade no mal"
       ],
       "personagens": [
         "Deus"
