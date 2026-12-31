@@ -1,490 +1,232 @@
 {
   "livro": "Provérbios",
   "capitulo": 10,
-  "contexto_historico": "O livro de Provérbios é uma coleção de sabedoria sapiencial, atribuída em grande parte ao Rei Salomão (que viveu por volta do século X a.C.). Este capítulo, o décimo, faz parte da segunda grande seção de provérbios de Salomão (Capítulos 10-22:16), caracterizada por pareamentos curtos, concisos e contrastantes (antítese) entre o justo e o ímpio, focando em aplicações práticas da sabedoria no cotidiano, riqueza, trabalho e conduta social.",
-  "bloco_tematico": "Contraste Sapiencial: O Caminho do Justo vs. O Caminho do Ímpio ⚖️🆚😈",
+  "contexto_historico": "Provérbios 10 inaugura a segunda grande seção do livro — a primeira coleção principal de ditos atribuídos a Salomão (capítulos 10:1 a 22:16). Diferentemente dos discursos extensos dos capítulos 1 a 9, esta seção é composta por provérbios breves de duas linhas, em sua maioria construídos em paralelismo antitético, no qual a segunda linha contrasta diretamente com a primeira (justo versus perverso, sábio versus insensato, diligente versus preguiçoso). No contexto do antigo Israel, esses aforismos serviam para a formação moral de jovens, líderes e famílias, aplicando o temor do SENHOR às esferas concretas do trabalho, da fala, da justiça social e das relações familiares.",
+  "bloco_tematico": "Provérbios de Salomão: o contraste entre o justo e o perverso na vida cotidiana",
   "versiculos": {
     "1": {
-      "parafrase": "Escute bem, meu filho querido, e grave isto no âmago do seu ser: uma coleção de provérbios sábios, fruto da vida madura de Salomão, é um tesouro que lhe trará imensa alegria e fará sua alma prosperar. É o mapa para uma vida realizada.",
-      "referencias": [
-        "Provérbios 1:1",
-        "Provérbios 25:1"
-      ],
-      "comentario": "O versículo estabelece a autoria (Salomão, o filho de Davi) e o propósito: a sabedoria traz alegria ('alegria') e retidão ('endireita o coração'). A palavra hebraica para 'filho' (ben) denota um discípulo, alguém que recebe instrução.",
-      "temas": [
-        "Sabedoria",
-        "Alegria",
-        "Instrução"
-      ],
-      "personagens": [
-        "Salomão",
-        "Filho"
-      ]
+      "parafrase": "Estes são os provérbios de Salomão. O filho que cultiva a sabedoria traz alegria ao pai, mas o filho que escolhe a tolice enche de pesar o coração da mãe.",
+      "referencias": ["Provérbios 15:20", "Provérbios 17:25", "Provérbios 29:3"],
+      "comentario": "O título marca o início da coleção salomônica de provérbios curtos. O primeiro dito começa no núcleo da sociedade — a família — mostrando que a conduta moral dos filhos não é assunto meramente privado, mas fonte direta de júbilo ou sofrimento para pai e mãe.",
+      "temas": ["família", "sabedoria", "responsabilidade filial"],
+      "personagens": ["Salomão", "Pai", "Mãe", "Filho sábio", "Filho insensato"]
     },
     "2": {
-      "parafrase": "Os tesouros acumulados pela maldade e pelo ganho ilícito são passageiros, não têm substância duradoura. Mas o caminho da verdadeira justiça, aquele que agrada a Deus, é um alicerce que resiste ao tempo e traz a salvação genuína.",
-      "referencias": [
-        "Salmos 37:35",
-        "Mateus 6:19"
-      ],
-      "comentario": "Contrasta a futilidade da riqueza injusta ('tesouros ímpios') com a permanência da retidão, que é apresentada como uma força salvadora ('salvação').",
-      "temas": [
-        "Justiça",
-        "Riqueza",
-        "Temporalidade"
-      ],
+      "parafrase": "Riquezas acumuladas por meios desonestos de nada servem no fim, mas a prática da justiça resgata da morte.",
+      "referencias": ["Provérbios 11:4", "Salmos 49:6", "Lucas 12:15"],
+      "comentario": "O provérbio contrasta o valor ilusório do lucro injusto com a proteção duradoura da retidão. Bens obtidos pela impiedade não oferecem segurança real diante do juízo ou da mortalidade, enquanto uma vida justa preserva e sustenta quem a pratica.",
+      "temas": ["riqueza", "justiça", "integridade"],
       "personagens": []
     },
     "3": {
-      "parafrase": "O Senhor não deixa que a alma justa passe necessidade ou fome; Ele sustenta o caminho do homem íntegro. Mas a ambição desenfreada e gananciosa dos ímpios é rejeitada e barrada por Ele.",
-      "referencias": [
-        "Salmos 37:25",
-        "Filipenses 4:19"
-      ],
-      "comentario": "Afirma a providência divina para os justos (satisfação das necessidades básicas) e a restrição divina aos desejos egoístas dos maus. O verbo 'rejeitar' ou 'desprezar' sugere a completa invalidação da ganância.",
-      "temas": [
-        "Providência Divina",
-        "Integridade",
-        "Ganância"
-      ],
-      "personagens": [
-        "Senhor"
-      ]
+      "parafrase": "O SENHOR não permite que o justo padeça necessidade, mas frustra a ganância insaciável dos ímpios.",
+      "referencias": ["Salmos 37:25", "Salmos 34:10", "Mateus 6:33"],
+      "comentario": "A provisão divina é apresentada como cuidado fiel para com quem anda em retidão. Em contraste, o desejo voraz dos perversos é repelido por Deus, indicando que a ambição sem limites nunca encontra verdadeira satisfação.",
+      "temas": ["provisão", "justiça", "ganância"],
+      "personagens": ["SENHOR", "Justo", "Perversos"]
     },
     "4": {
-      "parafrase": "A mão que se esforça com trabalho honesto e diligente enriquece a vida. Em contrapartida, a preguiça, o ócio crônico, leva à pobreza e à miséria.",
-      "referencias": [
-        "Provérbios 6:11",
-        "Colossenses 3:23"
-      ],
-      "comentario": "Um contraste clássico entre trabalho e preguiça. A mão 'diligente' (hebraico: 'yad chamah' - mão firme, ativa) promove a riqueza, enquanto a mão 'preguiçosa' (hebraico: 'yad rafiya' - mão flácida, inerte) leva à indigência.",
-      "temas": [
-        "Trabalho",
-        "Preguiça",
-        "Prosperidade"
-      ],
-      "personagens": []
+      "parafrase": "Quem trabalha com descuido e preguiça caminha para a miséria, mas o esforço dedicado das mãos diligentes produz prosperidade.",
+      "referencias": ["Provérbios 12:24", "Provérbios 13:4", "2 Tessalonicenses 3:10"],
+      "comentario": "Ao lado da confiança na provisão do SENHOR (versículo 3), Provérbios afirma o valor do trabalho responsável. A fé bíblica não incentiva a ociosidade; a diligência constante é o meio ordinário pelo qual Deus abençoa o sustento humano.",
+      "temas": ["trabalho", "diligência", "preguiça"],
+      "personagens": ["Diligentes"]
     },
     "5": {
-      "parafrase": "Aquele que colhe no verão, quando o tempo é favorável, terá fartura para seus planos. Mas o tolo que dorme durante a época da colheita terá um grande vexame e nada para mostrar quando o inverno chegar.",
-      "referencias": [
-        "Gálatas 6:7",
-        "Eclesiastes 3:1"
-      ],
-      "comentario": "Usa a metáfora agrícola: a ação no tempo certo ('verão') traz recompensa. A inação no tempo da oportunidade ('colheita') resulta em fracasso inevitável.",
-      "temas": [
-        "Oportunidade",
-        "Colheita",
-        "Planejamento"
-      ],
-      "personagens": []
+      "parafrase": "Quem faz a colheita no tempo certo demonstra prudência, mas quem se entrega ao sono durante a ceifa traz vergonha sobre si.",
+      "referencias": ["Provérbios 6:6", "Provérbios 20:4", "Efésios 5:16"],
+      "comentario": "Na agricultura de Israel, o verão era o período decisivo da colheita de grãos e frutos; perder essa janela significava fome para toda a casa. O provérbio ensina a discernir e aproveitar as oportunidades no momento adequado.",
+      "temas": ["oportunidade", "prudência", "diligência"],
+      "personagens": ["Filho sábio"]
     },
     "6": {
-      "parafrase": "A bênção do justo é uma coroa de honra que traz louvor à sua cabeça. Por outro lado, a boca do ímpio esconde veneno e maldade, pronta para explodir em calúnias.",
-      "referencias": [
-        "Provérbios 12:18",
-        "Tiago 3:8"
-      ],
-      "comentario": "Compara o discurso do justo (bênção, honra) com o do ímpio (maldição, veneno). A boca é o espelho da intenção do coração.",
-      "temas": [
-        "Falar",
-        "Honra",
-        "Malícia"
-      ],
-      "personagens": []
+      "parafrase": "Bênçãos repousam sobre a vida do justo, mas as palavras dos perversos escondem violência.",
+      "referencias": ["Provérbios 10:11", "Salmos 5:12", "Provérbios 11:26"],
+      "comentario": "A cabeça coroada de bênçãos simboliza honra e favor divino e comunitário. Em contrapartida, a boca dos ímpios é instrumento de dano e opressão — ou, conforme outra nuance do hebraico, a própria violência acabará cobrindo e silenciando a boca deles.",
+      "temas": ["bênção", "justiça", "violência"],
+      "personagens": ["Justo", "Perversos"]
     },
     "7": {
-      "parafrase": "A memória do homem justo é uma fonte perene de bênçãos e é lembrada com carinho. Mas o nome do perverso e desonesto se desintegra e desaparece rapidamente na história, como fumaça ao vento.",
-      "referencias": [
-        "Salmos 112:6",
-        "Romanos 12:17"
-      ],
-      "comentario": "Foca na posteridade. A lembrança ('memória') dos justos é abençoada, enquanto a reputação dos ímpios é efêmera e esquecida.",
-      "temas": [
-        "Memória",
-        "Reputação",
-        "Legado"
-      ],
-      "personagens": []
+      "parafrase": "A lembrança deixada pelo justo continua gerando bênçãos, mas a fama dos perversos se desfaz em apodrecimento.",
+      "referencias": ["Salmos 112:6", "Eclesiastes 7:1", "Jó 18:17"],
+      "comentario": "Na cultura bíblica, o nome representa a reputação e o legado moral de alguém. Mesmo após a morte, o exemplo do justo inspira gratidão, ao passo que a memória dos ímpios se corrompe e cai no desprezo.",
+      "temas": ["legado", "memória", "justiça"],
+      "personagens": ["Justo", "Perversos"]
     },
     "8": {
-      "parafrase": "Quem tem um espírito sábio e submisso acolhe o ensinamento e a correção, ouvindo com atenção. Mas a tagarelice tola e a arrogância verbal levam à ruína inevitável.",
-      "referencias": [
-        "Provérbios 1:7",
-        "Tiago 1:19"
-      ],
-      "comentario": "A sabedoria se manifesta na receptividade ('coração disposto a ouvir'). A tolice se manifesta no discurso descontrolado ('tagarela' ou 'babador'), que precipita a queda.",
-      "temas": [
-        "Humildade",
-        "Ouvir",
-        "Arrogância"
-      ],
-      "personagens": []
+      "parafrase": "Quem possui coração sábio acolhe os mandamentos com disposição, mas o tagarela insensato caminha para a própria queda.",
+      "referencias": ["Provérbios 10:10", "Tiago 1:19", "Provérbios 19:16"],
+      "comentario": "O contraste opõe quem escuta e obedece à instrução divina a quem fala sem cessar e sem reflexão. A verdadeira sabedoria começa na receptividade do coração, enquanto a verborragia presunçosa conduz à ruína.",
+      "temas": ["obediência", "sabedoria", "uso da língua"],
+      "personagens": ["Sábio", "Insensato"]
     },
     "9": {
-      "parafrase": "Aquele que age com integridade caminha com segurança e firmeza, trilhando um caminho reto, onde ninguém pode armar ciladas. O desonesto, contudo, tropeça e se enreda nos seus próprios desvios e mentiras.",
-      "referencias": [
-        "Salmos 23:3",
-        "Provérbios 28:18"
-      ],
-      "comentario": "A integridade ('caminha em integridade') garante estabilidade e segurança no trajeto da vida. A duplicidade ('caminho tortuoso') é autossabotagem.",
-      "temas": [
-        "Integridade",
-        "Segurança",
-        "Engano"
-      ],
+      "parafrase": "Quem vive com retidão avança com segurança, mas quem escolhe trilhas tortuosas acabará sendo desmascarado.",
+      "referencias": ["Salmos 15:2", "Provérbios 28:18", "Lucas 8:17"],
+      "comentario": "A integridade proporciona paz interior e firmeza de passos, pois nada precisa ser ocultado. Já a desonestidade vive sob a ameaça constante da exposição, pois a verdade cedo ou tarde vem à tona.",
+      "temas": ["integridade", "segurança", "verdade"],
       "personagens": []
     },
     "10": {
-      "parafrase": "Aquele que disfarça suas intenções malignas com um sorriso e piscadelas enganosas está apenas semeando o caos e a discórdia entre as pessoas.",
-      "referencias": [
-        "Provérbios 6:13",
-        "Romanos 16:18"
-      ],
-      "comentario": "Descreve a linguagem corporal da falsidade ('piscar de olhos'). A intenção é causar contenda ('trará tristeza').",
-      "temas": [
-        "Falsidade",
-        "Dissimulação",
-        "Conflito"
-      ],
-      "personagens": []
+      "parafrase": "Quem pisca os olhos com malícia semeia sofrimento, e o tolo de palavras precipitadas acaba se arruinando.",
+      "referencias": ["Provérbios 6:13", "Provérbios 10:8", "Provérbios 16:30"],
+      "comentario": "Piscar os olhos era um gesto clássico de cumplicidade maliciosa ou zombaria dissimulada. Tanto a comunicação não verbal enganosa quanto a fala imprudente ferem a comunidade e trazem consequências destrutivas.",
+      "temas": ["engano", "malícia", "uso da língua"],
+      "personagens": ["Insensato"]
     },
     "11": {
-      "parafrase": "Os lábios de uma pessoa justa são uma fonte de vida pura, que jorra bênçãos. Já a boca do ímpio é um poço escuro e profundo, cheio de violência e engano.",
-      "referencias": [
-        "Provérbios 18:21",
-        "Efésios 4:29"
-      ],
-      "comentario": "Metáfora da boca como um canal: vida versus violência. A palavra 'violência' (hebraico: 'chamah') aqui pode se referir a palavras destrutivas.",
-      "temas": [
-        "Palavra",
-        "Violência",
-        "Vida"
-      ],
-      "personagens": []
+      "parafrase": "As palavras do justo brotam como fonte que renova a vida, mas da boca dos perversos jorra apenas violência.",
+      "referencias": ["Provérbios 13:14", "Provérbios 18:4", "Efésios 4:29"],
+      "comentario": "Em terras áridas como Israel, uma fonte de água fresca significava sobrevivência e refrigério. Assim é a fala do justo: ela consola, orienta e vivifica quem a ouve, em oposição direta à fala destrutiva dos ímpios.",
+      "temas": ["palavras", "vida", "justiça"],
+      "personagens": ["Justo", "Perversos"]
     },
     "12": {
-      "parafrase": "O ódio desperta discussões inflamadas e brigas incessantes. Mas o amor sincero, aquele que cobre e perdoa, é capaz de silenciar toda a hostilidade e trazer a paz.",
-      "referencias": [
-        "1 Pedro 4:8",
-        "Efésios 4:2"
-      ],
-      "comentario": "O contraste entre ódio (causador de brigas) e amor (o 'véu' que cobre ofensas). O amor é a força pacífica superior ao conflito.",
-      "temas": [
-        "Ódio",
-        "Amor",
-        "Paz"
-      ],
+      "parafrase": "O ressentimento desperta brigas e divisões, mas o amor verdadeiro encobre todas as ofensas.",
+      "referencias": ["1 Pedro 4:8", "Provérbios 17:9", "1 Coríntios 13:7"],
+      "comentario": "O ódio alimenta conflitos ao remexer constantemente nas falhas alheias. O amor, por sua vez, não significa conivência com o pecado, mas disposição para perdoar e restaurar sem expor nem multiplicar discórdias — princípio citado diretamente em 1 Pedro 4:8.",
+      "temas": ["amor", "perdão", "conflito"],
       "personagens": []
     },
     "13": {
-      "parafrase": "Nos lábios do homem sensato, encontramos a sabedoria que traz honra. Mas aquele que tem o coração dominado pela tolice está sempre fadado a falar bobagens e imprudências.",
-      "referencias": [
-        "Provérbios 1:3",
-        "1 Coríntios 1:20"
-      ],
-      "comentario": "Reitera que a fala é um indicador do caráter interno. Sabedoria nos lábios resulta em honra; tolice na boca resulta em tolice falada.",
-      "temas": [
-        "Sabedoria",
-        "Tolo",
-        "Honra"
-      ],
-      "personagens": []
+      "parafrase": "Nos lábios de quem tem discernimento encontra-se sabedoria, mas a disciplina severa aguarda as costas de quem não tem juízo.",
+      "referencias": ["Provérbios 19:29", "Provérbios 26:3", "Provérbios 14:3"],
+      "comentario": "A fala ponderada revela maturidade e evita muitos tropeços. Por outro lado, quem despreza o bom senso acaba precisando aprender por meio de correções dolorosas.",
+      "temas": ["discernimento", "disciplina", "sabedoria"],
+      "personagens": ["Prudente"]
     },
     "14": {
-      "parafrase": "Os espertalhões e os que vivem de aparências guardam seus planos secretos, pensando em como ludibriar os outros. Mas a descrição completa da vida de um sábio é aberta e clara para todos.",
-      "referencias": [
-        "Mateus 6:1",
-        "2 Coríntios 4:2"
-      ],
-      "comentario": "Contrasta a secretividade do insensato (que planeja o mal) com a transparência do sábio. 'Guardam' sugere a intenção oculta de prejudicar.",
-      "temas": [
-        "Segredos",
-        "Transparência",
-        "Intenção"
-      ],
-      "personagens": []
+      "parafrase": "Os sábios guardam o conhecimento como um tesouro precioso, mas a fala precipitada do tolo aproxima a destruição.",
+      "referencias": ["Provérbios 13:3", "Provérbios 18:7", "Eclesiastes 10:12"],
+      "comentario": "Entesourar conhecimento implica tanto acumular aprendizado quanto saber o momento certo de usá-lo. O tolo, incapaz de conter a língua, precipita crises que poderiam ser evitadas.",
+      "temas": ["conhecimento", "prudência", "uso da língua"],
+      "personagens": ["Sábios", "Néscio"]
     },
     "15": {
-      "parafrase": "Embora o rico possa parecer forte e ter muitas posses, ele se sente vulnerável e inseguro. Em contraste, o justo, mesmo em meio a dificuldades, tem a segurança que vem da confiança em Deus.",
-      "referencias": [
-        "1 Timóteo 6:10",
-        "Apocalipse 3:17"
-      ],
-      "comentario": "A riqueza material oferece uma falsa sensação de segurança ('fortaleza'). A segurança do justo não é financeira, mas espiritual, proveniente de Deus.",
-      "temas": [
-        "Riqueza",
-        "Segurança",
-        "Confiança"
-      ],
-      "personagens": []
+      "parafrase": "O patrimônio do rico funciona para ele como uma cidade fortificada, enquanto a carência dos pobres os deixa vulneráveis à ruína.",
+      "referencias": ["Provérbios 18:11", "Eclesiastes 7:12", "Provérbios 19:4"],
+      "comentario": "Este provérbio faz uma observação realista sobre a vida social, não um elogio à confiança cega nas riquezas (ver Provérbios 18:11). Recursos materiais oferecem certa proteção prática contra imprevistos, ao passo que a pobreza extrema expõe as pessoas a crises severas.",
+      "temas": ["riqueza", "pobreza", "realidade social"],
+      "personagens": ["Rico", "Pobres"]
     },
     "16": {
-      "parafrase": "As ações do homem bom resultam em crescimento e prosperidade para todos ao seu redor, como um jardim bem cuidado. Mas a loucura do insensato só gera escândalo e frutos podres.",
-      "referencias": [
-        "Mateus 7:17",
-        "Filipenses 4:8"
-      ],
-      "comentario": "A produtividade do justo traz benefícios comunitários ('fruto de vida'). O fruto da tolice é o escândalo ('pecado' ou 'tropeço').",
-      "temas": [
-        "Fruto",
-        "Comunidade",
-        "Loucura"
-      ],
-      "personagens": []
+      "parafrase": "O salário do justo promove a vida, mas os ganhos do perverso só alimentam mais pecado.",
+      "referencias": ["Provérbios 11:18", "Romanos 6:23", "Gálatas 6:8"],
+      "comentario": "Não é apenas o modo de ganhar recursos que importa, mas também o destino que se dá a eles. O justo usa o fruto de seu trabalho para edificar e sustentar a vida; o perverso emprega seus rendimentos para aprofundar sua própria corrupção.",
+      "temas": ["trabalho", "justiça", "pecado"],
+      "personagens": ["Justo", "Perverso"]
     },
     "17": {
-      "parafrase": "Aquele que se apega à correção e rejeita a dureza de coração demonstra um caminho certo para a vida e para a verdadeira honra.",
-      "referencias": [
-        "Provérbios 12:1",
-        "Hebreus 12:11"
-      ],
-      "comentario": "A retenção da 'correção' (disciplina, repreensão) é o caminho para a vida. O apego à bondade ('caminho da vida') é demonstrado pela aceitação do ensino.",
-      "temas": [
-        "Correção",
-        "Disciplina",
-        "Vida"
-      ],
+      "parafrase": "Quem acolhe a instrução trilha a estrada da vida, mas quem rejeita a correção se perde e desvia outros.",
+      "referencias": ["Provérbios 6:23", "Provérbios 12:1", "Provérbios 15:10"],
+      "comentario": "A disposição de ouvir conselhos e correções mantém o viajante no caminho seguro. Desprezar a repreensão não prejudica apenas o rebelde, mas também induz ao erro aqueles que observam seu exemplo.",
+      "temas": ["ensino", "correção", "vida"],
       "personagens": []
     },
     "18": {
-      "parafrase": "Quem insiste em esconder a verdade ou vive na mentira, vive uma vida de engano. Mas aquele que tem a coragem de falar a verdade em amor é verdadeiramente confiável.",
-      "referencias": [
-        "João 8:32",
-        "Efésios 4:25"
-      ],
-      "comentario": "O 'língua mentirosa' é associada ao ocultamento e ao perigo. O que proclama a verdade com firmeza ('corajosamente') garante a confiança alheia.",
-      "temas": [
-        "Mentira",
-        "Verdade",
-        "Confiança"
-      ],
-      "personagens": []
+      "parafrase": "Quem disfarça o ódio por trás de palavras fingidas é mentiroso, e quem espalha calúnias revela sua insensatez.",
+      "referencias": ["Provérbios 26:24", "Levítico 19:16", "Efésios 4:25"],
+      "comentario": "O provérbio condena dois pecados opostos da língua: a hipocrisia que oculta rancor sob elogios falsos e a difamação aberta que destrói reputações. Ambos envenenam a convivência comunitária.",
+      "temas": ["hipocrisia", "calúnia", "verdade"],
+      "personagens": ["Insensato"]
     },
     "19": {
-      "parafrase": "Quando as palavras são muitas, a verdade inevitavelmente se perde ou se distorce. A sabedoria, no entanto, reside em saber a hora certa de parar de falar e se calar.",
-      "referencias": [
-        "Eclesiastes 5:2",
-        "Tiago 1:19"
-      ],
-      "comentario": "A moderação na fala é crucial. O excesso de palavras ('muitas palavras') leva ao pecado. A sabedoria exige silêncio oportuno.",
-      "temas": [
-        "Moderação",
-        "Silêncio",
-        "Pecado"
-      ],
-      "personagens": []
+      "parafrase": "Onde há excesso de palavras o erro não tarda a aparecer, mas quem controla a própria língua age com sabedoria.",
+      "referencias": ["Eclesiastes 5:3", "Tiago 1:26", "Tiago 3:2"],
+      "comentario": "Falar demais aumenta drasticamente o risco de exageros, indiscrições e mentiras. A moderação verbal é marca de domínio próprio e prudência, tema recorrente tanto em Provérbios quanto na carta de Tiago.",
+      "temas": ["domínio próprio", "uso da língua", "prudência"],
+      "personagens": ["Prudente"]
     },
     "20": {
-      "parafrase": "A língua de quem busca a justiça é prata pura, valiosa e brilhante, expressando pensamentos preciosos. A língua do ímpio é insípida e inútil, sem valor algum.",
-      "referencias": [
-        "Salmos 19:14",
-        "1 Coríntios 3:12"
-      ],
-      "comentario": "Compara o discurso do justo com prata refinada, indicando pureza e valor intrínseco. O discurso do ímpio é comparado a algo de pouco ou nenhum valor ('sem valor').",
-      "temas": [
-        "Valor",
-        "Pureza",
-        "Discurso"
-      ],
-      "personagens": []
+      "parafrase": "A fala do justo tem o valor da prata pura, mas os pensamentos dos perversos quase nada valem.",
+      "referencias": ["Provérbios 25:11", "Salmos 12:6", "Mateus 12:35"],
+      "comentario": "A prata refinada simboliza pureza e alto valor. Assim são as palavras que procedem de um caráter íntegro, contrastadas com a pobreza moral e a inutilidade das intenções do ímpio.",
+      "temas": ["palavras", "caráter", "valor"],
+      "personagens": ["Justo", "Perversos"]
     },
     "21": {
-      "parafrase": "O alimento espiritual que o justo oferece nutre muitos e os faz crescerem fortes. Mas o insensato, por sua ignorância, encontra sua própria destruição ao tentar conduzir os outros.",
-      "referencias": [
-        "Romanos 14:19",
-        "Hebreus 5:12"
-      ],
-      "comentario": "O 'alimento' aqui é figurado como o discurso que fortalece ('engorda muitos'). O insensato, por falta de conhecimento, destrói a si mesmo e aos seus seguidores.",
-      "temas": [
-        "Nutrição Espiritual",
-        "Destruição",
-        "Conhecimento"
-      ],
-      "personagens": []
+      "parafrase": "As palavras do justo nutrem e guiam muitas pessoas, mas os insensatos perecem por total falta de juízo.",
+      "referencias": ["Provérbios 15:4", "Provérbios 16:24", "Oséias 4:6"],
+      "comentario": "O verbo hebraico traduzido por apascentar evoca o cuidado do pastor que alimenta e conduz o rebanho. A fala sábia beneficia toda a comunidade, enquanto a carência de entendimento leva os tolos à própria destruição.",
+      "temas": ["edificação", "palavras", "insensatez"],
+      "personagens": ["Justo", "Tolos"]
     },
     "22": {
-      "parafrase": "A bênção do Senhor, aquela que Ele derrama com generosidade, é o que realmente enriquece a vida e não acrescenta nenhuma tristeza ou fardo pesado a essa prosperidade.",
-      "referencias": [
-        "Deuteronômio 28:2",
-        "Efésios 1:3"
-      ],
-      "comentario": "A verdadeira riqueza vem da bênção divina ('benção do Senhor') e é caracterizada pela ausência de dor ou preocupação ('não acrescenta labuta').",
-      "temas": [
-        "Bênção Divina",
-        "Riqueza Verdadeira",
-        "Alegria"
-      ],
-      "personagens": [
-        "Senhor"
-      ]
+      "parafrase": "É a bênção do SENHOR que traz verdadeira prosperidade, e a ela ele não acrescenta aflição nem pesar.",
+      "referencias": ["Salmos 127:2", "Deuteronômio 8:18", "1 Timóteo 6:6"],
+      "comentario": "A riqueza obtida sob a bênção de Deus vem acompanhada de paz, sem o peso da culpa ou da ansiedade devoradora. O texto lembra que o esforço humano sem a graça divina não produz plenitude genuína.",
+      "temas": ["bênção", "prosperidade", "paz"],
+      "personagens": ["SENHOR"]
     },
     "23": {
-      "parafrase": "Para o tolo, fazer o mal é como um jogo divertido, um passatempo prazeroso. Mas para o homem de entendimento, praticar a justiça é o que realmente satisfaz a alma.",
-      "referencias": [
-        "Romanos 6:21",
-        "Salmos 40:8"
-      ],
-      "comentario": "O prazer do ímpio reside na transgressão ('deleite'). O prazer do sábio reside em cumprir a vontade de Deus ('entendimento').",
-      "temas": [
-        "Prazer",
-        "Mal",
-        "Justiça"
-      ],
-      "personagens": []
+      "parafrase": "O insensato diverte-se praticando o mal, mas o prazer de quem tem discernimento está em cultivar a sabedoria.",
+      "referencias": ["Provérbios 2:14", "Provérbios 14:9", "Salmos 1:2"],
+      "comentario": "Aquilo que dá prazer a uma pessoa revela quem ela realmente é. Enquanto o tolo trata a maldade como passatempo leviano, o indivíduo inteligente encontra alegria genuína na retidão e no entendimento.",
+      "temas": ["caráter", "alegria", "sabedoria"],
+      "personagens": ["Insensato"]
     },
     "24": {
-      "parafrase": "O que o ímpio mais teme, isso lhe acontecerá, como uma sombra que o persegue. Mas Deus concede ao justo aquilo que ele mais anseia e pede em oração.",
-      "referencias": [
-        "Salmos 37:4",
-        "Mateus 7:7"
-      ],
-      "comentario": "Afirma a lei da reciprocidade ou do medo: o medo se concretiza. Em contraste, o desejo justo ('desejo dos justos') é atendido pelo Senhor.",
-      "temas": [
-        "Medo",
-        "Desejo",
-        "Atendimento de Oração"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "O mal que o perverso tanto receia acabará alcançando-o, mas Deus satisfará o desejo legítimo dos justos.",
+      "referencias": ["Salmos 37:4", "Salmos 145:19", "Provérbios 11:23"],
+      "comentario": "A consciência culpada do ímpio antecipa a ruína que suas próprias ações preparam. Já os anseios dos justos, moldados pela vontade de Deus, encontram cumprimento seguro na fidelidade do Criador.",
+      "temas": ["justiça divina", "esperança", "consequências"],
+      "personagens": ["Deus", "Perverso", "Justos"]
     },
     "25": {
-      "parafrase": "Quando uma tempestade terrível de aflições atinge o ímpio, ele desaparece junto com ela, como areia levada pelo vento forte. Mas o justo possui um fundamento sólido, uma fé que o mantém firme diante de qualquer desastre.",
-      "referencias": [
-        "Mateus 7:24",
-        "Salmos 46:1"
-      ],
-      "comentario": "Usa a imagem da tempestade para testar a estabilidade. O ímpio é destruído pela adversidade, enquanto o justo, construído sobre a rocha da retidão, permanece inabalável.",
-      "temas": [
-        "Adversidade",
-        "Firmeza",
-        "Destruição"
-      ],
-      "personagens": []
+      "parafrase": "Quando o vendaval passa, o perverso desaparece sem deixar rastro, mas o justo permanece firmado em alicerce eterno.",
+      "referencias": ["Salmos 1:4", "Mateus 7:24", "Provérbios 12:7"],
+      "comentario": "A tempestade simboliza as crises da vida e o juízo divino. O que é construído sobre a injustiça não resiste à prova, mas quem se apoia na fidelidade de Deus possui fundamento inabalável.",
+      "temas": ["firmeza", "juízo", "perseverança"],
+      "personagens": ["Perverso", "Justo"]
     },
     "26": {
-      "parafrase": "Aquele que promete um trabalho ou um compromisso, mas hesita, age como um dente podre que ameaça cair ou como um pé que manca. Ele causa dor, frustração e instabilidade em quem depende dele, estragando a confiança como um estrago físico no corpo.",
-      "referencias": [
-        "Mateus 5:37",
-        "Tiago 5:12"
-      ],
-      "comentario": "O termo hebraico para 'causa como uma dor de dente' (כְּשֵׁן שְׁנַיִם חֲרוֹק) sugere uma agonia pontual e recorrente. A inconstância ou a quebra de promessa (o 'hesitar' ou 'demorar') não é apenas um erro moral, mas um prejuízo prático e doloroso para quem esperava fidelidade. O andar 'manco' (כְּרַגְלַיִם צָלְלוֹת) enfatiza a dificuldade imposta ao progresso alheio.",
-      "temas": [
-        "Integridade na Palavra",
-        "Consequências da Inconstância",
-        "Dano à Confiança"
-      ],
-      "personagens": [
-        "O Prometedor Inconstante",
-        "O Dependente"
-      ]
+      "parafrase": "Assim como o vinagre irrita os dentes e a fumaça faz arder os olhos, o preguiçoso aborrece quem confia nele para uma tarefa.",
+      "referencias": ["Provérbios 25:13", "Provérbios 26:6", "Provérbios 13:17"],
+      "comentario": "Com duas comparações sensoriais imediatas e vívidas, o provérbio retrata a frustração causada por alguém indolente e irresponsável. Delegar uma missão a quem não tem diligência gera irritação e prejuízo.",
+      "temas": ["preguiça", "responsabilidade", "confiança"],
+      "personagens": ["Preguiçoso"]
     },
     "27": {
-      "parafrase": "A pessoa que busca a sabedoria e a justiça em sua vida, com dedicação e esforço sincero, estará se enriquecendo espiritualmente. Esse esforço constante e puro atrai as bênçãos de Deus, assim como o metal precioso, ao ser purificado pelo fogo, revela seu brilho máximo. Busque o bem com fervor, e o bem o encontrará.",
-      "referencias": [
-        "Tiago 1:5",
-        "Salmos 119:105",
-        "Hebreus 12:1"
-      ],
-      "comentario": "O 'temor do Senhor' (יִרְאַת יְהוָה) aqui é o motor da ação correta, a fonte da motivação. O resultado é o 'agradar' ou 'ser agradável' (רָצָה), que significa não apenas aceitação, mas a aquisição de valor. A imagem da purificação do ouro ou prata (בְּצַרְפָם) é uma metáfora poderosa para o refinamento do caráter através da disciplina espiritual.",
-      "temas": [
-        "Busca pela Sabedoria",
-        "Refinamento do Caráter",
-        "Recompensa da Piedade"
-      ],
-      "personagens": [
-        "O Justo",
-        "O Senhor"
-      ]
+      "parafrase": "A reverência diante do SENHOR acrescenta dias à existência, mas a vida dos perversos será encurtada.",
+      "referencias": ["Provérbios 9:11", "Salmos 55:23", "Eclesiastes 7:17"],
+      "comentario": "Como princípio geral da literatura sapiencial, uma vida ordenada pelo temor de Deus preserva a saúde, a paz e a longevidade, enquanto a conduta perversa e violenta frequentemente abrevia os anos de quem a pratica.",
+      "temas": ["temor do SENHOR", "longevidade", "consequências"],
+      "personagens": ["SENHOR", "Perversos"]
     },
     "28": {
-      "parafrase": "Aqueles que confiam plenamente no poder e na provisão de Deus, e colocam Nele toda a sua esperança, verão sua força renovada. Eles não se cansarão como aqueles que dependem apenas de seus próprios músculos, pois terão uma fonte de energia inesgotável vinda do Alto. Eles subirão como águias em pleno voo.",
-      "referencias": [
-        "Isaías 40:31",
-        "Filipenses 4:13",
-        "Salmos 121:1-2"
-      ],
-      "comentario": "Esta é uma promessa de vigor divino. A confiança (בְּטוּחִים) é o ato de se apoiar, de transferir o peso da responsabilidade. A imagem é de quem se apoia em um suporte firme em vez de confiar em suas próprias pernas fatigadas, garantindo que a força não se esgote (לֹא יִיגָע).",
-      "temas": [
-        "Confiança em Deus",
-        "Renovação de Forças",
-        "Fé e Esperança"
-      ],
-      "personagens": [
-        "O Crente Confiante"
-      ]
+      "parafrase": "A expectativa dos justos desemboca em alegria, mas a esperança dos perversos terminará em frustração.",
+      "referencias": ["Provérbios 11:7", "Salmos 112:10", "Romanos 5:5"],
+      "comentario": "A esperança bíblica não é otimismo vazio, mas confiança enraizada na justiça de Deus. Por isso, o futuro do justo é fonte de regozijo, enquanto os planos dos ímpios se desfazem.",
+      "temas": ["esperança", "alegria", "futuro"],
+      "personagens": ["Justos", "Perversos"]
     },
     "29": {
-      "parafrase": "O destino dos indivíduos que agem com malícia, perversidade e arrogância está claramente registrado nas histórias eternas. Suas ações vis são catalogadas minuciosamente no livro da memória divina, e elas testemunharão contra eles no tempo do juízo.",
-      "referencias": [
-        "Apocalipse 20:12",
-        "Salmos 56:8",
-        "Romanos 2:16"
-      ],
-      "comentario": "O 'livro das recordações' (סֵפֶר הַזִּכָּרוֹן) é uma imagem poderosa da onisciência divina. Não há segredo que escape à memória de Deus. Os atos de maldade (כְּזָבִים - mentiras/perversidades) são registrados com precisão para serem confrontados no tribunal celestial.",
-      "temas": [
-        "Prestação de Contas",
-        "A Memória de Deus",
-        "Consequências da Maldade"
-      ],
-      "personagens": [
-        "O Ímpio"
-      ]
+      "parafrase": "O agir do SENHOR é refúgio seguro para os íntegros, mas representa destruição para os que praticam a maldade.",
+      "referencias": ["Salmos 18:30", "Oséias 14:9", "Provérbios 18:10"],
+      "comentario": "O mesmo caminho de Deus — seu governo justo e seus mandamentos — produz efeitos opostos conforme a postura humana: protege e fortalece quem vive em integridade, mas confronta e derruba os praticantes da iniquidade.",
+      "temas": ["refúgio", "integridade", "juízo"],
+      "personagens": ["SENHOR"]
     },
     "30": {
-      "parafrase": "Quando confrontado com a necessidade de ser generoso, o coração egoísta se fecha. A pessoa mesquinha nega alimento ao faminto e impede que o necessitado sacie sua sede, revelando um espírito cruel e fechado à compaixão humana.",
-      "referencias": [
-        "Lucas 6:38",
-        "Isaías 58:7",
-        "2 Coríntios 9:7"
-      ],
-      "comentario": "Este versículo foca na generosidade prática. A recusa em dar pão (לֶחֶם) ou água (מַיִם) ao necessitado não é apenas uma falta de caridade, mas um ato de rebelião contra o princípio divino de cuidado mútuo. A mesquinhez aqui é a negação ativa da misericórdia.",
-      "temas": [
-        "Generosidade",
-        "Compaixão Prática",
-        "Egoísmo"
-      ],
-      "personagens": [
-        "O Mesquinho",
-        "O Pobre/Necessitado"
-      ]
+      "parafrase": "O justo nunca será removido de sua firmeza, mas os perversos não permanecerão na terra.",
+      "referencias": ["Salmos 37:9", "Provérbios 2:21", "Salmos 125:1"],
+      "comentario": "Na perspectiva da aliança com Israel, habitar a terra em paz era sinal concreto da bênção divina. O provérbio reafirma que a estabilidade duradoura pertence aos justos, não aos opressores.",
+      "temas": ["estabilidade", "promessa", "justiça"],
+      "personagens": ["Justo", "Perversos"]
     },
     "31": {
-      "parafrase": "A correção e a repreensão divinas são frequentemente administradas através de instrumentos humanos. Se um servo for advertido por seu mestre com dureza, ele não se revoltará eternamente contra seu senhor, pois entende que a bronca faz parte do processo de aprendizado e serviço.",
-      "referencias": [
-        "Hebreus 12:5-6",
-        "Gálatas 6:1",
-        "Efésios 6:5"
-      ],
-      "comentario": "O contraste é estabelecido entre o servo (עֶבֶד) e o mestre (רַב). Enquanto o servo deve aceitar a repreensão (muitas vezes dura, 'com dureza' - בְּחָרָה), o versículo 32 introduz a exceção para o filho. O servo reconhece a hierarquia de autoridade; o filho, por ser da família, pode ter uma resposta diferente à disciplina.",
-      "temas": [
-        "Autoridade e Serviço",
-        "Aceitação da Correção",
-        "Disciplina"
-      ],
-      "personagens": [
-        "O Servo",
-        "O Mestre"
-      ]
+      "parafrase": "Dos lábios do justo floresce a sabedoria, mas a língua corrompida será arrancada pela raiz.",
+      "referencias": ["Salmos 37:30", "Provérbios 12:19", "Salmos 12:3"],
+      "comentario": "A imagem botânica apresenta a boca do justo como árvore fértil que dá frutos de sabedoria. Em contraste, a fala perversa e enganosa não tem futuro permanente, sendo cortada como erva daninha.",
+      "temas": ["sabedoria", "palavras", "juízo"],
+      "personagens": ["Justo"]
     },
     "32": {
-      "parafrase": "Mas no caso de um filho, a disciplina aplicada pelo pai é diferente. Embora a correção possa ser necessária, ela jamais virá com o mesmo espírito de subjugação ou punição final que se daria a um servo. A disciplina do pai é sempre temperada com o amor da filiação e a esperança de restauração, e não com a fúria da servidão.",
-      "referencias": [
-        "Provérbios 3:11-12",
-        "Hebreus 12:10-11",
-        "Apocalipse 3:19"
-      ],
-      "comentario": "A distinção entre servo e filho (בֵּן) é crucial no pensamento sapiencial. A disciplina paterna, embora possa ser severa ('punir com rigor'), nunca visa a destruição ou a mera submissão de um escravo, mas sim a formação do herdeiro. É uma disciplina baseada no relacionamento familiar, não apenas no contrato de trabalho.",
-      "temas": [
-        "Disciplina Paterna",
-        "Amor Incondicional",
-        "Relação Filial"
-      ],
-      "personagens": [
-        "O Filho",
-        "O Pai"
-      ]
+      "parafrase": "Os lábios do justo sabem expressar o que é benéfico e aceitável, mas a boca dos perversos só produz maldade.",
+      "referencias": ["Colossenses 4:6", "Eclesiastes 10:12", "Efésios 4:29"],
+      "comentario": "O capítulo se encerra retornando ao tema da fala, que permeou grande parte de seus versículos. O justo cultiva sensibilidade para dizer palavras oportunas e agradáveis que edificam, enquanto o perverso destila apenas o que fere e corrompe.",
+      "temas": ["palavras", "graça", "caráter"],
+      "personagens": ["Justo", "Perversos"]
     }
   }
 }
