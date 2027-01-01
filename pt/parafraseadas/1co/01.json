@@ -1,511 +1,225 @@
 {
   "livro": "1 Coríntios",
   "capitulo": 1,
-  "contexto_historico": "A igreja de Corinto, fundada por Paulo em sua segunda viagem missionária (Atos 18), era uma comunidade vibrante, mas cheia de problemas internos. Corinto era uma cidade portuária grega notória por sua riqueza, imoralidade e diversidade filosófica. A carta visa corrigir sérias divisões, imoralidade sexual, disputas legais entre crentes e confusões sobre o uso dos dons espirituais e a Ceia do Senhor. O Capítulo 1 inicia abordando a questão central das divisões na igreja, alimentadas pela atração por oradores carismáticos.",
-  "bloco_tematico": "Saudações e a Crise das Divisões: A Sabedoria da Cruz ✝️🆚🏛️",
+  "contexto_historico": "Escrita por Paulo em Éfeso durante sua terceira viagem missionária (por volta de 55 d.C.), a primeira carta aos Coríntios dirige-se a uma comunidade jovem fundada pelo apóstolo em uma próspera cidade portuária da Acaia, marcada pela diversidade cultural, retórica filosófica e divisões sociais. Informado por membros da casa de Cloe sobre disputas internas, Paulo inicia a carta afirmando a vocação e os dons recebidos em Cristo antes de confrontar o partidarismo e contrastar a sabedoria humana com a mensagem da cruz.",
+  "bloco_tematico": "Saudação apostólica, gratidão pelos dons, apelo contra divisões e a sabedoria da cruz",
   "versiculos": {
     "1": {
-      "parafrase": "Saudações! Eu, Paulo, que fui chamado por uma decisão soberana e incontestável da vontade de Deus para ser apóstolo de Jesus Cristo, o Cristo prometido, escrevo esta carta. E Sostenes, meu companheiro de jornada e fé, também envia sua saudação cordial a vocês, a igreja de Deus reunida em Corinto.",
-      "referencias": [
-        "Romanos 1:1",
-        "Gálatas 1:1"
-      ],
-      "comentario": "Paulo imediatamente estabelece sua autoridade apostólica, não por escolha humana, mas por 'chamado da vontade de Deus' (thelēmatos Theou). Isso é crucial para legitimar as correções que virão. Sostenes é provavelmente um líder da igreja local ou um secretário que acompanhava Paulo.",
-      "temas": [
-        "Saudação Apostólica",
-        "Autoridade Divina",
-        "Igreja Local"
-      ],
-      "personagens": [
-        "Paulo",
-        "Sostenes"
-      ]
+      "parafrase": "Eu, Paulo, convocado pelo propósito de Deus para servir como enviado de Jesus Cristo, junto com o nosso irmão Sóstenes,",
+      "referencias": ["Atos 18:17", "Romanos 1:1", "Gálatas 1:1"],
+      "comentario": "Paulo abre a carta reafirmando sua autoridade apostólica como resultado direto da vontade divina, e não de escolha humana. A menção a Sóstenes, possivelmente o antigo chefe da sinagoga de Corinto citado em Atos 18:17, reforça o vínculo afetivo e pastoral com a congregação.",
+      "temas": ["Apostolado", "Vontade de Deus", "Saudação"],
+      "personagens": ["Paulo", "Sóstenes", "Jesus Cristo", "Deus"]
     },
     "2": {
-      "parafrase": "Esta carta é dirigida especialmente à comunidade de crentes que Deus santificou e separou para Si na cidade de Corinto; uma comunidade que foi tornada pura em Cristo Jesus, o Senhor, e que, assim como todos os santos espalhados por toda parte, clama ao nome dAquele que é Senhor tanto deles quanto nosso.",
-      "referencias": [
-        "Atos 18:1",
-        "1 Pedro 1:15"
-      ],
-      "comentario": "Paulo define o destinatário: 'igreja de Deus' (ekklesia Theou) em Corinto, diferenciando-a do corpo cívico da cidade. Eles são 'santificados' (hegiasmenois), um estado alcançado pela obra de Cristo, não por esforço próprio. A menção de invocar o nome do Senhor Jesus é um marcador de identidade cristã primitiva.",
-      "temas": [
-        "Santificação",
-        "Identidade Cristã",
-        "Comunidade de Fé"
-      ],
-      "personagens": [
-        "Cristo Jesus"
-      ]
+      "parafrase": "escrevo à assembleia pertencente a Deus na cidade de Corinto — àqueles que foram separados em Cristo Jesus e convidados a viver em santidade —, unindo-os a todas as pessoas que, em qualquer parte do mundo, clamam pelo nome de Jesus Cristo, que é o Senhor deles e também o nosso:",
+      "referencias": ["Atos 18:1-11", "Romanos 1:7", "2 Timóteo 2:22"],
+      "comentario": "Mesmo diante de graves falhas morais e conflitos internos na comunidade, Paulo chama os crentes de santificados em Cristo. A santidade aqui indica pertencimento exclusivo a Deus e chamado a uma conduta coerente, em comunhão com todos os discípulos em qualquer lugar.",
+      "temas": ["Igreja", "Santificação", "Universalidade da fé"],
+      "personagens": ["Jesus Cristo", "Deus"]
     },
     "3": {
-      "parafrase": "Que a graça abundante e a paz profunda, que vêm somente de Deus, nosso Pai, e do Senhor Jesus Cristo, nosso Salvador, estejam sempre com todos vocês, fortalecendo sua jornada.",
-      "referencias": [
-        "Romanos 1:7",
-        "Filipenses 4:7"
-      ],
-      "comentario": "A fórmula paulina de bênção: 'Graça e Paz'. A graça (charis) é o favor imerecido, e a paz (eirēnē) é o resultado dessa graça, um estado de bem-estar integral dado por Deus Pai e pelo Senhor Jesus Cristo.",
-      "temas": [
-        "Bênção",
-        "Graça de Deus",
-        "Paz"
-      ],
-      "personagens": [
-        "Deus Pai",
-        "Senhor Jesus Cristo"
-      ]
+      "parafrase": "que o favor imerecido e a verdadeira paz estejam com vocês, vindos de Deus, o nosso Pai, e do Senhor Jesus Cristo.",
+      "referencias": ["Números 6:24-26", "Romanos 1:7", "Efésios 1:2"],
+      "comentario": "A saudação combina o cumprimento grego adaptado para a ideia de graça (charis) com a bênção hebraica de paz (shalom). Ambas procedem da fonte suprema, Deus Pai, e chegam aos crentes por meio do Senhor Jesus Cristo.",
+      "temas": ["Graça", "Paz", "Bênção"],
+      "personagens": ["Deus", "Jesus Cristo"]
     },
     "4": {
-      "parafrase": "Meus olhos e meu coração se enchem de gratidão constante a Deus por cada um de vocês, por causa da maravilhosa obra que Cristo Jesus realizou em suas vidas, mostrando a excelência de sua graça através de suas experiências.",
-      "referencias": [
-        "Efésios 1:15-16",
-        "Colossenses 1:3"
-      ],
-      "comentario": "O agradecimento de Paulo é contínuo ('sempre', pantote). O foco da gratidão é a 'graça de Deus' concedida a eles 'em Cristo Jesus' (en Christō Iēsou), indicando que todo benefício flui através da união com Ele.",
-      "temas": [
-        "Gratidão",
-        "Obra de Cristo",
-        "Excelência da Graça"
-      ],
-      "personagens": [
-        "Paulo",
-        "Cristo Jesus"
-      ]
+      "parafrase": "Expresso continuamente minha gratidão a Deus por causa de vocês, lembrando-me do favor generoso que ele lhes concedeu por meio de Cristo Jesus;",
+      "referencias": ["Romanos 1:8", "Efésios 1:16", "Filipenses 1:3"],
+      "comentario": "Antes de corrigir os desvios da igreja, Paulo reconhece a obra genuína de Deus entre os coríntios. A gratidão não se apoia nos méritos da congregação, mas na graça divina derramada em Cristo.",
+      "temas": ["Gratidão", "Graça"],
+      "personagens": ["Paulo", "Deus", "Jesus Cristo"]
     },
     "5": {
-      "parafrase": "Pois em Cristo vocês foram enriquecidos em tudo: em todas as formas de comunicação verbal e em todo o conhecimento disponível, conforme a verdade de Cristo foi firmemente estabelecida entre vocês, pregada por nós.",
-      "referencias": [
-        "2 Pedro 3:18",
-        "Tito 2:1"
-      ],
-      "comentario": "Os coríntios foram dotados de dons ('en tē logō' – palavra, e 'gnōsei' – conhecimento). A prosperidade aqui não é material, mas espiritual e de testemunho, baseada no 'testemunho de Cristo' (martyria tou Christou) confirmado na comunidade.",
-      "temas": [
-        "Enriquecimento Espiritual",
-        "Conhecimento",
-        "Testemunho"
-      ],
-      "personagens": [
-        "Cristo"
-      ]
+      "parafrase": "pois, unidos a ele, vocês receberam plena riqueza em todos os aspectos, tanto na capacidade de expressar a mensagem quanto em toda compreensão espiritual;",
+      "referencias": ["2 Coríntios 8:7", "Colossenses 1:9", "Colossenses 2:2-3"],
+      "comentario": "Os coríntios valorizavam muito a eloquência e o saber intelectual. Paulo reconhece que eles de fato receberam dons ligados à palavra e ao conhecimento, preparando o terreno para mostrar depois que esses dons devem servir à edificação, e não ao orgulho.",
+      "temas": ["Dons espirituais", "Conhecimento", "Palavra"],
+      "personagens": ["Jesus Cristo"]
     },
     "6": {
-      "parafrase": "Isso significa que vocês não estão em falta em nenhum dom espiritual, enquanto aguardam com fervorosa expectativa a manifestação plena e gloriosa de nosso Senhor Jesus Cristo, nosso Salvador, aqui na Terra.",
-      "referencias": [
-        "Romanos 8:23",
-        "Tiago 5:7-8"
-      ],
-      "comentario": "O dom 'selado' ou 'confirmado' (bebaion) significa que a autenticidade dos dons espirituais (charismata) dos coríntios estava garantida. O ponto culminante dessa esperança é a 'epifania' (manifestação) de Cristo.",
-      "temas": [
-        "Dons Espirituais",
-        "Expectativa Escatológica",
-        "Manifestação de Cristo"
-      ],
-      "personagens": [
-        "Senhor Jesus Cristo"
-      ]
+      "parafrase": "dessa forma, o anúncio a respeito de Cristo foi solidamente comprovado no meio de vocês,",
+      "referencias": ["1 Coríntios 2:1-4", "2 Coríntios 1:21", "1 Tessalonicenses 1:5"],
+      "comentario": "A presença dos dons e a transformação da comunidade funcionavam como confirmação prática de que o evangelho pregado por Paulo era autêntico e operante.",
+      "temas": ["Testemunho", "Evangelho", "Confirmação"],
+      "personagens": ["Jesus Cristo"]
     },
     "7": {
-      "parafrase": "Dessa forma, a chegada Dele os encontra sem deficiência em nada, pois Ele mesmo é quem os sustenta e os aperfeiçoa em todos os aspectos, até o dia em que Ele retornar para a plenitude.",
-      "referencias": [
-        "Filipenses 1:6",
-        "1 Tessalonicenses 5:23"
-      ],
-      "comentario": "Deus é quem assegura que a igreja não careça de nada ('apoleipomenous'), enquanto esperam o retorno. Isso fornece um bálsamo contra a ansiedade sobre a vinda final de Cristo.",
-      "temas": [
-        "Perseverança",
-        "Sustento Divino",
-        "Esperança Firme"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "de modo que não lhes falta nenhuma dádiva espiritual enquanto esperam com expectativa o momento em que nosso Senhor Jesus Cristo se manifestará abertamente.",
+      "referencias": ["Filipenses 3:20", "Tito 2:13", "1 Pedro 1:7"],
+      "comentario": "Os dons espirituais não são um fim em si mesmos, mas provisões temporárias para sustentar a comunidade fiel até o retorno visível de Jesus Cristo.",
+      "temas": ["Dons espirituais", "Segunda vinda", "Esperança"],
+      "personagens": ["Jesus Cristo"]
     },
     "8": {
-      "parafrase": "E Ele, com certeza, os manterá firmes e fortes até o fim, garantindo que vocês estejam irrepreensíveis e sem mancha no Grande Dia de nosso Senhor Jesus Cristo, o nosso Salvador.",
-      "referencias": [
-        "1 Tessalonicenses 5:24",
-        "Judas 1:24"
-      ],
-      "comentario": "Este versículo é uma promessa de perseverança final. Deus é fiel (pistós) para manter o trabalho iniciado. O objetivo é a apresentação 'sem culpa' (anepilēmptous) no dia do julgamento de Cristo.",
-      "temas": [
-        "Fidelidade de Deus",
-        "Perfeição Final",
-        "Julgamento"
-      ],
-      "personagens": [
-        "Senhor Jesus Cristo"
-      ]
+      "parafrase": "É ele também quem os manterá firmes até a consumação final, para que sejam encontrados sem culpa no Dia do nosso Senhor Jesus Cristo.",
+      "referencias": ["Filipenses 1:6", "1 Tessalonicenses 5:23-24", "Judas 1:24"],
+      "comentario": "A perseverança dos crentes depende da sustentação divina. O Dia do Senhor Jesus Cristo remete ao juízo final e à restauração prometida nas Escrituras, quando os fiéis serão apresentados inculpáveis.",
+      "temas": ["Perseverança", "Dia do Senhor", "Irrepreensibilidade"],
+      "personagens": ["Jesus Cristo"]
     },
     "9": {
-      "parafrase": "Pois Deus é fiel; Ele é Aquele que os chamou a participar ativamente da comunhão íntima e eterna com Seu amado Filho, nosso Senhor Jesus Cristo. Essa é uma chamada de fidelidade inegociável.",
-      "referencias": [
-        "Romanos 8:30",
-        "Hebreus 10:23"
-      ],
-      "comentario": "A fidelidade de Deus (pistós ho Theos) é a base da segurança do crente. O chamado é para 'koinōnian' (comunhão, partilha) com Cristo, sublinhando o relacionamento íntimo, e não apenas a crença doutrinária.",
-      "temas": [
-        "Fidelidade",
-        "Comunhão com Cristo",
-        "Chamado Divino"
-      ],
-      "personagens": [
-        "Deus",
-        "Filho"
-      ]
+      "parafrase": "Deus é totalmente confiável; foi ele quem os convocou para participarem de uma parceria viva com o seu Filho, Jesus Cristo, nosso Senhor.",
+      "referencias": ["Deuteronômio 7:9", "1 Coríntios 10:13", "1 João 1:3"],
+      "comentario": "A fidelidade de Deus é a garantia de que o chamado não falhará. O termo grego koinonia expressa comunhão e participação compartilhada na vida e na missão do Filho de Deus.",
+      "temas": ["Fidelidade de Deus", "Comunhão", "Chamado"],
+      "personagens": ["Deus", "Jesus Cristo"]
     },
     "10": {
-      "parafrase": "Meus irmãos e irmãs, suplico enfaticamente a vocês, agora, por autoridade do nosso Senhor Jesus Cristo: falem a mesma linguagem, estejam em total harmonia, e que não haja divisões ou disputas destrutivas entre vocês, mas sim uma unidade completa de pensamento e propósito.",
-      "referencias": [
-        "Efésios 4:3",
-        "Romanos 12:16"
-      ],
-      "comentario": "O tom muda para exortação urgente, iniciada com o apelo 'Parakalō' (Eu suplico). O foco é a unidade. 'Mesmo falar' (ton auton logon laleite) e 'sem cisões' (schismata) aborda a principal doença de Corinto: a facciosismo.",
-      "temas": [
-        "Unidade na Igreja",
-        "Exortação",
-        "Harmonia"
-      ],
-      "personagens": [
-        "Senhor Jesus Cristo"
-      ]
+      "parafrase": "Peço com insistência a vocês, meus irmãos, pela autoridade do nome de nosso Senhor Jesus Cristo, que falem em harmonia uns com os outros e eliminem qualquer racha entre vocês; ao contrário, estejam plenamente ajustados no mesmo modo de pensar e no mesmo propósito.",
+      "referencias": ["Romanos 15:5-6", "2 Coríntios 13:11", "Filipenses 2:2"],
+      "comentario": "Aqui começa o corpo principal da carta. O verbo traduzido por inteiramente unidos (katartizo) era usado para remendar redes ou alinhar ossos deslocados, ilustrando a restauração da unidade quebrada pelas facções.",
+      "temas": ["Unidade", "Harmonia", "Reconciliação"],
+      "personagens": ["Paulo", "Jesus Cristo"]
     },
     "11": {
-      "parafrase": "Isto se faz necessário porque recebi notícias perturbadoras de alguns membros da família de Cloé, indicando que há brigas e desentendimentos sérios em meio a vocês, dividindo a irmandade.",
-      "referencias": [
-        "Gálatas 5:15",
-        "Atos 20:29-30"
-      ],
-      "comentario": "Cloé provavelmente era uma matrona de uma das casas onde as reuniões eram realizadas. 'De Chloēs' sugere que a informação veio de sua casa ou família, confirmando que os problemas eram evidentes até para os de dentro do círculo doméstico.",
-      "temas": [
-        "Fofoca e Divisão",
-        "Conhecimento dos Problemas",
-        "Estrutura Familiar da Igreja"
-      ],
-      "personagens": [
-        "Cloé"
-      ]
+      "parafrase": "Digo isso porque pessoas ligadas à família de Cloe trouxeram notícias a respeito de vocês, informando que existem brigas e rivalidades no meio da congregação.",
+      "referencias": ["1 Coríntios 3:3", "1 Coríntios 11:18", "Tiago 4:1"],
+      "comentario": "Paulo age com transparência ao citar a origem da informação. Cloe provavelmente era uma mulher influente cujos familiares ou servos viajavam entre Corinto e Éfeso.",
+      "temas": ["Contendas", "Transparência", "Cuidado pastoral"],
+      "personagens": ["Paulo", "Cloe"]
     },
     "12": {
-      "parafrase": "A questão é a seguinte: cada um de vocês está declarando lealdade a um líder diferente. Um diz: 'Eu sou do lado de Paulo'; outro se agarra a 'Eu sigo Apolo'; e, mais lamentável ainda, há quem diga: 'Eu sou fiel a Pedro'; e, para completar a confusão, outros afirmam: 'Eu sou exclusivo de Cristo'.",
-      "referencias": [
-        "Gálatas 2:9",
-        "Romanos 16:21"
-      ],
-      "comentario": "Este é o cerne da divisão: a glorificação de líderes humanos (Paulo, Apolo, Cefas/Pedro) sobre a união em Cristo. O último grupo, 'somos de Cristo', embora pareça mais espiritual, ainda denota separação dos demais grupos.",
-      "temas": [
-        "Facciosismo",
-        "Autoridade de Líderes",
-        "Submissão a Cristo"
-      ],
-      "personagens": [
-        "Paulo",
-        "Apolo",
-        "Cefas (Pedro)",
-        "Cristo"
-      ]
+      "parafrase": "Estou falando do hábito de cada grupo declarar: 'Eu sigo Paulo', outro 'Eu sigo Apolo', outro 'Eu sigo Cefas', e ainda outro 'Eu sigo somente a Cristo'.",
+      "referencias": ["Atos 18:24-28", "1 Coríntios 3:4-6", "Gálatas 2:9"],
+      "comentario": "A igreja havia importado o costume grego de formar partidos em torno de mestres admirados. Paulo (o fundador), Apolo (o pregador eloquente de Alexandria) e Cefas (Pedro) não competiam entre si, mas eram usados como bandeiras por seguidores imaturos; até o nome de Cristo era usado por um grupo com espírito exclusivista.",
+      "temas": ["Divisões", "Partidarismo", "Liderança"],
+      "personagens": ["Paulo", "Apolo", "Cefas", "Jesus Cristo"]
     },
     "13": {
-      "parafrase": "Como assim, Cristo está dividido entre vocês? Será que Paulo foi crucificado em favor de algum de vocês? Ou será que vocês foram batizados todos em nome exclusivo de Paulo? Isso é absurdo!",
-      "referencias": [
-        "2 Coríntios 10:13",
-        "Gálatas 6:12"
-      ],
-      "comentario": "Paulo usa um raciocínio retórico chocante: o escândalo da crucificação (skandala) foi central à sua pregação (v. 18). Se Cristo está dividido, Ele não é mais o Cristo crucificado. O batismo ('baptisthēte') é em nome do Pai, Filho e Espírito Santo, não de um homem.",
-      "temas": [
-        "Absurdidade da Divisão",
-        "Centralidade da Cruz",
-        "Batismo"
-      ],
-      "personagens": [
-        "Cristo",
-        "Paulo"
-      ]
+      "parafrase": "Por acaso Cristo foi repartido em pedaços? Foi Paulo quem morreu na cruz em benefício de vocês? Ou vocês foram mergulhados no batismo em nome de Paulo?",
+      "referencias": ["Efésios 4:4-5", "1 Coríntios 6:19-20", "Gálatas 2:20"],
+      "comentario": "Com três perguntas retóricas incisivas, Paulo expõe o absurdo das facções: somente Cristo morreu pela igreja e somente ao seu nome pertencem os batizados.",
+      "temas": ["Unidade em Cristo", "Cruz", "Batismo"],
+      "personagens": ["Jesus Cristo", "Paulo"]
     },
     "14": {
-      "parafrase": "Agradeço a Deus o fato de eu não ter batizado a nenhum de vocês, exceto Crispo e Gaio, para que ninguém possa alegar que foi batizado em meu nome particular.",
-      "referencias": [
-        "Atos 18:8",
-        "Romanos 16:23"
-      ],
-      "comentario": "Paulo ressalta que sua função não era 'batizar' como um ritual de afiliação, mas pregar o Evangelho. Crispo (chefe da sinagoga) e Gaio (hospedeiro de Paulo em Corinto) são exceções conhecidas, mas Paulo usa isso para evitar qualquer confusão de lealdade.",
-      "temas": [
-        "Função do Apóstolo",
-        "Batismo",
-        "Evangelismo"
-      ],
-      "personagens": [
-        "Deus",
-        "Crispo",
-        "Gaio",
-        "Paulo"
-      ]
+      "parafrase": "Fico aliviado e grato a Deus por não ter batizado nenhum de vocês, com exceção de Crispo e de Gaio,",
+      "referencias": ["Atos 18:8", "Romanos 16:23", "1 Coríntios 1:15-16"],
+      "comentario": "Crispo fora o líder da sinagoga em Corinto que creu no evangelho, e Gaio era um hospedeiro generoso da igreja local. Paulo não desvaloriza o batismo, mas agradece por não ter dado margem a acusações de formar discípulos para si mesmo.",
+      "temas": ["Batismo", "Humildade ministerial"],
+      "personagens": ["Paulo", "Deus", "Crispo", "Gaio"]
     },
     "15": {
-      "parafrase": "Assim, ninguém pode argumentar que pertence à facção de Paulo, porque eu não batizei ninguém além daqueles dois.",
-      "referencias": [
-        "Gálatas 1:8"
-      ],
-      "comentario": "Reforço direto da exclusividade de Cristo como o único batizador em termos de afiliação à igreja, usando o fato do batismo limitado como prova.",
-      "temas": [
-        "Prevenção de Facciosismo",
-        "Lealdade Exclusiva"
-      ],
-      "personagens": [
-        "Paulo"
-      ]
+      "parafrase": "evitando assim que alguém possa afirmar que foi batizado sob a minha própria autoridade.",
+      "referencias": ["Mateus 28:19", "Atos 19:5"],
+      "comentario": "O batismo cristão liga o crente exclusivamente ao Senhor, jamais ao ministro que realiza a cerimônia.",
+      "temas": ["Batismo", "Fidelidade a Cristo"],
+      "personagens": ["Paulo"]
     },
     "16": {
-      "parafrase": "Ah, sim, eu me lembro! Eu também batizei a família de Estéfanas. Além deles, não me recordo de ter batizado mais ninguém da comunidade de Corinto.",
-      "referencias": [
-        "Gálatas 1:17",
-        "Romanos 16:17"
-      ],
-      "comentario": "Paulo menciona a casa de Estéfanas, que ele havia batizado anteriormente (mencionado em 16:17). Isso parece contradizer ligeiramente o v. 14 ('exceto Crispo e Gaio'), indicando que ele está listando aqueles que poderiam ser citados como 'seus batizados' para focar no princípio, não na lista completa.",
-      "temas": [
-        "Memória Pastoral",
-        "Fundação da Igreja"
-      ],
-      "personagens": [
-        "Estéfanas",
-        "Paulo"
-      ]
+      "parafrase": "É verdade que também batizei os membros da casa de Estéfanas; fora esses, não me recordo de ter batizado mais ninguém ali.",
+      "referencias": ["1 Coríntios 16:15-17", "Atos 16:15", "Atos 16:33"],
+      "comentario": "A correção espontânea de Paulo evidencia o caráter natural e autêntico de uma carta ditada. Estéfanas e sua casa foram os primeiros convertidos da Acaia e serviam dedicadamente aos irmãos.",
+      "temas": ["Batismo", "Serviço cristão"],
+      "personagens": ["Paulo", "Estéfanas"]
     },
     "17": {
-      "parafrase": "Pois Cristo não me enviou para que eu batizasse, mas sim para que eu anunciasse a mensagem do Evangelho. E isso deveria ser feito sem a ostentação de uma retórica humana sofisticada e vazia, para que a força da cruz de Cristo não fosse diminuída ou neutralizada.",
-      "referencias": [
-        "Colossenses 2:8",
-        "1 Pedro 1:23"
-      ],
-      "comentario": "Paulo contrasta o papel de 'batizar' (que pode gerar afiliação humana) com 'pregar o evangelho' (kēryssein to euangelion). Ele evita a 'sofisticação da palavra' (sophia logou), temendo que a arte da oratória ofusque o poder salvífico da mensagem.",
-      "temas": [
-        "Pregação do Evangelho",
-        "Simplicidade da Mensagem",
-        "Poder da Cruz"
-      ],
-      "personagens": [
-        "Cristo"
-      ]
+      "parafrase": "Afinal, Cristo não me comissionou prioritariamente para realizar batismos, mas para anunciar as boas-novas — e não com discursos sofisticados de retórica humana, para que a mensagem da cruz de Cristo não perca a sua força real.",
+      "referencias": ["1 Coríntios 2:1-5", "2 Coríntios 10:10", "Romanos 1:16"],
+      "comentario": "Na cultura greco-romana, a arte da persuasão verbal (sofística) podia impressionar ouvintes sem exigir transformação real. Se o evangelho dependesse de brilho retórico, a fé se apoiaria no orador e esvaziaria o poder da cruz.",
+      "temas": ["Pregação", "Evangelho", "Cruz"],
+      "personagens": ["Paulo", "Jesus Cristo"]
     },
     "18": {
-      "parafrase": "Porque a mensagem da cruz, aquela que fala da crucificação de Cristo, pode até parecer tolice, uma loucura completa, para aqueles que estão perecendo, presos no caminho da destruição. Mas para nós, que estamos sendo salvos, ela é o poder real e divino de Deus!",
-      "referencias": [
-        "Romanos 1:16",
-        "Hebreus 2:3"
-      ],
-      "comentario": "O conceito da 'palavra da cruz' (ho logos ho tou staurou) é central. Para o mundo grego, a crucificação era o opróbrio máximo; logo, o Evangelho era 'mōria' (tolice). Para os crentes, é 'dynamis Theou' (poder de Deus).",
-      "temas": [
-        "Tolice da Cruz",
-        "Poder Salvífico",
-        "Perdição vs. Salvação"
-      ],
-      "personagens": [
-        "Cristo"
-      ]
+      "parafrase": "De fato, o anúncio da cruz parece um completo absurdo para aqueles que caminham para a destruição; contudo, para nós que estamos sendo resgatados, essa mesma mensagem é a manifestação do poder de Deus.",
+      "referencias": ["Romanos 1:16", "2 Coríntios 2:15-16", "1 Coríntios 1:23-24"],
+      "comentario": "A cruz divide a humanidade em dois grupos definidos pela resposta ao evangelho. O que o mundo julga tolice revela-se o instrumento eficaz da salvação divina.",
+      "temas": ["Cruz", "Salvação", "Poder de Deus"],
+      "personagens": ["Deus"]
     },
     "19": {
-      "parafrase": "As Escrituras Sagradas já haviam profetizado isso, quando dizem: 'Destruirei a sabedoria dos sábios e anularei a inteligência dos intelectuais e dos peritos'. Assim está escrito.",
-      "referencias": [
-        "Isaías 29:14",
-        "Jeremias 8:9"
-      ],
-      "comentario": "Paulo usa uma citação complexa, que combina elementos de Isaías 29:14 com possíveis ecos de Jeremias 8:9. O ponto é que a filosofia humana falha em encontrar Deus; Deus escolhe anular a sabedoria humana.",
-      "temas": [
-        "Profecia Cumprida",
-        "Sabedoria Humana vs. Divina",
-        "Anulação da Inteligência"
-      ],
-      "personagens": []
+      "parafrase": "Isso cumpre o que as Escrituras declaram: 'Vou arruinar o saber dos entendidos e desfazer o raciocínio dos intelectuais'.",
+      "referencias": ["Isaías 29:14", "Jó 5:12-13", "Jeremias 8:9"],
+      "comentario": "Paulo cita Isaías 29:14, quando Deus frustrou os planos políticos dos conselheiros de Judá que confiavam na própria astúcia em vez de confiar no Senhor. O mesmo princípio se aplica à salvação na cruz.",
+      "temas": ["Sabedoria humana", "Soberania de Deus", "Escrituras"],
+      "personagens": ["Deus"]
     },
     "20": {
-      "parafrase": "Onde está agora o sábio? Onde está o escriba, aquele que copiava os textos sagrados com erudição? Onde está o grande questionador deste tempo presente? Não é evidente que Deus transformou toda a aparente sabedoria deste mundo em pura tolice?",
-      "referencias": [
-        "Jó 12:17",
-        "Isaías 33:18"
-      ],
-      "comentario": "Uma série de perguntas retóricas direcionadas às classes cultas de Corinto. O 'sofos' (sábio), o 'grammateus' (escriba/doutor da lei) e o 'exetastēs' (investigador/arguidor) são colocados em xeque pela revelação divina.",
-      "temas": [
-        "Questionamento Retórico",
-        "Sábios do Mundo",
-        "Revelação"
-      ],
-      "personagens": []
+      "parafrase": "Onde ficou o filósofo? Onde está o especialista na Lei? Onde se escondeu o grande debatedor desta era? Acaso Deus não expôs como insensatez toda a sabedoria deste mundo?",
+      "referencias": ["Isaías 19:12", "Isaías 33:18", "Isaías 44:25"],
+      "comentario": "Ecoando perguntas de Isaías 33:18, Paulo desafia tanto a erudição judaica (o escriba) quanto a filosofia grega (o sábio e o debatedor). Nenhum sistema humano conseguiu alcançar a reconciliação com Deus.",
+      "temas": ["Sabedoria do mundo", "Juízo divino"],
+      "personagens": ["Deus"]
     },
     "21": {
-      "parafrase": "Isso aconteceu porque, com toda a sua sabedoria mundana, o mundo não conseguiu reconhecer a Deus através de suas próprias investigações. Assim, Deus decidiu que seria do Seu agrado salvar aqueles que creem, utilizando o método que o mundo considerou a maior das loucuras: a pregação do Evangelho.",
-      "referencias": [
-        "Atos 17:27",
-        "Romanos 1:28"
-      ],
-      "comentario": "A incredulidade não foi por falta de evidência (como visto em Romanos 1), mas por falha em reconhecer o Criador. A salvação, portanto, acontece através da 'pregação', um ato de fé baseado na revelação.",
-      "temas": [
-        "Reconhecimento de Deus",
-        "Salvação pela Fé",
-        "Método Divino"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "Pois, dentro do plano sábio de Deus, a humanidade não conseguiu conhecê-lo por meio da sua própria inteligência; por isso, Deus decidiu salvar os que depositam fé nele por intermédio de uma mensagem proclamada que o mundo considera tolice.",
+      "referencias": ["Mateus 11:25", "Romanos 1:21-22", "Atos 17:27-30"],
+      "comentario": "O caminho para conhecer a Deus não é a especulação intelectual, mas a fé na proclamação (kerygma) do evangelho. A aparente loucura não está na falta de coerência da pregação, mas no fato de ela contradizer o orgulho humano.",
+      "temas": ["Sabedoria de Deus", "Fé", "Salvação"],
+      "personagens": ["Deus"]
     },
     "22": {
-      "parafrase": "Os judeus, com sua busca por sinais visíveis e evidências miraculosas, exigem maravilhas espetaculares para crer. Os gentios, por sua vez, buscam incessantemente por uma filosofia profunda e racional, um caminho de sabedoria terrena.",
-      "referencias": [
-        "João 4:48",
-        "Atos 17:18"
-      ],
-      "comentario": "Paulo polariza a oposição: os judeus (que viam milagres como sinal messiânico) e os gregos (que buscavam a filosofia). Ambos procuram algo *diferente* da cruz.",
-      "temas": [
-        "Exigência Judaica (Sinais)",
-        "Busca Grega (Sabedoria)",
-        "Oposição ao Evangelho"
-      ],
+      "parafrase": "Enquanto os judeus exigem demonstrações miraculosas e os gregos procuram sistemas filosóficos elaborados,",
+      "referencias": ["Mateus 12:38", "Mateus 16:1", "Atos 17:18-21"],
+      "comentario": "Paulo resume as duas grandes expectativas religiosas e culturais de sua época: a busca judaica por sinais espetaculares de poder messiânico e a busca grega por sabedoria racional.",
+      "temas": ["Sinais", "Filosofia", "Expectativas humanas"],
       "personagens": []
     },
     "23": {
-      "parafrase": "Mas nós pregamos a Cristo crucificado! Para os judeus, isso é um tropeço escandaloso, algo que os faz tropeçar e cair. Para os gentios, é a definição máxima de loucura, algo que os faz rir com desprezo.",
-      "referencias": [
-        "Isaías 8:14",
-        "Mateus 11:6"
-      ],
-      "comentario": "O 'skandalon' (pedra de tropeço) para os judeus era o Messias ser executado vergonhosamente. Para os gentios, era 'mōria' (loucura). A mensagem central da cruz é um obstáculo para a razão e a tradição.",
-      "temas": [
-        "Tropeço",
-        "Escândalo da Cruz",
-        "Desprezo Gentio"
-      ],
-      "personagens": [
-        "Cristo crucificado"
-      ]
+      "parafrase": "nós anunciamos um Messias que foi executado numa cruz — algo ofensivo e inaceitável para os judeus, e um disparate para os povos não judeus.",
+      "referencias": ["Deuteronômio 21:23", "Gálatas 3:13", "Gálatas 5:11"],
+      "comentario": "Para os judeus, um Messias crucificado parecia contradizer Deuteronômio 21:23, que associava o madeiro à maldição. Para os gentios, a crucificação era a morte mais vergonhosa, reservada a escravos e rebeldes.",
+      "temas": ["Cruz", "Escândalo", "Evangelho"],
+      "personagens": ["Jesus Cristo"]
     },
     "24": {
-      "parafrase": "No entanto, para aqueles que são chamados por Deus, sejam eles judeus ou gentios, o Cristo pregado – mesmo crucificado – é o poder de Deus e a manifestação da sabedoria suprema de Deus.",
-      "referencias": [
-        "Efésios 2:1",
-        "Romanos 8:30"
-      ],
-      "comentario": "Este versículo é o clímax da seção. Para os 'chamados' (klētois), a mesma mensagem que é tolice para os de fora torna-se 'dynamis Theou' e 'sophia Theou'. O chamado divino supera a rejeição humana.",
-      "temas": [
-        "Poder na Chamada",
-        "Sabedoria Divina Revelada",
-        "Unidade dos Chamados"
-      ],
-      "personagens": [
-        "Deus",
-        "Cristo"
-      ]
+      "parafrase": "Contudo, para aqueles que atenderam ao chamado de Deus, sejam judeus ou gregos, anunciamos Cristo como a verdadeira expressão do poder de Deus e da sabedoria de Deus.",
+      "referencias": ["Romanos 1:16", "Colossenses 2:3", "1 Coríntios 1:30"],
+      "comentario": "Na cruz, Cristo responde de maneira inesperada às buscas mais profundas: ele é o poder divino que vence o pecado e a morte, e a sabedoria divina que realiza a redenção com justiça e graça.",
+      "temas": ["Cristo", "Poder de Deus", "Sabedoria de Deus"],
+      "personagens": ["Jesus Cristo", "Deus"]
     },
     "25": {
-      "parafrase": "Isso se dá porque a aparente fraqueza e tolice das coisas de Deus são, na verdade, muito mais profundas e eficazes do que qualquer coisa que os humanos possam conceber como força ou sabedoria. O que parece fraco em Deus é invencível!",
-      "referencias": [
-        "Isaías 55:8",
-        "2 Coríntios 12:9"
-      ],
-      "comentario": "Conclusão paradoxal: A loucura de Deus é mais sábia que a sabedoria humana. A fraqueza de Deus (ilustrada pela cruz) supera a força humana. Este é o princípio teológico da inversão de valores divinos.",
-      "temas": [
-        "Paradoxo Divino",
-        "Inversão de Valores",
-        "Sabedoria Superior"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "Pois aquilo que parece insensatez da parte de Deus supera toda a sabedoria humana, e aquilo que parece fragilidade da parte de Deus tem mais força do que todo poder humano.",
+      "referencias": ["2 Coríntios 13:4", "Isaías 55:8-9", "Romanos 11:33"],
+      "comentario": "Paulo usa um paradoxo marcante: não que exista tolice ou fraqueza real em Deus, mas o método da cruz — julgado fraco e insensato pelos padrões humanos — derrota o pecado e a morte onde toda força humana fracassou.",
+      "temas": ["Paradoxo da cruz", "Soberania de Deus"],
+      "personagens": ["Deus"]
     },
     "26": {
-      "parafrase": "Olhem só para a situação de vocês, irmãos, quando foram chamados por Cristo! Não havia uma multidão de sábios segundo os padrões do mundo, nem muitos que governavam com poder, nem tantos nascidos em famílias nobres e influentes. Pelo contrário, Deus escolheu propositalmente o que era humilde, o que era desprezado, o que parecia fraco e insignificante aos olhos da sociedade da época, para que ninguém pudesse se gabar de ter alcançado a fé por sua própria força ou status social. 👑➡️🌾",
-      "referencias": [
-        "Isaías 29:19",
-        "Tiago 2:5"
-      ],
-      "comentario": "Paulo estabelece um contraste fundamental entre a 'sabedoria do mundo' (sofia) e a sabedoria divina. O termo grego para 'chamados' é 'kletos', indicando um chamado soberano de Deus. A lista ('nem muitos sábios', 'nem muitos poderosos', 'nem muitos nobres') demonstra que a Igreja primitiva era majoritariamente composta por pessoas da base social, prevenindo a arrogância baseada em mérito humano. A escolha divina visa 'anientar' (destruir/anular) a glória humana.",
-      "temas": [
-        "Vocação",
-        "Humildade",
-        "Contraste entre o Mundo e Deus"
-      ],
-      "personagens": [
-        "Apóstolo Paulo",
-        "Irmãos em Corinto"
-      ]
+      "parafrase": "Irmãos, observem a condição em que vocês estavam quando foram chamados: segundo os critérios humanos, não havia entre vocês muitos intelectuais, nem muitas pessoas influentes, nem muitos vindos de famílias aristocráticas.",
+      "referencias": ["Mateus 11:25", "Tiago 2:5", "João 7:48"],
+      "comentario": "Paulo convida os coríntios a olharem para a própria composição social da igreja. Embora houvesse alguns membros de destaque, a maioria pertencia às camadas simples e marginalizadas da sociedade romana.",
+      "temas": ["Vocação", "Humildade", "Critérios de Deus"],
+      "personagens": ["Paulo"]
     },
     "27": {
-      "parafrase": "Mas Deus, em Sua sabedoria soberana, fez exatamente o oposto: Ele escolheu deliberadamente as coisas que o mundo considerava tolas e fracas. Por quê? Para que pudesse envergonhar e deixar no chão aqueles que se vangloriavam de sua própria inteligência e força. Ele pegou o que era irrelevante para a sociedade e o elevou, confundindo os poderosos. 🔨🤯",
-      "referencias": [
-        "Provérbios 3:34",
-        "Romanos 1:20"
-      ],
-      "comentario": "O verbo grego 'exelaxen' (escolheu) carrega um peso de seleção intencional. Paulo usa 'mōra' (tolas, tolices) para descrever aquilo que o mundo considerava absurdo, especialmente a mensagem da Cruz. O objetivo é claro: humilhar o orgulho intelectual e social ('kautēsas') dos coríntios cultos.",
-      "temas": [
-        "Sabedoria Divina",
-        "Confusão do Orgulho Humano",
-        "Poder de Deus"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "Pelo contrário, Deus elegeu o que a sociedade classifica como tolo para deixar envergonhados os que se julgam sábios, e elegeu o que o mundo considera frágil para deixar sem argumento os poderosos.",
+      "referencias": ["Salmos 8:2", "2 Coríntios 12:9", "Mateus 21:16"],
+      "comentario": "A escolha divina inverte deliberadamente a pirâmide de prestígio humano, mostrando que o valor espiritual não nasce de status, inteligência ou influência social.",
+      "temas": ["Eleição", "Inversão de valores", "Graça"],
+      "personagens": ["Deus"]
     },
     "28": {
-      "parafrase": "Deus escolheu o que é considerado de baixa estirpe, desprezado, e até mesmo o que não existe mais — aquilo que a sociedade havia descartado ou nem sequer considerava importante. Ele fez isso para que ninguém, sob nenhuma circunstância, pudesse sequer sonhar em se apresentar diante de Deus vangloriando-se de qualquer conquista pessoal ou posição alcançada. 🚫🏆",
-      "referencias": [
-        "Salmos 145:3",
-        "Romanos 4:17"
-      ],
-      "comentario": "A adição de 'ousantos' (o que não é, o inexistente) reforça a ideia de que a base da fé não está em estruturas terrenas. A frase 'para que ninguém se glorie diante de Deus' é o clímax da teologia da graça neste trecho. O foco é inteiramente na obra de Cristo e não na performance do receptor.",
-      "temas": [
-        "Graça Soberana",
-        "Exclusão da Auto-glorificação",
-        "Valorização do Desprezado"
-      ],
-      "personagens": [
-        "Deus"
-      ]
+      "parafrase": "Deus também escolheu aquilo que o mundo enxerga como sem prestígio, desprezível e até inexistente, a fim de anular aquilo que o mundo valoriza como grande e importante,",
+      "referencias": ["Romanos 4:17", "Lucas 1:52-53", "1 Samuel 2:7-8"],
+      "comentario": "Assim como Deus chama à existência o que não existe, ele levanta os desprezados para mostrar que as grandezas deste mundo são passageiras e vazias diante do seu propósito.",
+      "temas": ["Humildade", "Soberania de Deus", "Graça"],
+      "personagens": ["Deus"]
     },
     "29": {
-      "parafrase": "O propósito de tudo isso é que nenhum ser humano possa reivindicar qualquer crédito perante Ele. É uma regra estabelecida por Deus, e não um acidente da história. O reconhecimento e a honra devem pertencer exclusivamente ao Criador, e não à criatura que Ele salvou. ✋🛑",
-      "referencias": [
-        "Efésios 2:8-9",
-        "Filipenses 2:10-11"
-      ],
-      "comentario": "Paulo conclui a argumentação sobre a eliminação da 'eulogia' (glorificação humana). A razão teológica é que a salvação deve refletir a glória de Deus (doxa). Se a fé dependesse de inteligência ou poder, o mérito seria transferido para o homem, o que anularia a soberania de Deus no ato salvífico.",
-      "temas": [
-        "Glória de Deus",
-        "Mérito vs. Graça",
-        "Soberania"
-      ],
-      "personagens": [
-        "Homem",
-        "Deus"
-      ]
+      "parafrase": "com o objetivo de que nenhum ser humano encontre motivo para se gabar diante de Deus.",
+      "referencias": ["Romanos 3:27", "Efésios 2:8-9", "Jeremias 9:23"],
+      "comentario": "Toda a obra da salvação é estruturada para eliminar a autossuficiência e o orgulho humano. Diante de Deus, ninguém pode apresentar credenciais próprias.",
+      "temas": ["Humildade", "Graça", "Combate ao orgulho"],
+      "personagens": ["Deus"]
     },
     "30": {
-      "parafrase": "Mas, meus amigos, vocês não estão em Cristo Jesus apenas por um acaso ou por mérito próprio! É Deus quem nos colocou dentro da união com Jesus Cristo. Ele, por Sua vontade, tornou Jesus a nossa base, a nossa fundação, a nossa realidade salvadora. ⚓️🌟",
-      "referencias": [
-        "João 14:6",
-        "Colossenses 1:27"
-      ],
-      "comentario": "Aqui, a discussão muda do 'por que Deus escolheu os fracos' para 'o que Cristo representa para nós'. 'Ginomai' (tornou-se) enfatiza a obra ativa de Deus. Cristo é apresentado como a fonte tripla de nossa posição: Sabedoria (Sofia), Retidão (Dikaiosyne) e Santificação (Hagiasmos). Estes não são dons adquiridos, mas características inerentes a Cristo que nos são imputadas.",
-      "temas": [
-        "Cristocêntrismo",
-        "A Identidade em Cristo",
-        "Sabedoria e Retidão"
-      ],
-      "personagens": [
-        "Jesus Cristo",
-        "Irmãos"
-      ]
+      "parafrase": "É por iniciativa dele que vocês agora pertencem a Cristo Jesus, o qual foi estabelecido por Deus para ser a nossa verdadeira sabedoria, a nossa justiça, a nossa santificação e a nossa libertação definitiva;",
+      "referencias": ["Jeremias 23:5-6", "Romanos 3:24", "Efésios 1:7"],
+      "comentario": "Paulo sintetiza o que o crente recebe em Cristo: sabedoria que ilumina o propósito de Deus, justiça que declara o pecador perdoado, santificação que o separa para Deus e redenção que o liberta plenamente.",
+      "temas": ["Justiça", "Santificação", "Redenção", "Sabedoria"],
+      "personagens": ["Deus", "Jesus Cristo"]
     },
     "31": {
-      "parafrase": "E isso acontece para que, como as Escrituras antigas profetizaram, aquele que deseja se gabar ou se orgulhar, se orgulhe apenas e exclusivamente do Senhor! A única coisa digna de nossa exaltação é o que Deus fez em nós através de Seu Filho. O foco deve estar sempre no Mestre, nunca no aprendiz. 🙌❤️",
-      "referencias": [
-        "Jeremias 9:23-24",
-        "Apocalipse 5:12"
-      ],
-      "comentario": "Este versículo é uma citação direta (ou um poderoso eco) de Jeremias 9:23-24. Paulo utiliza a profecia do Antigo Testamento para legitimar seu argumento. O mandamento final é: se for para se gabar, que seja apenas no Senhor ('en Kyrio'). Isto resolve toda a tensão sobre o orgulho em Corinto, redirecionando toda a honra para a fonte da salvação.",
-      "temas": [
-        "Exaltação do Senhor",
-        "Referência Bíblica",
-        "Foco na Salvação"
-      ],
-      "personagens": [
-        "O Senhor"
-      ]
+      "parafrase": "para que se realize exatamente o que está registrado nas Escrituras: 'Quem quiser se orgulhar de algo, orgulhe-se somente no Senhor'.",
+      "referencias": ["Jeremias 9:23-24", "2 Coríntios 10:17", "Gálatas 6:14"],
+      "comentario": "Citando de forma resumida Jeremias 9:23-24, Paulo conclui o argumento contra as facções: se tudo o que temos vem de Deus em Cristo, não há espaço para exaltar líderes humanos ou a nós mesmos, mas apenas ao Senhor.",
+      "temas": ["Glória a Deus", "Humildade", "Escrituras"],
+      "personagens": ["Deus"]
     }
   }
 }
