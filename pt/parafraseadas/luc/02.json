@@ -1,238 +1,859 @@
 {
   "livro": "Lucas",
   "capitulo": 2,
-  "contexto_historico": "Ver contexto anterior em Lucas 1. O capítulo 2 narra o nascimento de Jesus em Belém, a visita dos pastores, a apresentação no Templo (com Simeão e Ana), e o episódio de Jesus aos doze anos no Templo. A datação pelo decreto de Augusto ancora o nascimento de Jesus na história do Império Romano. Lucas é o único evangelista que narra a infância de Jesus além do nascimento.",
-  "bloco_tematico": "O nascimento em Belém, os pastores, a apresentação e o menino no Templo",
+  "contexto_historico": "O capítulo 2 de Lucas situa o nascimento e a infância de Jesus no cenário político do Império Romano sob César Augusto e na vida religiosa de Israel sob a Lei de Moisés. O relato começa com o recenseamento imperial que conduz José e Maria de Nazaré, na Galileia, até Belém, na Judeia, cidade ligada à linhagem de Davi. Depois do nascimento humilde e do anúncio aos pastores nos campos, Lucas destaca a fidelidade dos pais às prescrições mosaicas — a circuncisão ao oitavo dia, a purificação e a apresentação do primogênito no templo em Jerusalém —, onde Simeão e Ana reconhecem o Messias prometido. O capítulo encerra-se com o único episódio canônico da adolescência de Jesus, aos doze anos, durante a peregrinação da Páscoa em Jerusalém, revelando sua consciência filial diante de Deus e sua obediência no lar em Nazaré.",
+  "bloco_tematico": "O nascimento de Jesus em Belém, a adoração dos pastores, a apresentação no templo com os testemunhos de Simeão e Ana, e o menino Jesus aos doze anos em Jerusalém",
   "versiculos": {
     "1": {
-      "parafrase": "Naqueles dias saiu um decreto de César Augusto ordenando o recenseamento de todo o Império.",
+      "parafrase": "Por essa época, o imperador César Augusto baixou uma ordem oficial determinando que se fizesse o registro de todos os habitantes do território romano.",
       "referencias": [
-        "Atos 5:37",
-        "Jó 11:48"
+        "Lucas 3:1",
+        "Atos 5:37"
       ],
-      "comentario": "Lucas ancora o nascimento de Jesus no maior evento político de seu tempo — o censo imperial de Augusto. César Augusto reinou de 27 a.C. a 14 d.C. A data exata do censo e sua relação com Quirino têm sido debatidas por historiadores, sem consenso definitivo.",
+      "comentario": "César Augusto (Otaviano) governou o Império Romano entre 27 a.C. e 14 d.C. Recenseamentos imperiais serviam para fins fiscais e administrativos. Lucas vincula o nascimento de Jesus à história mundial, mostrando que o decreto de um governante pagão serviu, na providência divina, para cumprir a profecia acerca de Belém.",
       "temas": [
-        "César Augusto",
-        "Decreto imperial",
-        "Ancoragem histórica"
+        "providência divina",
+        "história romana",
+        "recenseamento"
       ],
       "personagens": [
         "César Augusto"
       ]
     },
     "2": {
-      "parafrase": "Este foi o primeiro recenseamento, quando Quirino era governador da Síria.",
+      "parafrase": "Esse levantamento populacional foi o primeiro realizado durante o período em que Quirino exercia o governo da província da Síria.",
       "referencias": [
         "Atos 5:37"
       ],
-      "comentario": "Quirino foi governador da Síria em 6-7 d.C. — data que cria dificuldade histórica, pois Herodes morreu em 4 a.C. Lucas pode referir-se a um censo anterior durante uma administração anterior de Quirino, ou a uso de terminologia diferente do que os estudiosos modernos empregam.",
+      "comentario": "Públio Sulpício Quirino foi legado romano na Síria e é conhecido por um censo posterior em 6 d.C., mencionado em Atos 5:37. Lucas especifica que este foi o primeiro recenseamento associado à administração de Quirino na região, situando o evento no contexto administrativo da província síria, da qual a Judeia dependia.",
       "temas": [
-        "Quirino",
-        "Governador da Síria",
-        "Questão histórica"
+        "cronologia bíblica",
+        "governo romano"
       ],
-      "personagens": []
+      "personagens": [
+        "Quirino"
+      ]
     },
     "3": {
-      "parafrase": "E todos iam para ser recenseados, cada um para a sua própria cidade.",
+      "parafrase": "Em obediência à ordem, cada pessoa se deslocava até a localidade de origem da sua família para efetuar o cadastro.",
       "referencias": [
-        "Marcos 11:1",
-        "Atos 2:5"
+        "Lucas 2:1",
+        "Lucas 2:4"
       ],
-      "comentario": "O recenseamento para a cidade de origem era prática do censo romano — cada um retornava à cidade de registro familiar. Para José, isso significava Belém da Judeia.",
+      "comentario": "No mundo judaico, a identidade tribal e ancestral continuava fortemente ligada às cidades de origem familiar. O deslocamento para o registro refletia a adaptação romana aos costumes locais de organização genealógica na Judeia e na Galileia.",
       "temas": [
-        "Retorno à cidade natal",
-        "Recenseamento",
-        "Movimento populacional"
+        "obediência civil",
+        "genealogia",
+        "recenseamento"
       ],
       "personagens": []
     },
     "4": {
-      "parafrase": "Subiu também José da Galileia, da cidade de Nazaré, para a Judeia, até a cidade de Davi, chamada Belém, por ser da casa e família de Davi,",
+      "parafrase": "Por isso, José partiu de Nazaré, na região da Galileia, e seguiu em direção à Judeia, até Belém, a cidade ligada a Davi, pois ele pertencia à linhagem e à descendência davídica.",
       "referencias": [
         "Miquéias 5:2",
-        "1 Samuel 16:1"
+        "1 Samuel 16:1",
+        "Lucas 1:27",
+        "João 7:42"
       ],
-      "comentario": "Belém — Bet Lehem, 'casa do pão' — era a cidade de Davi (1Sm 16:1). Mq 5:2 havia prometido que o governante sairia de Belém. O recenseamento romano, sem o saber, cumpre a profecia reunindo José e Maria em Belém.",
+      "comentario": "A viagem de Nazaré a Belém tinha cerca de 130 a 150 quilômetros e era descrita como subida por causa da altitude das montanhas da Judeia. Belém era conhecida como cidade de Davi por ser o berço do rei Davi, e Miquéias 5:2 profetizara que dela sairia o governante de Israel.",
       "temas": [
-        "Belém",
-        "Mq 5:2",
-        "Casa de Davi"
+        "linhagem de Davi",
+        "cumprimento profético",
+        "viagem"
       ],
       "personagens": [
-        "José"
+        "José",
+        "Davi"
       ]
     },
     "5": {
-      "parafrase": "para ser recenseado com Maria, sua noiva, que estava grávida.",
+      "parafrase": "Ele foi fazer o seu registro levando consigo Maria, com quem estava unido em casamento e que já se encontrava esperando um filho.",
       "referencias": [
         "Lucas 1:27",
-        "Mateus 1:18"
+        "Lucas 1:31",
+        "Mateus 1:24"
       ],
-      "comentario": "Lucas usa 'noiva' (emnēsteumenē) — forma verbal do desposório — não 'esposa', embora em outros contextos use os dois termos para o mesmo estado. A gravidez avançada de Maria tornava a viagem de quase 150 km especialmente difícil.",
+      "comentario": "Maria acompanha José apesar da gravidez avançada. O texto confirma o vínculo matrimonial entre os dois e prepara o cenário para o nascimento de Jesus fora de Nazaré, exatamente na cidade profetizada nas Escrituras.",
       "temas": [
-        "Maria grávida",
-        "Viagem a Belém",
-        "Desposório"
+        "casamento",
+        "gravidez",
+        "providência divina"
       ],
       "personagens": [
-        "Maria",
-        "José"
+        "José",
+        "Maria"
       ]
     },
     "6": {
-      "parafrase": "Estando eles em Belém, completaram-se os dias para o parto;",
+      "parafrase": "Enquanto permaneciam naquela cidade, chegou o momento previsto para o parto de Maria.",
       "referencias": [
-        "Lucas 1:57",
-        "Gênesis 25:24"
+        "Gálatas 4:4",
+        "Lucas 1:57"
       ],
-      "comentario": "A brevidade é deliberada — Lucas não dramatiza o parto. 'Completaram-se os dias' é a mesma fórmula usada para Isabel (1:57).",
+      "comentario": "A expressão indica o cumprimento pleno do tempo da gestação. Assim como no nascimento de João Batista, Lucas usa uma linguagem sóbria e solene para marcar a chegada do instante determinado por Deus.",
       "temas": [
-        "Tempo cumprido",
-        "Parto",
-        "Belém"
-      ],
-      "personagens": []
-    },
-    "7": {
-      "parafrase": "e ela deu à luz o seu filho primogênito, enfaixou-o e o deitou numa manjedoura, porque não havia lugar para eles na hospedaria.",
-      "referencias": [
-        "Êxodo 13:2",
-        "Isaías 1:3"
-      ],
-      "comentario": "'Primogênito' (prōtotokos) é termo legal com implicações de consagração ao Senhor (v. 23). A manjedoura (phatne) era comedouro de animais — Lucas registra o contraste entre o título imperial ('Salvador, Cristo, Senhor', v. 11) e as circunstâncias do nascimento. 'Hospedaria' (katalyma) pode ser quarto reservado de casa familiar, não estalagem.",
-      "temas": [
-        "Manjedoura",
-        "Primogênito",
-        "Humildade do nascimento"
+        "tempo de Deus",
+        "nascimento"
       ],
       "personagens": [
+        "José",
+        "Maria"
+      ]
+    },
+    "7": {
+      "parafrase": "Ela então teve o seu primeiro filho, envolveu o recém-nascido em tiras de pano e o acomodou num cocho de animais, já que não encontraram espaço disponível no alojamento.",
+      "referencias": [
+        "Mateus 1:25",
+        "Lucas 2:12",
+        "Lucas 2:16",
+        "2 Coríntios 8:9"
+      ],
+      "comentario": "Envolver o bebê em faixas de pano era o cuidado habitual para aquecer e firmar o recém-nascido. O termo grego katalyma, traduzido por hospedaria, pode designar um quarto de hóspedes ou alojamento comum lotado por causa do recenseamento. A manjedoura, cocho onde os animais comiam, evidencia a simplicidade e humildade com que o Messias veio ao mundo.",
+      "temas": [
+        "nascimento de Jesus",
+        "humildade",
+        "primogênito"
+      ],
+      "personagens": [
+        "Maria",
         "Jesus"
       ]
     },
     "8": {
-      "parafrase": "Havia, naquela mesma região, pastores que viviam nos campos e guardavam o rebanho nas vigílias da noite.",
+      "parafrase": "Nos arredores daquele lugar, alguns cuidadores de ovelhas passavam a noite ao ar livre, revezando-se na vigilância de seus rebanhos.",
       "referencias": [
-        "Gênesis 46:34",
+        "Gênesis 31:40",
         "1 Samuel 16:11"
       ],
-      "comentario": "Pastores eram marginalizados socialmente no primeiro século — considerados ladrões em potencial, impossibilitados de cumprir as purificações rituais. Davi havia sido pastor (1Sm 16:11). São os primeiros a quem o anjo anuncia a notícia.",
+      "comentario": "Os pastores eram trabalhadores humildes e frequentemente marginalizados na sociedade da época. O detalhe de permanecerem nos campos durante a noite sugere uma estação de clima ameno, quando os rebanhos ainda podiam pastar fora dos abrigos fechados.",
       "temas": [
-        "Pastores",
-        "Noite",
-        "Marginalizados como primeiros"
+        "humildade",
+        "vigilância",
+        "pastores"
       ],
-      "personagens": []
+      "personagens": [
+        "pastores"
+      ]
     },
     "9": {
-      "parafrase": "E um anjo do Senhor desceu sobre eles, e a glória do Senhor os envolveu com sua luz; e ficaram tomados de grande temor.",
+      "parafrase": "De repente, um mensageiro enviado pelo Senhor apareceu junto a eles, e o resplendor divino iluminou tudo à sua volta, deixando-os tomados por um profundo pavor.",
       "referencias": [
-        "Isaías 60:1-2",
-        "Ezequiel 1:28"
+        "Êxodo 16:7",
+        "Lucas 1:11",
+        "Lucas 1:12",
+        "Atos 26:13"
       ],
-      "comentario": "A glória divina (doxa) é brilho sobrenatural que acompanha a presença de Deus nas Escrituras. O terror dos pastores é a reação humana padrão ao sagrado — o mesmo de Zacarias (1:12) e Maria (1:29).",
+      "comentario": "A manifestação da glória do Senhor remete às teofanias do Antigo Testamento, quando a presença de Deus se revelava em luz resplandecente. O temor dos pastores é a reação bíblica típica diante do sagrado e do sobrenatural.",
       "temas": [
-        "Glória de Deus",
-        "Terror sagrado",
-        "Anjo"
+        "glória de Deus",
+        "anjo",
+        "temor"
       ],
-      "personagens": []
+      "personagens": [
+        "anjo do Senhor",
+        "pastores"
+      ]
     },
     "10": {
-      "parafrase": "Mas o anjo lhes disse: 'Não temais; eis que vos trago boas novas de grande alegria, que o será para todo o povo:'",
+      "parafrase": "Mas o mensageiro os tranquilizou, dizendo: Não tenham medo! Trago a vocês uma notícia maravilhosa que encherá de imensa alegria toda a nação:",
       "referencias": [
         "Isaías 52:7",
-        "Isaías 61:1"
+        "Lucas 1:13",
+        "Lucas 1:30"
       ],
-      "comentario": "'Não temais' — a fórmula angélica de encorajamento. 'Boas novas de grande alegria' é evangelion — o mesmo vocabulário do anúncio imperial de vitória. Lucas usa deliberadamente linguagem política: o verdadeiro Salvador não é César, mas o recém-nascido na manjedoura. 'Para todo o povo' — alcance universal.",
+      "comentario": "O verbo grego euangelizomai, anunciar boas-novas, é a raiz da palavra evangelho. No mundo romano, o termo era usado para proclamar o nascimento ou a ascensão de um imperador; aqui, porém, anuncia a chegada do verdadeiro Salvador enviado por Deus.",
       "temas": [
-        "Boas novas",
-        "Alegria universal",
-        "Evangelion"
+        "boas-novas",
+        "alegria",
+        "encorajamento"
       ],
-      "personagens": []
+      "personagens": [
+        "anjo do Senhor",
+        "pastores"
+      ]
     },
     "11": {
-      "parafrase": "'porque hoje, na cidade de Davi, nasceu para vós um Salvador, que é Cristo, o Senhor.'",
+      "parafrase": "no dia de hoje, nasceu para vocês, na cidade de Davi, o libertador prometido, que é o Messias, o Senhor.",
       "referencias": [
         "Isaías 9:6",
-        "Miquéias 5:2"
+        "Miquéias 5:2",
+        "Mateus 1:21",
+        "Atos 2:36"
       ],
-      "comentario": "Três títulos concentrados: Salvador (Sōtēr — título de imperadores romanos e do Deus de Israel), Cristo (Christos — ungido, Messias), Senhor (Kyrios — título divino). Em latim, 'Salvator' e 'Kyrios' eram atributos de Augusto — Lucas apresenta Jesus como a realidade que os títulos imperiais apenas imitavam.",
+      "comentario": "Três títulos de grande peso bíblico se reúnem neste anúncio: Salvador, Cristo (o Ungido, Messias) e Senhor. Em contraste com César Augusto, a quem o império atribuía títulos de salvador e senhor, Deus proclama que o verdadeiro Salvador nasceu em Belém, na linhagem de Davi.",
       "temas": [
-        "Salvador, Cristo, Senhor",
-        "Três títulos",
-        "Contra o título imperial"
+        "salvação",
+        "Messias",
+        "senhorio de Cristo"
+      ],
+      "personagens": [
+        "Jesus",
+        "Davi"
+      ]
+    },
+    "12": {
+      "parafrase": "Vocês reconhecerão que isso é verdade pelo seguinte sinal: ao procurarem, acharão um bebê enrolado em faixas de pano, repousando dentro de um cocho.",
+      "referencias": [
+        "Lucas 2:7",
+        "Lucas 2:16",
+        "Isaías 7:14"
+      ],
+      "comentario": "O sinal dado aos pastores não é um palácio nem um prodígio militar, mas a combinação incomum de um recém-nascido enfaixado e deitado numa manjedoura. Isso permitiria identificá-lo prontamente em Belém e sublinhava a natureza humilde de sua vinda.",
+      "temas": [
+        "sinal divino",
+        "humildade",
+        "nascimento de Jesus"
+      ],
+      "personagens": [
+        "anjo do Senhor",
+        "pastores",
+        "Jesus"
+      ]
+    },
+    "13": {
+      "parafrase": "No mesmo instante, juntou-se ao mensageiro um grande número de seres do exército dos céus, que celebravam a Deus com estas palavras:",
+      "referencias": [
+        "Salmos 103:20",
+        "Salmos 148:2",
+        "Daniel 7:10",
+        "Apocalipse 5:11"
+      ],
+      "comentario": "A milícia celestial representa as hostes angélicas que servem a Deus. Enquanto os exércitos terrenos existem para a guerra, o exército celestial aparece aqui para louvar a Deus e anunciar paz.",
+      "temas": [
+        "louvor",
+        "anjos",
+        "adoração"
+      ],
+      "personagens": [
+        "anjo do Senhor",
+        "milícia celestial"
+      ]
+    },
+    "14": {
+      "parafrase": "Que toda honra seja dada a Deus nos céus mais elevados, e que haja paz sobre a terra entre as pessoas que são alvo do seu favor.",
+      "referencias": [
+        "Isaías 9:6",
+        "Lucas 19:38",
+        "Efésios 2:14"
+      ],
+      "comentario": "O cântico celestial une a glória devida a Deus nas alturas e a paz concedida aos seres humanos sobre a terra. A expressão a quem ele quer bem refere-se às pessoas que recebem a boa vontade e a graça de Deus, não a um mérito humano prévio.",
+      "temas": [
+        "glória de Deus",
+        "paz",
+        "graça"
+      ],
+      "personagens": [
+        "milícia celestial",
+        "Deus"
+      ]
+    },
+    "15": {
+      "parafrase": "Assim que os mensageiros celestiais retornaram ao céu, os pastores comentaram entre si: Vamos agora mesmo a Belém conferir de perto o que aconteceu, conforme o Senhor nos revelou.",
+      "referencias": [
+        "Lucas 2:16",
+        "Salmos 111:2"
+      ],
+      "comentario": "A fé dos pastores traduz-se em ação imediata. Eles reconhecem que a mensagem veio do próprio Senhor e decidem verificar pessoalmente o cumprimento da palavra recebida.",
+      "temas": [
+        "fé",
+        "obediência",
+        "revelação"
+      ],
+      "personagens": [
+        "pastores",
+        "anjos"
+      ]
+    },
+    "16": {
+      "parafrase": "Partiram sem demora e encontraram Maria, José e o recém-nascido repousando no cocho.",
+      "referencias": [
+        "Lucas 2:7",
+        "Lucas 2:12"
+      ],
+      "comentario": "Os pastores confirmam cada detalhe do sinal anunciado pelo anjo. A simplicidade da cena contrasta com a grandeza da revelação celestial que acabaram de presenciar.",
+      "temas": [
+        "cumprimento",
+        "testemunho",
+        "humildade"
+      ],
+      "personagens": [
+        "pastores",
+        "Maria",
+        "José",
+        "Jesus"
+      ]
+    },
+    "17": {
+      "parafrase": "Depois de verem a criança, saíram contando a todos a mensagem que haviam recebido acerca daquele bebê.",
+      "referencias": [
+        "Lucas 2:10",
+        "Lucas 2:11",
+        "Atos 4:20"
+      ],
+      "comentario": "Os pastores tornam-se os primeiros proclamadores humanos do nascimento do Messias. Embora socialmente humildes, são escolhidos por Deus para testemunhar as boas-novas.",
+      "temas": [
+        "testemunho",
+        "proclamação",
+        "boas-novas"
+      ],
+      "personagens": [
+        "pastores",
+        "Jesus"
+      ]
+    },
+    "18": {
+      "parafrase": "Quantos escutavam o relato ficavam surpresos com aquilo que os cuidadores de ovelhas contavam.",
+      "referencias": [
+        "Lucas 1:65",
+        "Lucas 2:33",
+        "Lucas 2:47"
+      ],
+      "comentario": "A admiração das pessoas reflete o impacto extraordinário do anúncio. Em Lucas, o espanto diante das obras de Deus é uma reação recorrente que convida o leitor a refletir sobre o significado dos acontecimentos.",
+      "temas": [
+        "admiração",
+        "testemunho"
+      ],
+      "personagens": [
+        "pastores"
+      ]
+    },
+    "19": {
+      "parafrase": "Maria, por sua vez, conservava na memória todas aquelas declarações e refletia profundamente sobre elas em seu íntimo.",
+      "referencias": [
+        "Gênesis 37:11",
+        "Daniel 7:28",
+        "Lucas 2:51"
+      ],
+      "comentario": "Enquanto a multidão apenas se admira, Maria adota uma postura contemplativa e ponderada. O verbo grego symballo sugere reunir e comparar os fatos no coração para discernir o plano de Deus.",
+      "temas": [
+        "meditação",
+        "discernimento",
+        "fé"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "20": {
+      "parafrase": "Os pastores regressaram então aos seus campos, exaltando e agradecendo a Deus por tudo o que haviam presenciado e escutado, pois tudo se confirmou exatamente como fora dito.",
+      "referencias": [
+        "Salmos 100:4",
+        "Lucas 1:64",
+        "Lucas 18:43"
+      ],
+      "comentario": "A narrativa dos pastores termina em louvor, ecoando o cântico dos anjos. Eles voltam às suas tarefas cotidianas transformados pela certeza da fidelidade da palavra de Deus.",
+      "temas": [
+        "louvor",
+        "gratidão",
+        "fidelidade de Deus"
+      ],
+      "personagens": [
+        "pastores",
+        "Deus"
+      ]
+    },
+    "21": {
+      "parafrase": "Quando se completou o oitavo dia, ocasião em que a criança devia ser circuncidada, puseram-lhe o nome de Jesus, exatamente o nome indicado pelo mensageiro celestial antes mesmo de ele ser gerado no ventre.",
+      "referencias": [
+        "Gênesis 17:12",
+        "Levítico 12:3",
+        "Lucas 1:31",
+        "Mateus 1:21"
+      ],
+      "comentario": "A circuncisão ao oitavo dia era o sinal da aliança de Deus com Abraão e integrava o menino ao povo de Israel. O nome Jesus (Yeshua, em hebraico) significa o Senhor salva, confirmando a missão anunciada por Gabriel em Lucas 1:31.",
+      "temas": [
+        "aliança",
+        "circuncisão",
+        "obediência à Lei",
+        "nome de Jesus"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
+        "Maria",
+        "anjo"
+      ]
+    },
+    "22": {
+      "parafrase": "Terminado o período de purificação exigido pelas normas de Moisés, os pais conduziram o menino a Jerusalém com o propósito de dedicá-lo ao Senhor,",
+      "referencias": [
+        "Levítico 12:2",
+        "Levítico 12:6",
+        "1 Samuel 1:24"
+      ],
+      "comentario": "Segundo Levítico 12, após o nascimento de um filho homem a mãe cumpria quarenta dias de purificação ritual antes de apresentar oferta no templo. José e Maria demonstram fiel submissão à Lei de Moisés.",
+      "temas": [
+        "purificação",
+        "obediência à Lei",
+        "dedicação"
+      ],
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "23": {
+      "parafrase": "em cumprimento ao que determina a Lei do Senhor: Todo primeiro filho do sexo masculino será dedicado exclusivamente ao Senhor;",
+      "referencias": [
+        "Êxodo 13:2",
+        "Êxodo 13:12",
+        "Números 3:13",
+        "Números 18:15"
+      ],
+      "comentario": "A consagração dos primogênitos lembrava o livramento de Israel na noite da Páscoa no Egito, quando os primogênitos israelitas foram poupados. Cada primogênito pertencia ao Senhor e era resgatado conforme as prescrições mosaicas.",
+      "temas": [
+        "primogênito",
+        "consagração",
+        "Lei de Moisés"
       ],
       "personagens": [
         "Jesus"
       ]
     },
-    "12": {
-      "parafrase": "'E isto vos servirá de sinal: encontrareis um bebê envolto em faixas, deitado numa manjedoura.'",
+    "24": {
+      "parafrase": "e também para apresentar a oferta prescrita nessa mesma Lei: um casal de rolinhas ou dois filhotes de pombo.",
       "referencias": [
-        "Isaías 7:14",
-        "Lucas 2:7"
+        "Levítico 12:6",
+        "Levítico 12:8"
       ],
-      "comentario": "O sinal é paradoxal: como é que a manjedoura distingue este bebê de qualquer outro? Talvez o único bebê em Belém deitado numa manjedoura (não em berço). O sinal é humilde como o próprio evento.",
+      "comentario": "Levítico 12:8 permitia que famílias sem recursos para oferecer um cordeiro apresentassem duas rolas ou dois pombinhos. Essa oferta revela a condição econômica modesta de José e Maria.",
       "temas": [
-        "Sinal",
-        "Faixas",
-        "Manjedoura como sinal"
+        "sacrifício",
+        "pobreza",
+        "obediência à Lei"
+      ],
+      "personagens": [
+        "José",
+        "Maria"
+      ]
+    },
+    "25": {
+      "parafrase": "Morava em Jerusalém um homem chamado Simeão, pessoa íntegra e temente a Deus, que aguardava o consolo prometido a Israel; o espírito santo repousava sobre ele.",
+      "referencias": [
+        "Isaías 40:1",
+        "Isaías 49:13",
+        "Isaías 61:2",
+        "Lucas 2:38"
+      ],
+      "comentario": "A consolação de Israel é uma expressão enraizada nas profecias de Isaías, referindo-se ao tempo em que Deus restauraria e salvaria seu povo por meio do Messias. A presença do espírito santo sobre Simeão o capacita a reconhecer e anunciar o cumprimento dessa promessa.",
+      "temas": [
+        "esperança messiânica",
+        "piedade",
+        "espírito santo"
+      ],
+      "personagens": [
+        "Simeão"
+      ]
+    },
+    "26": {
+      "parafrase": "Ele havia recebido do espírito santo a garantia de que não morreria sem antes contemplar o Messias enviado pelo Senhor.",
+      "referencias": [
+        "Salmos 89:48",
+        "Lucas 2:29",
+        "Lucas 2:30"
+      ],
+      "comentario": "A promessa pessoal feita a Simeão mostra a fidelidade de Deus aos que aguardam pacientemente o cumprimento de suas palavras. A expressão Cristo do Senhor equivale ao Ungido do Senhor, título messiânico do Antigo Testamento.",
+      "temas": [
+        "promessa divina",
+        "revelação",
+        "Messias"
+      ],
+      "personagens": [
+        "Simeão",
+        "Jesus"
+      ]
+    },
+    "27": {
+      "parafrase": "Guiado pelo espírito, ele entrou no pátio do templo no exato momento em que os pais levaram o pequeno Jesus para cumprir as determinações da Lei a respeito dele.",
+      "referencias": [
+        "Lucas 2:22",
+        "Romanos 8:14"
+      ],
+      "comentario": "A coincidência do encontro no templo não é acaso, mas direção divina. Lucas enfatiza que o espírito de Deus conduziu Simeão na hora exata em que o Messias foi trazido à casa de Deus.",
+      "temas": [
+        "direção divina",
+        "templo",
+        "obediência à Lei"
+      ],
+      "personagens": [
+        "Simeão",
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "28": {
+      "parafrase": "Então Simeão pegou a criança nos braços e bendisse a Deus com estas palavras:",
+      "referencias": [
+        "Lucas 1:64",
+        "Lucas 1:68"
+      ],
+      "comentario": "O gesto de tomar o menino nos braços expressa acolhimento, reverência e profunda alegria diante do cumprimento da promessa aguardada por toda a vida.",
+      "temas": [
+        "louvor",
+        "adoração",
+        "cumprimento"
+      ],
+      "personagens": [
+        "Simeão",
+        "Jesus",
+        "Deus"
+      ]
+    },
+    "29": {
+      "parafrase": "Agora, soberano Senhor, podes deixar o teu servo partir em paz, cumprindo o que me prometeste;",
+      "referencias": [
+        "Gênesis 15:15",
+        "Gênesis 46:30",
+        "Lucas 2:26"
+      ],
+      "comentario": "O cântico de Simeão, conhecido historicamente como Nunc Dimittis, usa a linguagem de um servo ou sentinela que finalmente é dispensado de seu posto após cumprir sua vigília. A paz diante da morte nasce da certeza de ter visto a salvação de Deus.",
+      "temas": [
+        "paz",
+        "fidelidade de Deus",
+        "serviço"
+      ],
+      "personagens": [
+        "Simeão",
+        "Deus"
+      ]
+    },
+    "30": {
+      "parafrase": "pois eu mesmo já contemplei com os meus olhos a salvação que enviaste,",
+      "referencias": [
+        "Salmos 98:2",
+        "Isaías 52:10",
+        "Lucas 3:6"
+      ],
+      "comentario": "Para Simeão, a salvação não é apenas uma ideia abstrata, mas se concretiza na pessoa do menino Jesus. Ele ecoa Isaías 52:10, que anunciava que todos os confins da terra veriam a salvação de Deus.",
+      "temas": [
+        "salvação",
+        "cumprimento profético"
+      ],
+      "personagens": [
+        "Simeão",
+        "Jesus"
+      ]
+    },
+    "31": {
+      "parafrase": "salvação essa que preparaste à vista de todas as nações:",
+      "referencias": [
+        "Salmos 98:2",
+        "Isaías 52:10",
+        "Atos 13:47"
+      ],
+      "comentario": "Desde o início do seu Evangelho, Lucas destaca o alcance universal do plano redentor de Deus. A obra realizada por meio de Jesus não se limita a uma região, mas destina-se a todos os povos.",
+      "temas": [
+        "universalidade da salvação",
+        "plano de Deus"
       ],
       "personagens": []
     },
-    "13": {
-      "parafrase": "E de repente apareceu com o anjo uma multidão do exército celestial, louvando a Deus e dizendo:",
+    "32": {
+      "parafrase": "uma claridade que traz revelação aos povos gentios e que é motivo de honra para o teu povo Israel.",
       "referencias": [
-        "Jó 38:7",
-        "Salmos 103:20-21"
+        "Isaías 42:6",
+        "Isaías 49:6",
+        "Isaías 46:13",
+        "Atos 13:47",
+        "Atos 26:23"
       ],
-      "comentario": "'Exército celestial' (stratias ouraniou) — o mesmo vocabulário militar do exército imperial, agora do exército de Deus. A multidão angélica é contraponto ao decreto do imperador — o verdadeiro soberano responde ao nascimento do Salvador com seu próprio anúncio.",
+      "comentario": "Simeão cita diretamente o vocabulário dos cânticos do Servo em Isaías 42:6 e 49:6. O Messias é luz para iluminar os gentios que estavam fora da aliança e, ao mesmo tempo, a glória de Israel, cumprindo as promessas feitas aos patriarcas.",
       "temas": [
-        "Multidão angélica",
-        "Exército celestial",
-        "Louvor"
+        "luz aos gentios",
+        "glória de Israel",
+        "profecia messiânica"
       ],
-      "personagens": []
+      "personagens": [
+        "Jesus"
+      ]
     },
-    "14": {
-      "parafrase": "'Glória a Deus nas maiores alturas, e paz na terra entre os homens a quem ele quer bem.'",
+    "33": {
+      "parafrase": "O pai e a mãe da criança ficaram profundamente admirados com as declarações feitas a respeito dele.",
       "referencias": [
-        "Isaías 57:19",
-        "Efésios 2:14-17"
+        "Lucas 2:18",
+        "Lucas 2:48"
       ],
-      "comentario": "O hino angélico tem duas partes: glória ascendente (para Deus) e paz descendente (para a terra). 'Homens a quem ele quer bem' (anthrōpois eudokias) — pessoas sobre quem a benevolência de Deus repousa, não pessoas de boa vontade. A paz é dom de Deus, não conquista humana.",
+      "comentario": "Mesmo já tendo recebido revelações angélicas, José e Maria se maravilham com a clareza profética de Simeão, especialmente quanto ao alcance da missão do menino entre Israel e os gentios.",
       "temas": [
-        "Glória a Deus",
-        "Paz na terra",
-        "Benevolência de Deus"
+        "admiração",
+        "revelação"
       ],
-      "personagens": []
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
     },
-    "15": {
-      "parafrase": "Quando os anjos se retiraram para o céu, os pastores disseram uns aos outros: 'Vamos a Belém para ver o que aconteceu, o que o Senhor nos deu a conhecer.'",
+    "34": {
+      "parafrase": "Depois, Simeão lhes deu a sua bênção e dirigiu-se a Maria, mãe do menino: Escute bem: esta criança está designada para provocar a queda e também a restauração de muitos em Israel, e servirá de sinal contra o qual muitos se levantarão",
       "referencias": [
-        "Lucas 1:39",
-        "Marcos 1:18"
+        "Isaías 8:14",
+        "Isaías 28:16",
+        "Romanos 9:33",
+        "1 Pedro 2:7",
+        "Atos 28:22"
       ],
-      "comentario": "A iniciativa dos pastores é de resposta imediata — 'vamos' é decisão coletiva espontânea. 'O que o Senhor nos deu a conhecer' — eles atribuem a revelação ao Senhor, não apenas ao anjo.",
+      "comentario": "A profecia introduz a nota de conflito que marcará o ministério de Jesus. Como pedra de tropeço para os incrédulos e pedra angular para os que creem (Isaías 8:14; 28:16), Jesus dividirá corações e suscitará forte oposição.",
       "temas": [
-        "Resposta imediata",
-        "Ir a Belém",
-        "Iniciativa dos pastores"
+        "oposição",
+        "juízo",
+        "restauração",
+        "profecia"
       ],
-      "personagens": []
+      "personagens": [
+        "Simeão",
+        "Maria",
+        "José",
+        "Jesus"
+      ]
     },
-    "16": {
-      "parafrase": "E foram apressadamente e encontraram Maria, José e o bebê deitado na manjedoura.",
+    "35": {
+      "parafrase": "(e quanto a você, uma dor semelhante a uma espada atravessará a sua própria alma), de modo que fiquem expostas as intenções ocultas de muitos corações.",
       "referencias": [
-        "Lucas 2:12"
+        "João 19:25",
+        "Hebreus 4:12"
       ],
-      "comentario": "O cumprimento preciso do sinal: bebê nas faixas, na manjedoura. Os pastores encontraram exatamente o que o anjo havia descrito. A cena é simples — sem espanto descrito ainda, apenas o encontro.",
+      "comentario": "A imagem da espada anuncia o sofrimento profundo que Maria enfrentaria ao ver a rejeição e a crucificação de seu filho. Ao mesmo tempo, a reação diante de Jesus revelará o verdadeiro estado espiritual de cada pessoa.",
       "temas": [
-        "Cumprimento do sinal",
-        "Encontro"
+        "sofrimento",
+        "discernimento do coração",
+        "profecia"
+      ],
+      "personagens": [
+        "Maria",
+        "Simeão"
+      ]
+    },
+    "36": {
+      "parafrase": "Estava presente também uma profetisa de nome Ana, filha de Fanuel e descendente da tribo de Aser. Ela tinha idade muito avançada; após casar-se, havia vivido apenas sete anos ao lado do marido",
+      "referencias": [
+        "Êxodo 15:20",
+        "Juízes 4:4",
+        "2 Reis 22:14"
+      ],
+      "comentario": "Ana soma seu testemunho feminino ao de Simeão, formando o duplo testemunho exigido pela Lei (Deuteronômio 19:15). Pertencer à tribo de Aser, uma das tribos do norte, mostra que remanescentes fiéis preservavam sua genealogia e esperança em Israel.",
+      "temas": [
+        "profecia",
+        "testemunho",
+        "fidelidade"
+      ],
+      "personagens": [
+        "Ana",
+        "Fanuel"
+      ]
+    },
+    "37": {
+      "parafrase": "e permanecera viúva até alcançar oitenta e quatro anos. Ela não se afastava da área do templo, dedicando-se continuamente, de dia e de noite, ao culto a Deus com jejuns e súplicas.",
+      "referencias": [
+        "1 Timóteo 5:5",
+        "Salmos 27:4",
+        "Atos 26:7"
+      ],
+      "comentario": "A devoção constante de Ana retrata o remanescente piedoso de Israel que esperava fielmente a intervenção de Deus. Sua vida de oração e jejum no templo evidencia um compromisso inabalável com o Senhor.",
+      "temas": [
+        "oração",
+        "jejum",
+        "adoração",
+        "perseverança"
+      ],
+      "personagens": [
+        "Ana"
+      ]
+    },
+    "38": {
+      "parafrase": "Aproximando-se justamente naquele instante, começou a render ações de graças a Deus e a anunciar notícias sobre o menino a todos os que aguardavam o resgate de Jerusalém.",
+      "referencias": [
+        "Isaías 52:9",
+        "Lucas 2:25",
+        "Lucas 24:21"
+      ],
+      "comentario": "Assim como os pastores, Ana responde ao encontro com Jesus com gratidão e testemunho público. A redenção de Jerusalém expressa a expectativa bíblica de libertação espiritual e restauração do povo de Deus.",
+      "temas": [
+        "gratidão",
+        "redenção",
+        "testemunho"
+      ],
+      "personagens": [
+        "Ana",
+        "Jesus",
+        "Deus"
+      ]
+    },
+    "39": {
+      "parafrase": "Depois de observarem fielmente tudo o que a Lei do Senhor determinava, eles retornaram à região da Galileia, para Nazaré, a cidade onde moravam.",
+      "referencias": [
+        "Lucas 1:26",
+        "Lucas 2:4",
+        "Mateus 2:23"
+      ],
+      "comentario": "Lucas resume o retorno à Galileia de forma direta, ressaltando que os pais cumpriram integralmente a Lei antes de voltarem ao lar. Outros acontecimentos da infância, como a visita dos magos e a ida ao Egito, são narrados em Mateus 2.",
+      "temas": [
+        "obediência à Lei",
+        "retorno ao lar"
+      ],
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "40": {
+      "parafrase": "A criança ia se desenvolvendo e ganhando vigor, tornando-se cada vez mais cheia de sabedoria, e o favor de Deus repousava sobre ela.",
+      "referencias": [
+        "1 Samuel 2:26",
+        "Lucas 1:80",
+        "Lucas 2:52",
+        "Isaías 11:2"
+      ],
+      "comentario": "Este resumo do crescimento de Jesus ecoa a descrição do jovem Samuel em 1 Samuel 2:26 e a de João Batista em Lucas 1:80. Mostra um desenvolvimento humano real, saudável e acompanhado pela graça divina.",
+      "temas": [
+        "crescimento",
+        "sabedoria",
+        "graça de Deus"
+      ],
+      "personagens": [
+        "Jesus",
+        "Deus"
+      ]
+    },
+    "41": {
+      "parafrase": "Todos os anos, os pais de Jesus viajavam até Jerusalém para participar da celebração da Páscoa.",
+      "referencias": [
+        "Êxodo 23:14",
+        "Êxodo 23:17",
+        "Deuteronômio 16:1",
+        "Deuteronômio 16:16"
+      ],
+      "comentario": "A Lei ordenava que os homens israelitas comparecessem a Jerusalém nas três grandes festas anuais, sendo a Páscoa a mais celebrada. A presença anual de José e Maria reforça o ambiente de piedade em que Jesus foi criado.",
+      "temas": [
+        "Páscoa",
+        "peregrinação",
+        "devoção familiar"
+      ],
+      "personagens": [
+        "José",
+        "Maria"
+      ]
+    },
+    "42": {
+      "parafrase": "Quando o menino completou doze anos de idade, eles fizeram a viagem a Jerusalém conforme a prática habitual daquela festividade.",
+      "referencias": [
+        "Deuteronômio 16:16",
+        "Lucas 2:41"
+      ],
+      "comentario": "Aos doze anos, um jovem judeu aproximava-se da idade de responsabilidade religiosa na comunidade. A participação nessa peregrinação marca a transição da infância para a maturidade espiritual de Jesus.",
+      "temas": [
+        "maturidade",
+        "Páscoa",
+        "obediência"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
+        "Maria"
+      ]
+    },
+    "43": {
+      "parafrase": "Encerrado o período festivo, ao iniciarem a viagem de volta, o jovem Jesus ficou em Jerusalém sem que seus pais percebessem.",
+      "referencias": [
+        "Êxodo 12:15",
+        "Lucas 2:41"
+      ],
+      "comentario": "A Festa dos Pães Asmos, ligada à Páscoa, durava sete dias. As caravanas de peregrinos da Galileia viajavam em grandes grupos familiares e comunitários, o que explica como os pais não notaram imediatamente a ausência do menino.",
+      "temas": [
+        "peregrinação",
+        "família"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
+        "Maria"
+      ]
+    },
+    "44": {
+      "parafrase": "Supondo que ele seguia junto com o grupo da caravana, caminharam durante um dia inteiro antes de começarem a buscá-lo entre os familiares e conhecidos;",
+      "referencias": [
+        "Lucas 2:43"
+      ],
+      "comentario": "Nas viagens em caravana, homens, mulheres e crianças costumavam caminhar em grupos separados durante o dia e se reunir apenas no acampamento ao entardecer. Só ao final do primeiro dia de marcha José e Maria deram por falta de Jesus.",
+      "temas": [
+        "busca",
+        "família"
+      ],
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "45": {
+      "parafrase": "como não conseguiram localizá-lo, decidiram regressar a Jerusalém para procurá-lo.",
+      "referencias": [
+        "Lucas 2:44"
+      ],
+      "comentario": "O retorno imediato a Jerusalém traduz a preocupação natural de pais zelosos. Foram necessários um dia de ida, um dia de volta e mais um dia de buscas na cidade.",
+      "temas": [
+        "cuidado parental",
+        "busca"
+      ],
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "46": {
+      "parafrase": "Ao cabo de três dias, finalmente o encontraram no recinto do templo, sentado entre os mestres da Lei, prestando atenção ao que ensinavam e fazendo-lhes perguntas.",
+      "referencias": [
+        "Salmos 119:99",
+        "Lucas 2:47"
+      ],
+      "comentario": "Nos pórticos do templo, rabinos e mestres ensinavam as Escrituras por meio de perguntas e respostas. Jesus não aparece impondo-se com arrogância, mas como um aprendiz atento que dialoga com profundidade notável.",
+      "temas": [
+        "Escrituras",
+        "sabedoria",
+        "templo",
+        "ensino"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
+        "Maria",
+        "doutores da Lei"
+      ]
+    },
+    "47": {
+      "parafrase": "Quantos escutavam a conversa ficavam impressionados com a capacidade de compreensão dele e com as respostas que dava.",
+      "referencias": [
+        "Mateus 7:28",
+        "Lucas 4:22",
+        "João 7:15"
+      ],
+      "comentario": "O espanto dos mestres e ouvintes antecipa a admiração que o ensino de Jesus despertaria em seu ministério público. Sua compreensão das Escrituras superava em muito a esperada para alguém de doze anos.",
+      "temas": [
+        "sabedoria",
+        "admiração",
+        "ensino"
+      ],
+      "personagens": [
+        "Jesus",
+        "doutores da Lei"
+      ]
+    },
+    "48": {
+      "parafrase": "Quando o avistaram, seus pais ficaram perplexos; então sua mãe lhe perguntou: Filho, por que você nos tratou dessa maneira? Seu pai e eu estamos angustiados procurando por você!",
+      "referencias": [
+        "Lucas 2:33",
+        "Lucas 2:45"
+      ],
+      "comentario": "A pergunta de Maria expressa o alívio misturado à angústia de três dias de procura. Ela chama José de pai no sentido legal e familiar, preparando o contraste com a resposta de Jesus no versículo seguinte.",
+      "temas": [
+        "família",
+        "angústia",
+        "cuidado parental"
       ],
       "personagens": [
         "Maria",
@@ -240,565 +861,80 @@
         "Jesus"
       ]
     },
-    "17": {
-      "parafrase": "Ao verem, divulgaram o que lhes havia sido dito a respeito daquela criança.",
-      "referencias": [
-        "Lucas 2:10",
-        "1 Tessalonicenses 1:8"
-      ],
-      "comentario": "Os pastores tornam-se os primeiros proclamadores — pessoas sem credencial religiosa, sem instrução formal, transformadas em mensageiros da boa nova. O modelo de evangelização em Lucas começa aqui.",
-      "temas": [
-        "Pastores como mensageiros",
-        "Proclamação",
-        "Primeiro anúncio"
-      ],
-      "personagens": []
-    },
-    "18": {
-      "parafrase": "E todos que ouviam ficavam maravilhados com o que os pastores contavam.",
-      "referencias": [
-        "Lucas 2:33",
-        "Marcos 1:27"
-      ],
-      "comentario": "A maravilha é a reação padrão em Lucas ao sobrenatural e ao ensinamento de Jesus. Os que ouvem os pastores ficam admirados — a mensagem se propaga além do círculo imediato.",
-      "temas": [
-        "Maravilha",
-        "Propagação da mensagem"
-      ],
-      "personagens": []
-    },
-    "19": {
-      "parafrase": "Maria, porém, guardava todas estas coisas, meditando-as no seu coração.",
-      "referencias": [
-        "Lucas 2:51",
-        "Gênesis 37:11"
-      ],
-      "comentario": "Gesto característico de Maria em Lucas — guardar e meditar. 'Guardava' (synetērei) é mais do que memorizar; é preservar com cuidado. 'Meditando' (symballousa) é pesar, comparar, buscar sentido. Maria é modelo de discipulado contemplativo.",
-      "temas": [
-        "Maria meditando",
-        "Guardar no coração",
-        "Discipulado contemplativo"
-      ],
-      "personagens": [
-        "Maria"
-      ]
-    },
-    "20": {
-      "parafrase": "Os pastores voltaram glorificando e louvando a Deus por tudo que tinham ouvido e visto, como lhes havia sido anunciado.",
-      "referencias": [
-        "Lucas 1:68",
-        "Lucas 24:52-53"
-      ],
-      "comentario": "O retorno dos pastores com louvor é o padrão que reaparece no final do evangelho (24:52-53). O louvor a Deus enquadra o evento — o que aconteceu é obra de Deus, e a resposta adequada é o louvor.",
-      "temas": [
-        "Louvor a Deus",
-        "Retorno dos pastores",
-        "Confirmação"
-      ],
-      "personagens": []
-    },
-    "21": {
-      "parafrase": "Oito dias depois, quando circuncidaram o menino, deram-lhe o nome de Jesus, como o anjo o havia chamado antes de ser concebido.",
-      "referencias": [
-        "Lucas 1:31",
-        "Gênesis 17:12"
-      ],
-      "comentario": "A circuncisão no oitavo dia (Gn 17:12) incorpora Jesus à aliança de Abraão — cumprimento da Lei judaica desde o início. O nome dado pelo anjo antes da concepção (1:31) é agora oficialmente imposto.",
-      "temas": [
-        "Circuncisão",
-        "Nome Jesus",
-        "Fidelidade à Lei"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "22": {
-      "parafrase": "Depois que se completaram os dias da purificação deles segundo a Lei de Moisés, levaram-no a Jerusalém para apresentá-lo ao Senhor,",
-      "referencias": [
-        "Levítico 12:1-8",
-        "Êxodo 13:2"
-      ],
-      "comentario": "A purificação pós-parto durava 40 dias para menino (Lv 12:2-4). A apresentação do primogênito ao Senhor (Êx 13:2) era obrigação separada. Lucas os combina como cumprimento fiel da Lei.",
-      "temas": [
-        "Purificação",
-        "Apresentação no Templo",
-        "Lei de Moisés"
-      ],
-      "personagens": []
-    },
-    "23": {
-      "parafrase": "conforme o que está escrito na lei do Senhor: 'Todo primogênito do sexo masculino será consagrado ao Senhor,'",
-      "referencias": [
-        "Êxodo 13:2",
-        "Êxodo 13:12"
-      ],
-      "comentario": "Citação de Êx 13:2 — a lei do primogênito, que remontava ao êxodo quando os primogênitos de Israel foram poupados enquanto os do Egito morreram. Jesus é apresentado como primogênito consagrado ao Senhor.",
-      "temas": [
-        "Primogênito consagrado",
-        "Êx 13:2",
-        "Êxodo"
-      ],
-      "personagens": []
-    },
-    "24": {
-      "parafrase": "e para oferecer o sacrifício prescrito na lei do Senhor: 'Um par de rolas ou dois pombinhos.'",
-      "referencias": [
-        "Levítico 12:8"
-      ],
-      "comentario": "Lv 12:8 era a provisão para os pobres — quem não podia oferecer um cordeiro oferecia duas aves. Maria e José oferecem o sacrifício dos pobres — Jesus nasce na pobreza real.",
-      "temas": [
-        "Sacrifício dos pobres",
-        "Lv 12:8",
-        "Pobreza de Maria e José"
-      ],
-      "personagens": []
-    },
-    "25": {
-      "parafrase": "Ora, havia em Jerusalém um homem chamado Simeão, justo e piedoso, que aguardava a consolação de Israel; e o espírito santo estava sobre ele.",
-      "referencias": [
-        "Isaías 40:1-2",
-        "Lucas 1:6"
-      ],
-      "comentario": "'Consolação de Israel' (paraklēsin tou Israēl) é linguagem de Is 40:1-2 — o 'consolai, consolai o meu povo' que anuncia o fim do exílio. Simeão esperava o cumprimento definitivo dessa promessa. O espírito santo está sobre ele como estava sobre os profetas.",
-      "temas": [
-        "Simeão",
-        "Consolação de Israel",
-        "Is 40:1-2"
-      ],
-      "personagens": [
-        "Simeão"
-      ]
-    },
-    "26": {
-      "parafrase": "E o espírito santo lhe havia revelado que não passaria pela morte antes de ver o Cristo do Senhor.",
-      "referencias": [
-        "Salmos 89:19-20",
-        "Isaías 42:1"
-      ],
-      "comentario": "A revelação pessoal de Simeão é única — Lucas não explica como foi dada. 'Cristo do Senhor' (Christon Kyriou) ecoa linguagem dos Salmos (Sl 2:2). Simeão esperou uma vida inteira por este momento.",
-      "temas": [
-        "Revelação pessoal",
-        "Cristo do Senhor",
-        "Esperança que se cumpre"
-      ],
-      "personagens": [
-        "Simeão"
-      ]
-    },
-    "27": {
-      "parafrase": "Movido pelo espírito, foi ao Templo; e quando os pais trouxeram o menino Jesus para cumprir o que a Lei determinava,",
-      "referencias": [
-        "Lucas 4:1",
-        "Atos 8:29"
-      ],
-      "comentario": "O espírito que havia revelado a Simeão (v. 26) agora o conduz ao Templo no momento exato. A coincidência de Jesus chegar ao Templo enquanto Simeão chegou pelo espírito não é acaso — é providência.",
-      "temas": [
-        "Guiado pelo espírito",
-        "Providência",
-        "Encontro no Templo"
-      ],
-      "personagens": [
-        "Simeão"
-      ]
-    },
-    "28": {
-      "parafrase": "Simeão o tomou nos braços e louvou a Deus, dizendo:",
-      "referencias": [
-        "Lucas 1:67-68",
-        "Isaías 46:4"
-      ],
-      "comentario": "Tomar o bebê nos braços é gesto de proteção e celebração. O Nunc Dimittis ('agora despede') começa aqui — o terceiro hino do capítulo de abertura de Lucas (após Magnificat e Benedictus).",
-      "temas": [
-        "Simeão segurando Jesus",
-        "Nunc Dimittis",
-        "Louvor"
-      ],
-      "personagens": [
-        "Simeão",
-        "Jesus"
-      ]
-    },
-    "29": {
-      "parafrase": "'Agora, Senhor, podes deixar o teu servo ir em paz, conforme a tua palavra,'",
-      "referencias": [
-        "Gênesis 46:30",
-        "Salmos 31:5"
-      ],
-      "comentario": "Simeão pede para ser dispensado — como servo que cumpriu a guarda e pode descansar. 'Em paz' (en eirēnē) é o shalom da aliança cumprida. Ele havia esperado; agora pode ir.",
-      "temas": [
-        "Despedida em paz",
-        "Missão cumprida",
-        "Servo fiel"
-      ],
-      "personagens": [
-        "Simeão"
-      ]
-    },
-    "30": {
-      "parafrase": "'porque os meus olhos já viram a tua salvação,'",
-      "referencias": [
-        "Isaías 52:10",
-        "Lucas 3:6"
-      ],
-      "comentario": "Simeão viu a salvação de Deus — não como abstração, mas como bebê nos seus braços. 'A tua salvação' identifica Jesus com a salvação de Deus — Deus salva por meio deste menino.",
-      "temas": [
-        "Ver a salvação",
-        "Jesus como salvação de Deus"
-      ],
-      "personagens": []
-    },
-    "31": {
-      "parafrase": "'a qual preparaste diante de todos os povos:'",
-      "referencias": [
-        "Isaías 52:10",
-        "Salmos 98:3"
-      ],
-      "comentario": "A salvação não é privada ou nacional — foi preparada 'diante de todos os povos'. O que começou com um bebê judeu em Belém é destino de toda a humanidade.",
-      "temas": [
-        "Salvação universal",
-        "Todos os povos",
-        "Plano de Deus"
-      ],
-      "personagens": []
-    },
-    "32": {
-      "parafrase": "'luz para revelação aos gentios, e glória do teu povo de Israel.'",
-      "referencias": [
-        "Isaías 42:6",
-        "Isaías 49:6"
-      ],
-      "comentario": "Citação de Is 42:6 e 49:6 — o servo de Deus como 'luz das nações'. Simeão vê em Jesus o cumprimento das promessas de Is que iam além de Israel. Dois destinatários: gentios (luz/revelação) e Israel (glória).",
-      "temas": [
-        "Luz para os gentios",
-        "Is 42:6",
-        "Glória de Israel"
-      ],
-      "personagens": []
-    },
-    "33": {
-      "parafrase": "E o pai e a mãe do menino ficaram admirados com o que dele era dito.",
-      "referencias": [
-        "Lucas 2:18",
-        "Lucas 2:47"
-      ],
-      "comentario": "Mesmo após os anúncios angélicos, Maria e José ficam admirados — o que Simeão diz é mais do que esperavam. A maravilha perante Jesus em Lucas nunca cessa.",
-      "temas": [
-        "Admiração dos pais",
-        "Palavras sobre Jesus",
-        "Surpresa"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "34": {
-      "parafrase": "Simeão os abençoou e disse a Maria, sua mãe: 'Eis que este menino está destinado para a queda e para a soerguimento de muitos em Israel, e para ser sinal de contradição'",
-      "referencias": [
-        "Isaías 8:14-15",
-        "Lucas 20:17-18"
-      ],
-      "comentario": "A bênção de Simeão vem seguida de profecia sombria — para os pais, não para a multidão. A 'contradição' (antilegomenon — falado contra) antecipa a divisão que Jesus causará em Israel. Ele não é sinal neutro — força decisão.",
-      "temas": [
-        "Destino de Jesus",
-        "Queda e soerguimento",
-        "Sinal de contradição"
-      ],
-      "personagens": [
-        "Simeão",
-        "Maria"
-      ]
-    },
-    "35": {
-      "parafrase": "'— e uma espada traspassará a tua própria alma — para que os pensamentos de muitos corações sejam revelados.'",
-      "referencias": [
-        "Ezequiel 14:17",
-        "Jó 19:25-27"
-      ],
-      "comentario": "A espada que atravessa a alma de Maria é a única profecia pessoal do capítulo. No contexto da crucificação, Maria verá o filho morrer — a espada é o sofrimento de quem ama alguém que é rejeitado. 'Revelar os pensamentos dos corações' — Jesus expõe o que as pessoas realmente são.",
-      "temas": [
-        "Espada na alma de Maria",
-        "Sofrimento materno",
-        "Revelação dos corações"
-      ],
-      "personagens": [
-        "Maria"
-      ]
-    },
-    "36": {
-      "parafrase": "Havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser; era de idade muito avançada, tendo vivido com seu marido sete anos desde a virgindade,",
-      "referencias": [
-        "Joel 2:28",
-        "Atos 21:9"
-      ],
-      "comentario": "Ana é o segundo personagem que reconhece Jesus no Templo. A especificidade (nome, pai, tribo) dá autoridade ao testemunho. A tribo de Aser era das dez tribos do Norte — não esperada em Jerusalém. Ana representa a dispersão de Israel reunida na esperança.",
-      "temas": [
-        "Ana profetisa",
-        "Tribo de Aser",
-        "Ancianidade fiel"
-      ],
-      "personagens": [
-        "Ana"
-      ]
-    },
-    "37": {
-      "parafrase": "e era viúva de oitenta e quatro anos; esta não saía do Templo, servindo a Deus com jejuns e orações, noite e dia.",
-      "referencias": [
-        "1 Timóteo 5:5",
-        "Lucas 18:7"
-      ],
-      "comentario": "Oitenta e quatro anos de viuvez, vivendo no Templo — uma vida inteira dedicada à oração de expectativa. Ana é a versão feminina de Simeão: mesma fidelidade, mesma esperança, mesmo reconhecimento.",
-      "temas": [
-        "Viuvez fiel",
-        "Oração constante",
-        "Vida no Templo"
-      ],
-      "personagens": [
-        "Ana"
-      ]
-    },
-    "38": {
-      "parafrase": "Chegando naquele mesmo momento, ela dava graças a Deus e falava do menino a todos os que esperavam a redenção de Jerusalém.",
-      "referencias": [
-        "Isaías 52:9",
-        "Lucas 2:17"
-      ],
-      "comentario": "Ana chega no mesmo momento que Simeão — providência. Ela 'falava' (elalei — imperfeito, ação continuada) a todos os que esperavam — torna-se mensageira. 'Redenção de Jerusalém' é linguagem do retorno do exílio.",
-      "temas": [
-        "Ana como mensageira",
-        "Redenção de Jerusalém",
-        "Comunidade de esperança"
-      ],
-      "personagens": [
-        "Ana"
-      ]
-    },
-    "39": {
-      "parafrase": "Depois de cumprirem tudo o que a lei do Senhor determinava, voltaram para a Galileia, para a sua cidade de Nazaré.",
-      "referencias": [
-        "Mateus 2:23",
-        "Lucas 1:26"
-      ],
-      "comentario": "Lucas omite a fuga para o Egito e a matança dos inocentes que Mateus narra — ou porque tinha outras fontes, ou porque seu objetivo narrativo era diferente. O retorno direto a Nazaré é a versão lucana da infância.",
-      "temas": [
-        "Cumprimento da Lei",
-        "Retorno a Nazaré",
-        "Fidelidade ritual"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "40": {
-      "parafrase": "E o menino crescia e se fortalecia, enchendo-se de sabedoria; e a graça de Deus estava sobre ele.",
-      "referencias": [
-        "Lucas 1:80",
-        "1 Samuel 2:21"
-      ],
-      "comentario": "Resumo do crescimento paralelo ao de João (1:80). A diferença é a sabedoria — João crescia em espírito; Jesus se enche de sabedoria. 'Graça de Deus sobre ele' — favor divino visível.",
-      "temas": [
-        "Crescimento de Jesus",
-        "Sabedoria",
-        "Graça de Deus"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "41": {
-      "parafrase": "Os pais iam todos os anos a Jerusalém para a festa da Páscoa.",
-      "referencias": [
-        "Êxodo 23:17",
-        "Deuteronômio 16:16"
-      ],
-      "comentario": "A Lei exigia que os homens judeus fossem ao Templo três vezes ao ano para as grandes festas (Êx 23:17). A família de Jesus cumpria ao menos a Páscoa — viagem de quase 150 km de Nazaré a Jerusalém.",
-      "temas": [
-        "Peregrinação pascal",
-        "Fidelidade à Lei",
-        "Família de Jesus"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "42": {
-      "parafrase": "Quando Jesus tinha doze anos, subiram como de costume para a festa.",
-      "referencias": [
-        "Lucas 2:41",
-        "Êxodo 23:17"
-      ],
-      "comentario": "Aos doze anos, menino judeu estava próximo da bar-mitzvá (aos treze) — início da responsabilidade plena pela Lei. A ida ao Templo aos doze pode ser preparação para esse rito.",
-      "temas": [
-        "Doze anos",
-        "Peregrinação",
-        "Preparação para a maioridade"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "43": {
-      "parafrase": "Quando terminaram os dias da festa, ao voltarem, o menino Jesus ficou em Jerusalém, sem que seus pais soubessem.",
-      "referencias": [
-        "Jó 7:14",
-        "Marcos 1:21"
-      ],
-      "comentario": "A permanência de Jesus em Jerusalém é descrita como fato, não como desobediência. Lucas não atribui intenção a Jesus — apenas narra. Os pais não sabiam, o que é compreensível em grupos de peregrinos onde crianças circulavam entre adultos conhecidos.",
-      "temas": [
-        "Jesus fica em Jerusalém",
-        "Pais sem saber",
-        "Peregrinação"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "44": {
-      "parafrase": "Pensando que estava no grupo de viajantes, seguiram um dia de caminho; e então passaram a procurá-lo entre parentes e conhecidos.",
-      "referencias": [
-        "Lucas 2:45"
-      ],
-      "comentario": "As caravanas de peregrinos eram comunidades onde adultos de confiança cuidavam das crianças. A suposição dos pais era razoável. Um dia de caminho — cerca de 30 km — antes de perceberem.",
-      "temas": [
-        "Caravana de peregrinos",
-        "Busca de Jesus",
-        "Um dia de caminho"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "45": {
-      "parafrase": "E, não o encontrando, voltaram a Jerusalém em busca dele.",
-      "referencias": [
-        "Lucas 2:16",
-        "Jó 20:15"
-      ],
-      "comentario": "O retorno a Jerusalém é a decisão inevitável após não encontrar Jesus no grupo. Lucas comprime a narrativa — não descreve os três dias de busca que se revelará no v. 46.",
-      "temas": [
-        "Retorno a Jerusalém",
-        "Busca",
-        "Angústia dos pais"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "46": {
-      "parafrase": "Três dias depois o encontraram no Templo, sentado no meio dos doutores, ouvindo-os e fazendo-lhes perguntas.",
-      "referencias": [
-        "Lucas 20:1",
-        "Jó 7:14-15"
-      ],
-      "comentario": "Três dias de busca antes de pensar no Templo — talvez os pais esperassem encontrá-lo em casa de parentes em Belém. Jesus estava no pátio do Templo onde os mestres ensinavam — posição de aprendiz, não de professor.",
-      "temas": [
-        "Jesus no Templo",
-        "Doutores",
-        "Ouvindo e perguntando"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "47": {
-      "parafrase": "E todos que o ouviam ficavam maravilhados com a sua inteligência e as suas respostas.",
-      "referencias": [
-        "Lucas 4:22",
-        "Mateus 7:28"
-      ],
-      "comentario": "O assombro dos doutores prefigura as reações ao ensinamento adulto de Jesus. 'Inteligência' (synesis) e 'respostas' — Jesus não apenas fazia perguntas perspicazes, mas respondia com clareza fora do esperado para um menino.",
-      "temas": [
-        "Admiração dos doutores",
-        "Inteligência de Jesus",
-        "Prefiguração"
-      ],
-      "personagens": []
-    },
-    "48": {
-      "parafrase": "Quando o viram, ficaram surpresos; e sua mãe lhe disse: 'Filho, por que fizeste isso conosco? Teu pai e eu, angustiados, estávamos à tua procura.'",
-      "referencias": [
-        "Gênesis 42:36",
-        "Marcos 3:33"
-      ],
-      "comentario": "A repreensão de Maria é de mãe humana — real, afetuosa, angustiada. 'Teu pai e eu' — Lucas usa a expressão natural sem qualificação teológica. A angústia dos pais é registrada sem julgamento.",
-      "temas": [
-        "Angústia de Maria",
-        "Repreensão materna",
-        "Busca"
-      ],
-      "personagens": [
-        "Maria"
-      ]
-    },
     "49": {
-      "parafrase": "Mas ele lhes respondeu: 'Por que me procuráveis? Não sabíeis que me cumpre estar na casa de meu Pai?'",
+      "parafrase": "Jesus respondeu a eles: Por que estavam me procurando? Vocês não sabiam que eu preciso estar ocupado na casa do meu Pai?",
       "referencias": [
-        "Lucas 2:46-47",
-        "Jó 2:16"
+        "Malaquias 3:1",
+        "João 2:16",
+        "João 4:34",
+        "Lucas 1:32"
       ],
-      "comentario": "A primeira fala de Jesus em Lucas — uma pergunta. 'Casa de meu Pai' identifica o Templo como casa do Pai de Jesus, não apenas de Deus em geral. É a primeira indicação de que a relação de Jesus com Deus é diferente da dos outros.",
+      "comentario": "Estas são as primeiras palavras registradas de Jesus no Evangelho. Ao chamar Deus de meu Pai, ele revela uma consciência filial singular e a prioridade absoluta de sua missão. A expressão grega en tois tou patros mou pode significar tanto na casa de meu Pai quanto nos negócios de meu Pai.",
       "temas": [
-        "Primeira fala de Jesus",
-        "Casa do Pai",
-        "Consciência de missão"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "50": {
-      "parafrase": "Mas eles não entenderam o que lhes disse.",
-      "referencias": [
-        "Lucas 9:45",
-        "Jó 10:6"
-      ],
-      "comentario": "A incompreensão dos pais é registrada honestamente. Mesmo Maria, que havia meditado sobre tudo, não entendia ainda tudo o que estava sendo revelado. A compreensão plena virá depois da ressurreição.",
-      "temas": [
-        "Incompreensão dos pais",
-        "Mistério de Jesus",
-        "Compreensão futura"
-      ],
-      "personagens": [
-        "Maria",
-        "José"
-      ]
-    },
-    "51": {
-      "parafrase": "Então desceu com eles para Nazaré e era submisso a eles. E sua mãe guardava todas essas coisas no coração.",
-      "referencias": [
-        "Lucas 2:19",
-        "Hebreus 5:8"
-      ],
-      "comentario": "Jesus retorna a Nazaré e obedece aos pais — a tensão entre 'casa do Pai' e obediência aos pais humanos é resolvida com submissão. Hb 5:8 dirá que 'aprendeu a obediência pelas coisas que sofreu'. Maria guarda novamente no coração — detalhe repetido (2:19).",
-      "temas": [
-        "Obediência de Jesus",
-        "Submissão",
-        "Maria guarda no coração"
+        "Filho de Deus",
+        "missão",
+        "templo",
+        "prioridade divina"
       ],
       "personagens": [
         "Jesus",
+        "José",
+        "Maria",
+        "Deus"
+      ]
+    },
+    "50": {
+      "parafrase": "Contudo, eles não conseguiram entender o alcance do que ele lhes disse.",
+      "referencias": [
+        "Lucas 9:45",
+        "Lucas 18:34"
+      ],
+      "comentario": "A incompreensão de José e Maria mostra que a plena compreensão da identidade e da missão do Messias se revelaria progressivamente. Mais tarde, os próprios discípulos passariam por semelhante dificuldade até a ressurreição.",
+      "temas": [
+        "incompreensão",
+        "revelação progressiva"
+      ],
+      "personagens": [
+        "José",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "51": {
+      "parafrase": "Em seguida, ele acompanhou os pais na descida de volta a Nazaré e vivia sob a autoridade deles. Sua mãe, porém, guardava consigo no coração todos esses acontecimentos.",
+      "referencias": [
+        "Êxodo 20:12",
+        "Efésios 6:1",
+        "Lucas 2:19"
+      ],
+      "comentario": "A consciência de sua missão diante de Deus não levou Jesus à rebeldia familiar; pelo contrário, ele honrou seus pais em obediência ao quinto mandamento. Maria volta a ser retratada como testemunha atenta que medita sobre os fatos.",
+      "temas": [
+        "obediência",
+        "família",
+        "meditação"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
         "Maria"
       ]
     },
     "52": {
-      "parafrase": "Jesus crescia em sabedoria, estatura e graça, diante de Deus e dos homens.",
+      "parafrase": "E Jesus se desenvolvia continuamente em discernimento, em crescimento físico e na aprovação tanto de Deus quanto das pessoas.",
       "referencias": [
         "1 Samuel 2:26",
-        "Provérbios 3:4"
+        "Provérbios 3:4",
+        "Lucas 2:40"
       ],
-      "comentario": "Resumo final do crescimento — paralelo a 1Sm 2:26 (Samuel). Quatro dimensões: sabedoria (intelecto/espírito), estatura (corpo), graça diante de Deus (dimensão vertical) e graça diante dos homens (dimensão horizontal). Crescimento integral.",
+      "comentario": "O versículo resume de maneira equilibrada o amadurecimento integral de Jesus durante os anos silenciosos em Nazaré: intelectual e espiritual (sabedoria), físico (estatura) e relacional (graça diante de Deus e dos homens), em eco direto a 1 Samuel 2:26 e Provérbios 3:4.",
       "temas": [
-        "Crescimento integral",
-        "Sabedoria e graça",
-        "1Sm 2:26"
+        "crescimento integral",
+        "sabedoria",
+        "graça de Deus"
       ],
       "personagens": [
-        "Jesus"
+        "Jesus",
+        "Deus"
       ]
     }
   }

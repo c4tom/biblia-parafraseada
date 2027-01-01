@@ -1,1022 +1,442 @@
 {
   "livro": "Lucas",
   "capitulo": 9,
-  "contexto_historico": "O capítulo 9 de Lucas ocorre após o chamado dos doze apóstolos (Lucas 6:12-16) e marca um momento crucial na missão de Jesus. Jesus está consolidando sua equipe de liderança e começando a focar mais intensamente no destino final de sua jornada: Jerusalém, onde será cumprido seu ministério e sofrimento (Lucas 9:51). O contexto histórico imediato envolve o crescimento da popularidade de Jesus, oposição crescente das autoridades religiosas e a necessidade de instruir Seus discípulos sobre o custo do discipulado e a natureza de Seu reino. É um período de testes práticos para os apóstolos (como no episódio da transfiguração e na tentativa fracassada de expulsar demônios sem a autoridade plena de Jesus).",
-  "bloco_tematico": "Preparação para a Cruz: Missão, Autoridade e o Preço do Discipulado 🧗‍♂️",
+  "contexto_historico": "Lucas 9 marca o ponto de virada estrutural do Evangelho: encerra o ministério público de Jesus na Galileia (vv. 1-50) e inaugura a longa jornada rumo a Jerusalém (vv. 51-62), onde se cumprirá sua morte e ressurreição. O capítulo reúne a missão dos doze apóstolos, a inquietação de Herodes Antipas, a multiplicação dos pães perto de Betsaida, a confissão de Pedro, a transfiguração no monte, a cura de um menino atormentado por um espírito imundo e os ensinos sobre humildade, tolerância e o custo radical do discipulado.",
+  "bloco_tematico": "Envio dos doze, confissão de Pedro, transfiguração e o início da jornada para Jerusalém",
   "versiculos": {
     "1": {
-      "parafrase": "Jesus reuniu seus doze discípulos mais próximos, aqueles que Ele havia escolhido como pilares de Seu ministério, e lhes concedeu um poder tremendo. Ele os ungiu com a autoridade do Espírito Santo para expulsar demônios e realizar curas extraordinárias, capacitando-os para a missão que estava prestes a começar.",
-      "referencias": [
-        "Mateus 10:1",
-        "Marcos 6:7"
-      ],
-      "comentario": "Lucas enfatiza a 'autoridade' (exousia) dada aos apóstolos. Esta não é uma permissão, mas um poder delegado diretamente de Cristo para operar no reino espiritual e físico, preparando-os para o evangelismo itinerante.",
-      "temas": [
-        "Investidura de Autoridade",
-        "Poder Espiritual",
-        "Missão"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Jesus reuniu os doze apóstolos e concedeu a eles força e autoridade para dominar todos os demônios e realizar curas.",
+      "referencias": ["Mateus 10:1", "Marcos 6:7", "Lucas 10:19"],
+      "comentario": "A expressão combina poder (dynamis, capacidade efetiva) e autoridade (exousia, direito legítimo), mostrando que a missão dos doze não dependia de mérito próprio, mas de delegação direta de Jesus. Em Lucas, essa delegação antecipa a expansão do anúncio do reino para além da presença física imediata do Mestre.",
+      "temas": ["Missão", "Autoridade", "Cura", "Batalha espiritual"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "2": {
-      "parafrase": "Então, Ele os enviou com instruções claras: o foco principal era proclamar a chegada do Reino de Deus e realizar curas. 'Vão!', Ele ordenou, 'mas não levem nada além do necessário para a jornada.'",
-      "referencias": [
-        "Mateus 10:7-10",
-        "Lucas 10:4"
-      ],
-      "comentario": "A ordem de não levar provisões (moedas, sacos, comida extra) serve a dois propósitos: testar a fé deles na provisão divina e assegurar que eles dependessem inteiramente da hospitalidade das pessoas que lhes ministravam, focando na mensagem e não no conforto material.",
-      "temas": [
-        "Evangelismo",
-        "Confiança na Provisão",
-        "O Reino de Deus"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Em seguida, enviou-os com a tarefa de proclamar o reino de Deus e restaurar a saúde dos doentes.",
+      "referencias": ["Lucas 4:43", "Lucas 10:9", "Mateus 10:7-8"],
+      "comentario": "Palavra e ação caminham juntas na missão apostólica: anunciar o governo de Deus e manifestar sua misericórdia por meio da cura. Isso reproduz o próprio padrão ministerial de Jesus estabelecido desde Lucas 4.",
+      "temas": ["Reino de Deus", "Pregação", "Cura", "Missão"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "3": {
-      "parafrase": "E Ele instruiu especificamente: 'Quando entrarem em qualquer cidade ou aldeia, procurem um lugar digno para ficar. Assim que encontrarem uma casa que os receba bem, permaneçam ali até que precisem partir para o próximo destino. Não fiquem pulando de um lugar para outro!'",
-      "referencias": [
-        "Atos 16:15"
-      ],
-      "comentario": "O mandamento de 'permanecer' (diatribete) em um lugar sugere a necessidade de estabelecer raízes temporárias para consolidar a mensagem, em vez de apenas um contato superficial. A qualidade da recepção indicava a disposição da comunidade em ouvir.",
-      "temas": [
-        "Hospitalidade",
-        "Permanência",
-        "Recepção da Mensagem"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Ele lhes deu esta orientação: Não carreguem coisa alguma na viagem — nem cajado, nem sacola de viagem, nem comida, nem moedas, e não levem uma segunda túnica.",
+      "referencias": ["Mateus 10:9-10", "Marcos 6:8-9", "Lucas 10:4", "Lucas 22:35"],
+      "comentario": "A instrução de viajar sem provisões ensinava dependência total da providência divina e da hospitalidade dos ouvintes. Mais tarde, em Lucas 22:35-36, Jesus recordaria essa missão para contrastá-la com o tempo de oposição que viria após sua partida.",
+      "temas": ["Dependência de Deus", "Simplicidade", "Missão"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "4": {
-      "parafrase": "Se, por acaso, um lugar não aceitar a mensagem que vocês trazem, sejam firmes. Ao saírem daquela casa ou cidade, sacudam o pó dos vossos pés como um sinal visível e definitivo de que vocês não se responsabilizam pelo resultado da rejeição deles.",
-      "referencias": [
-        "Mateus 10:14",
-        "Atos 13:51"
-      ],
-      "comentario": "Sacudir o pó (apeinasses) era um gesto dramático, comum na cultura judaica, significando a renúncia legal e espiritual de qualquer envolvimento com a impureza ou a rejeição daquele local. Era um julgamento de desassociação.",
-      "temas": [
-        "Julgamento",
-        "Rejeição da Mensagem",
-        "Sinalização"
-      ],
-      "personagens": [
-        "Os Doze"
-      ]
+      "parafrase": "Na residência que os acolher, fiquem hospedados ali até o momento de partir daquela localidade.",
+      "referencias": ["Mateus 10:11", "Marcos 6:10", "Lucas 10:7"],
+      "comentario": "Permanecer na mesma casa evitava que os enviados buscassem hospedagens mais confortáveis, preservando a dignidade da hospitalidade recebida e mantendo o foco exclusivo na proclamação da mensagem.",
+      "temas": ["Hospitalidade", "Contentamento", "Missão"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "5": {
-      "parafrase": "E para qualquer lugar que não os acolha, ouçam bem: será muito mais suportável para aquela cidade no Dia do Julgamento do que para aquela que lhes fechou as portas, pois vocês estiveram ali testemunhando a verdade.",
-      "referencias": [
-        "Mateus 10:15"
-      ],
-      "comentario": "Este versículo estabelece um princípio severo de responsabilidade: a luz trazida acarreta maior responsabilidade. A rejeição de uma verdade revelada traz um peso de julgamento mais grave do que a ignorância prévia.",
-      "temas": [
-        "Responsabilidade",
-        "Julgamento Final",
-        "Consequências da Recusa"
-      ],
-      "personagens": []
+      "parafrase": "Mas, nos lugares onde forem rejeitados, ao deixarem aquela cidade, sacudam a poeira das sandálias como sinal público de advertência contra os seus moradores.",
+      "referencias": ["Mateus 10:14", "Marcos 6:11", "Lucas 10:10-11", "Atos 13:51"],
+      "comentario": "Sacudir o pó dos pés era um gesto simbólico de rompimento e responsabilidade: os mensageiros cumpriam seu dever e deixavam claro que a recusa da mensagem trazia consequências diante de Deus. Paulo e Barnabé repetiram esse gesto em Antioquia da Pisídia (Atos 13:51).",
+      "temas": ["Rejeição", "Juízo", "Responsabilidade", "Testemunho"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "6": {
-      "parafrase": "Assim, os discípulos saíram pelo campo e pelas cidades, pregando a Boa Nova do Reino e realizando curas espetaculares em todos os lugares por onde passavam.",
-      "referencias": [
-        "Marcos 6:12-13"
-      ],
-      "comentario": "Este é o relato do primeiro grande envio missionário dos Doze. A eficácia de seu ministério não estava apenas na pregação, mas na confirmação sobrenatural através das curas, validando a autoridade que Cristo lhes havia conferido.",
-      "temas": [
-        "Pregação",
-        "Confirmação do Evangelho",
-        "Atos de Poder"
-      ],
-      "personagens": [
-        "Os Doze"
-      ]
+      "parafrase": "Assim, eles partiram e foram passando de povoado em povoado, proclamando as boas novas e realizando curas em todos os lugares.",
+      "referencias": ["Marcos 6:12-13", "Lucas 8:1"],
+      "comentario": "Os apóstolos cumpriram fielmente o encargo recebido, estendendo o alcance do ministério galileu às pequenas aldeias rurais onde o povo mais necessitava de instrução e alívio.",
+      "temas": ["Obediência", "Evangelização", "Cura", "Missão"],
+      "personagens": ["Os doze apóstolos"]
     },
     "7": {
-      "parafrase": "Enquanto isso, Herodes, o tetrarca (o governante daquela região), ouviu falar de tudo o que estava acontecendo, pois os feitos de Jesus e seus seguidores estavam se tornando notícias de primeira página. Ele ficou extremamente perturbado e confuso com tudo aquilo.",
-      "referencias": [
-        "Mateus 14:1-2",
-        "Marcos 6:14"
-      ],
-      "comentario": "A reação de Herodes Antipas (o mesmo que decapitou João Batista) é de medo e confusão. Os milagres de Jesus e dos apóstolos eram tão impactantes que não podiam ser ignorados, mesmo por aqueles que tentavam reprimir a verdade.",
-      "temas": [
-        "Reação das Autoridades",
-        "Medo",
-        "Fama de Jesus"
-      ],
-      "personagens": [
-        "Herodes"
-      ]
+      "parafrase": "Enquanto isso, Herodes, o governante da região, ficou sabendo de todos esses acontecimentos e ficou muito perturbado, pois circulava a opinião de que João havia voltado à vida dentre os mortos;",
+      "referencias": ["Mateus 14:1-2", "Marcos 6:14-16", "Lucas 3:1", "Lucas 3:19-20"],
+      "comentario": "Herodes Antipas governava a Galileia e a Pereia como tetrarca sob autorização de Roma. A repercussão do ministério de Jesus e dos doze despertou nele inquietação ligada à culpa pela execução de João Batista.",
+      "temas": ["Reputação de Jesus", "Consciência", "Ressurreição"],
+      "personagens": ["Herodes Antipas", "João Batista"]
     },
     "8": {
-      "parafrase": "Alguns diziam: 'É João Batista que ressuscitou dos mortos!' Outros insistiam: 'Não, é Elias que voltou, o grande profeta!' E havia ainda aqueles que afirmavam: 'É um profeta antigo que se levantou novamente!'",
-      "referencias": [
-        "Mateus 16:14"
-      ],
-      "comentario": "A confusão de Herodes ilustra a dificuldade das pessoas em aceitar Jesus como o Messias, preferindo enquadrá-Lo em figuras do passado (João, Elias, um profeta). Isso mostra a expectativa messiânica cultural da época.",
-      "temas": [
-        "Confusão de Identidade",
-        "Expectativas Messianicas",
-        "Reconhecimento Profético"
-      ],
-      "personagens": [
-        "Herodes"
-      ]
+      "parafrase": "outros afirmavam que o profeta Elias tinha reaparecido, e havia ainda quem dissesse que algum dos profetas da antiguidade havia ressurgido.",
+      "referencias": ["Malaquias 4:5", "Mateus 16:14", "Lucas 9:19"],
+      "comentario": "A expectativa do retorno de Elias baseava-se em Malaquias 4:5, que anunciava sua vinda antes do grande dia do Senhor. O povo reconhecia em Jesus autoridade profética extraordinária, mas ainda não discernia plenamente sua identidade messiânica.",
+      "temas": ["Profecia", "Identidade de Jesus", "Expectativa messiânica"],
+      "personagens": ["Elias", "Antigos profetas"]
     },
     "9": {
-      "parafrase": "Mas Herodes, vendo a multiplicação dos sinais, pensava consigo mesmo: 'Quem é este homem, cujos atos são tão poderosos? Eu mesmo mandei decapitar João. Como é possível que seu poder retorne em outra pessoa?' Ele estava desesperado para ver Jesus pessoalmente e entender o mistério.",
-      "referencias": [
-        "Marcos 6:20"
-      ],
-      "comentario": "O 'comentário' de Herodes revela sua culpa em relação à morte de João (que ele temia, pois sabia que era justo). Ele estava motivado pelo medo e pela curiosidade, não pela fé sincera. Ele desejava Jesus como um espetáculo, não como Senhor.",
-      "temas": [
-        "Culpa",
-        "Curiosidade Vs. Fé",
-        "Desejo de Controle"
-      ],
-      "personagens": [
-        "Herodes",
-        "João Batista"
-      ]
+      "parafrase": "Herodes, contudo, comentou: A João eu mesmo ordenei que cortassem a cabeça; então quem será esse homem de quem escuto relatos tão impressionantes? E procurava uma oportunidade para conhecê-lo pessoalmente.",
+      "referencias": ["Lucas 23:8", "Marcos 6:16"],
+      "comentario": "A pergunta de Herodes — 'quem é este?' — ecoa a pergunta central de todo o capítulo 9, que culminará na confissão de Pedro no versículo 20. Lucas menciona o desejo de Herodes de ver Jesus, que só se realizaria durante o julgamento em Jerusalém (Lucas 23:8).",
+      "temas": ["Identidade de Jesus", "Curiosidade", "Poder político"],
+      "personagens": ["Herodes Antipas", "João Batista", "Jesus"]
     },
     "10": {
-      "parafrase": "Quando os apóstolos voltaram da missão, reuniram-se com Jesus e contaram a Ele detalhadamente tudo o que haviam feito e ensinado durante a viagem.",
-      "referencias": [
-        "Marcos 6:30"
-      ],
-      "comentario": "Após a primeira experiência missionária em campo, o retorno é crucial para o reabastecimento espiritual e a prestação de contas. O discipulado exige tempo de serviço ativo, mas também tempo de reflexão com o Mestre.",
-      "temas": [
-        "Relatório Missionário",
-        "Prestação de Contas",
-        "Reunião com o Mestre"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Quando os apóstolos voltaram da viagem, contaram a Jesus tudo o que haviam realizado. Então ele os chamou para ficarem a sós e retirou-se com eles para a região de uma cidade chamada Betsaida.",
+      "referencias": ["Marcos 6:30-32", "João 6:1", "Lucas 10:17"],
+      "comentario": "Betsaida ficava na margem nordeste do mar da Galileia, fora da jurisdição direta de Herodes Antipas (no território de Filipe). O retiro permitia descanso e avaliação após a intensa atividade missionária.",
+      "temas": ["Prestação de contas", "Descanso", "Comunhão"],
+      "personagens": ["Jesus", "Os doze apóstolos"]
     },
     "11": {
-      "parafrase": "Percebendo que a multidão os seguia incessantemente, Jesus os convidou a irem para um lugar isolado, um campo aberto perto da cidade de Betsaida, para que pudessem descansar um pouco e se concentrar em Seus ensinamentos.",
-      "referencias": [
-        "Mateus 14:13",
-        "Marcos 6:31"
-      ],
-      "comentario": "Jesus demonstra sensibilidade ao cansaço dos discípulos ('vinde à parte para um lugar deserto'). O ministério exige equilíbrio entre a ação pública e o tempo de instrução íntima, longe das distrações da multidão.",
-      "temas": [
-        "Descanso",
-        "Intimidade com o Mestre",
-        "Retiro"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze",
-        "A Multidão"
-      ]
+      "parafrase": "Porém, assim que as multidões descobriram para onde ele havia ido, foram atrás dele. Jesus as recebeu com bondade, ensinava sobre o reino de Deus e curava todos os que precisavam de restauração.",
+      "referencias": ["Mateus 14:14", "Marcos 6:33-34", "Lucas 4:40"],
+      "comentario": "Mesmo quando buscava descanso com os discípulos, Jesus não rejeitou o povo. Sua compaixão manifestou-se novamente na dupla obra de ensinar sobre o reino e aliviar o sofrimento físico.",
+      "temas": ["Compaixão", "Reino de Deus", "Cura", "Acolhimento"],
+      "personagens": ["Jesus", "Multidões"]
     },
     "12": {
-      "parafrase": "Mas a notícia de que Jesus estava ali se espalhou rapidamente. A multidão, percebendo para onde Ele havia ido, O seguiu a pé, vindo de todas as cidades próximas. Quando Jesus os viu, Seu coração se encheu de compaixão pelo rebanho sem pastor.",
-      "referencias": [
-        "Mateus 14:14"
-      ],
-      "comentario": "A compaixão (esplanchnisthē - de 'entranhas') é o motor da ação de Jesus. A visão de pessoas perdidas, como ovelhas sem pastor (poimnion asonon), motiva o milagre que se segue, superando o desejo dos discípulos por descanso.",
-      "temas": [
-        "Compaixão",
-        "Ovelhas sem Pastor",
-        "Misericórdia"
-      ],
-      "personagens": [
-        "Jesus",
-        "A Multidão"
-      ]
+      "parafrase": "Quando a tarde já ia avançada, os doze chegaram perto dele e sugeriram: Manda o povo embora para que possam ir aos povoados e sítios das redondezas buscar abrigo e comida, porque estamos numa área desabitada.",
+      "referencias": ["Mateus 14:15", "Marcos 6:35-36"],
+      "comentario": "A preocupação dos discípulos era prática e realista diante da falta de recursos naquela região isolada. Contudo, eles ainda pensavam apenas dentro dos limites humanos, sem considerar o poder de Jesus para suprir a necessidade.",
+      "temas": ["Provisão", "Limitação humana", "Fé"],
+      "personagens": ["Os doze apóstolos", "Jesus", "Multidões"]
     },
     "13": {
-      "parafrase": "Ao anoitecer, Jesus se virou para Filipe e perguntou, como um teste: 'Onde vamos arranjar pão suficiente para alimentar tantas pessoas? Elas estão com fome!'",
-      "referencias": [
-        "Mateus 14:15",
-        "Marcos 6:35"
-      ],
-      "comentario": "Este teste direcionado a Filipe, que era o administrador financeiro do grupo, força os discípulos a reconhecerem a impossibilidade humana da situação. Eles precisam migrar do raciocínio lógico para a dependência do milagre.",
-      "temas": [
-        "Teste de Fé",
-        "Impossibilidade Humana",
-        "Administração"
-      ],
-      "personagens": [
-        "Jesus",
-        "Filipe"
-      ]
+      "parafrase": "Jesus, porém, respondeu: Deem vocês mesmos alimento a eles. Os discípulos replicaram: Só temos cinco pães e dois peixes, a menos que a gente vá comprar mantimentos para toda essa multidão.",
+      "referencias": ["2 Reis 4:42-44", "Mateus 14:16-17", "Marcos 6:37-38", "João 6:7-9"],
+      "comentario": "A ordem de Jesus testava a fé dos discípulos e os envolvia diretamente no milagre. O episódio lembra Eliseu alimentando cem homens com poucos pães em 2 Reis 4:42-44, mas aqui a escala é muito maior.",
+      "temas": ["Fé", "Provisão", "Milagre", "Serviço"],
+      "personagens": ["Jesus", "Os doze apóstolos", "Multidões"]
     },
     "14": {
-      "parafrase": "Filipe calculou rapidamente: 'Mestre, mesmo que tivéssemos o dinheiro necessário para comprar pão para todos, precisaríamos de uma fortuna para dar a cada um nem que fosse um pedacinho!'",
-      "referencias": [
-        "João 6:7"
-      ],
-      "comentario": "O cálculo de Filipe mostra a precisão e a realidade do desafio logístico: cerca de cinco mil homens (sem contar mulheres e crianças). A matemática humana falha diante da necessidade da multidão.",
-      "temas": [
-        "Raciocínio Lógico",
-        "Limite Humano",
-        "Escala da Necessidade"
-      ],
-      "personagens": [
-        "Filipe"
-      ]
+      "parafrase": "Havia naquele lugar aproximadamente cinco mil homens. Então Jesus instruiu os discípulos: Organizem o povo sentado em grupos de cinquenta pessoas.",
+      "referencias": ["Êxodo 18:21", "Mateus 14:21", "Marcos 6:39-40"],
+      "comentario": "A organização em grupos de cinquenta facilitava a distribuição ordenada e evoca a estrutura do povo de Israel no deserto (Êxodo 18:21), reforçando a imagem de Deus sustentando seu povo em lugar ermo.",
+      "temas": ["Ordem", "Liderança", "Provisão"],
+      "personagens": ["Jesus", "Os doze apóstolos", "Multidões"]
     },
     "15": {
-      "parafrase": "Mas André, outro dos discípulos, lembrou-se de um menino humilde que estava ali perto, com cinco pequenos pães de cevada e dois peixinhos. Ele expressou sua dúvida: 'Mas, Senhor, o que são isso diante de tanta gente?'",
-      "referencias": [
-        "João 6:8-9"
-      ],
-      "comentario": "O contraste entre a magnitude da multidão e a pequenez da oferta ('cinco pães ázimos/de cevada e dois peixes') é central. A cevada era o alimento mais barato, reservado aos pobres. A fé de Jesus se apoia na pequena oferta disponível.",
-      "temas": [
-        "Oferta Humilde",
-        "Multiplicação",
-        "Pão de Cevada"
-      ],
-      "personagens": [
-        "André",
-        "O Menino"
-      ]
+      "parafrase": "Os discípulos obedeceram à orientação e fizeram com que todas as pessoas se acomodassem.",
+      "referencias": ["Marcos 6:40", "João 6:10"],
+      "comentario": "Mesmo sem compreender ainda como o alimento seria suficiente, os discípulos agiram em obediência prática, preparando o terreno para a ação miraculosa.",
+      "temas": ["Obediência", "Serviço", "Fé"],
+      "personagens": ["Os doze apóstolos", "Multidões"]
     },
     "16": {
-      "parafrase": "Jesus pegou o pouco que havia, olhou para o céu em agradecimento a Deus, abençoou a comida e ordenou aos Seus seguidores que distribuíssem o alimento abundantemente entre todos os presentes.",
-      "referencias": [
-        "Mateus 14:19"
-      ],
-      "comentario": "O ato de Jesus é um eco da Última Ceia. Ele exerce o papel de provedor divino (como no Antigo Testamento, provendo maná). O verbo grego para 'abençoar' é euthēken, indicando um ato de ação de graças formalizada por Ele como o Filho.",
-      "temas": [
-        "Ação de Graças",
-        "Provisão Sobrenatural",
-        "Distribuição"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Segurando os cinco pães e os dois peixes, Jesus olhou para o alto, deu graças a Deus por eles, partiu-os e foi entregando aos discípulos para que distribuíssem à multidão.",
+      "referencias": ["Lucas 22:19", "Lucas 24:30", "Mateus 14:19", "Marcos 6:41"],
+      "comentario": "A sequência de gestos — tomar, olhar para o céu, abençoar, partir e distribuir — segue o costume judaico de agradecimento antes das refeições e antecipa a Ceia do Senhor (Lucas 22:19) e a refeição em Emaús (Lucas 24:30).",
+      "temas": ["Gratidão", "Milagre", "Provisão", "Comunhão"],
+      "personagens": ["Jesus", "Os doze apóstolos", "Multidões"]
     },
     "17": {
-      "parafrase": "E assim aconteceu: todos comeram fartamente até se saciarem, e o que sobrou da distribuição não foi desperdiçado. Os apóstolos recolheram doze cestos cheios de restos, garantindo que nada se perdesse.",
-      "referencias": [
-        "Mateus 14:20",
-        "João 6:13"
-      ],
-      "comentario": "O milagre não apenas saciou, mas transbordou. A coleta dos 'doze cestos' (kophinoi) é significativa, um cesto para cada apóstolo, simbolizando que o poder de Cristo é suficiente para suprir as necessidades de cada um de Seus representantes e mais um pouco.",
-      "temas": [
-        "Abundância",
-        "Não Desperdício",
-        "Sinal da Suficiência"
-      ],
-      "personagens": [
-        "Os Doze"
-      ]
+      "parafrase": "Todas as pessoas comeram até ficarem satisfeitas, e ainda foram juntados doze cestos cheios com os pedaços que sobraram.",
+      "referencias": ["2 Reis 4:43-44", "Mateus 14:20", "Marcos 6:42-43", "João 6:12-13"],
+      "comentario": "A abundância das sobras — doze cestos, correspondendo ao número dos apóstolos e das tribos de Israel — demonstra que a provisão divina não apenas supre a necessidade básica, mas transborda em generosidade.",
+      "temas": ["Abundância", "Provisão", "Milagre"],
+      "personagens": ["Os doze apóstolos", "Multidões"]
     },
     "18": {
-      "parafrase": "Mais tarde, enquanto Jesus estava orando em particular, Seus discípulos se aproximaram. Eles estavam ansiosos para entender melhor a Sua identidade e perguntaram diretamente: 'Quem as pessoas dizem que Eu sou, sendo Eu o Filho do Homem?'",
-      "referencias": [
-        "Mateus 16:13",
-        "Marcos 8:27"
-      ],
-      "comentario": "Este momento marca uma mudança de foco, da pregação pública para a formação doutrinária dos discípulos. Jesus os leva para a 'oração secreta' (kryptō), o ambiente ideal para revelações profundas. O título 'Filho do Homem' (huios tou anthrōpou) é a chave messiânica que Ele usa.",
-      "temas": [
-        "Oração",
-        "Confissão de Fé",
-        "Identidade de Cristo"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Em outra ocasião, enquanto Jesus orava em lugar reservado e os discípulos estavam com ele, fez-lhes esta pergunta: Quem o povo anda dizendo que eu sou?",
+      "referencias": ["Mateus 16:13", "Marcos 8:27", "Lucas 3:21", "Lucas 6:12"],
+      "comentario": "Lucas destaca com frequência que os momentos decisivos do ministério de Jesus são precedidos pela oração. Aqui, a oração prepara a revelação crucial sobre sua identidade messiânica e seu sofrimento vindouro.",
+      "temas": ["Oração", "Identidade de Jesus", "Discipulado"],
+      "personagens": ["Jesus", "Os discípulos"]
     },
     "19": {
-      "parafrase": "Eles responderam, citando as opiniões populares que haviam ouvido durante a viagem: 'Alguns dizem que Você é João Batista, que retornou da morte. Outros crêem que é Elias. E alguns pensam que Você é um dos antigos profetas que voltaram à vida.'",
-      "referencias": [
-        "Mateus 16:14"
-      ],
-      "comentario": "A resposta dos discípulos confirma a reação do público (v. 7-8), mostrando que a identidade de Jesus ainda era percebida através de lentes do passado, não do presente messiânico pleno.",
-      "temas": [
-        "Opinião Pública",
-        "Percepção de Jesus",
-        "Conexão com Profetas"
-      ],
-      "personagens": [
-        "Os Doze"
-      ]
+      "parafrase": "Eles responderam: Alguns dizem que és João Batista; outros acham que és Elias; e há ainda quem afirme que um dos antigos profetas voltou à vida.",
+      "referencias": ["Lucas 9:7-8", "Mateus 16:14", "Marcos 8:28"],
+      "comentario": "As respostas das multidões repetem exatamente os rumores que haviam chegado a Herodes (vv. 7-8). Embora elogiosas, todas essas opiniões ficam aquém da verdadeira condição de Jesus como o Messias prometido.",
+      "temas": ["Identidade de Jesus", "Opinião pública", "Profecia"],
+      "personagens": ["Os discípulos", "João Batista", "Elias", "Antigos profetas"]
     },
     "20": {
-      "parafrase": "Jesus então fixou o olhar neles, com seriedade, e perguntou o cerne da questão: 'Mas e vocês, quem dizem que Eu sou? Vocês, que caminharam comigo, quem acreditam que eu realmente sou?'",
-      "referencias": [
-        "Mateus 16:15"
-      ],
-      "comentario": "A pergunta muda da percepção popular para a convicção pessoal. É o momento decisivo da fé. A transição de 'Eles dizem' para 'E vocês?' é o ponto de virada do discipulado.",
-      "temas": [
-        "Convicção Pessoal",
-        "Testemunho Íntimo",
-        "O Ponto de Virada"
-      ],
-      "personagens": [
-        "Jesus",
-        "Os Doze"
-      ]
+      "parafrase": "Então ele lhes perguntou diretamente: E vocês, quem afirmam que eu sou? Pedro tomou a palavra e declarou: Tu és o Ungido enviado por Deus.",
+      "referencias": ["Mateus 16:15-16", "Marcos 8:29", "João 6:68-69", "Atos 2:36"],
+      "comentario": "A confissão de Pedro — 'o Cristo de Deus' (o Messias, o Ungido de Deus) — responde à pergunta que percorria o Evangelho desde o capítulo 7. Em Lucas, o foco está no reconhecimento de Jesus como o Rei e Salvador ungido por Deus.",
+      "temas": ["Confissão de fé", "Messias", "Identidade de Jesus"],
+      "personagens": ["Jesus", "Pedro", "Os discípulos"]
     },
     "21": {
-      "parafrase": "Simão Pedro, falando por todos, respondeu com convicção inabalável: 'Tu és o Cristo, o Ungido de Deus, o Salvador prometido, o Messias enviado por Deus!'",
-      "referencias": [
-        "Mateus 16:16",
-        "João 6:69"
-      ],
-      "comentario": "A confissão de Pedro (Christos/Messias) é a resposta teologicamente correta e o clímax desta seção. É a primeira vez que essa confissão explícita ocorre nos Evangelhos sinóticos (em Mateus, ocorre antes, mas Lucas foca no evento de Cesaréia).",
-      "temas": [
-        "Confissão de Pedro",
-        "Messianismo",
-        "Fé Revelada"
-      ],
-      "personagens": [
-        "Pedro"
-      ]
+      "parafrase": "Jesus, contudo, deu-lhes uma ordem severa para que não contassem isso a ninguém,",
+      "referencias": ["Mateus 16:20", "Marcos 8:30", "Lucas 4:41"],
+      "comentario": "A proibição de divulgar publicamente o título messiânico evitava falsas expectativas políticas de um libertador militar contra Roma, antes que Jesus revelasse que o caminho do Messias passaria pela cruz.",
+      "temas": ["Segredo messiânico", "Sabedoria", "Missão"],
+      "personagens": ["Jesus", "Os discípulos"]
     },
     "22": {
-      "parafrase": "Jesus, ao ouvir isso, proibiu-os veementemente de contar isso a qualquer pessoa. Ele explicou que, como o Filho do Homem, Ele deveria sofrer intensamente sob oposição das autoridades religiosas, ser rejeitado por aqueles que deveriam liderar o povo, e, por fim, ser levado à morte, mas que no terceiro dia Ele ressuscitaria vitoriosamente.",
-      "referencias": [
-        "Mateus 16:21-22"
-      ],
-      "comentario": "Jesus introduz o 'primeiro anúncio do sofrimento' (o primeiro servo sofredor). Ele conecta a identidade messiânica (Cristo) com a necessidade de sofrimento (Paixão), algo que Pedro (e a expectativa popular) não havia compreendido. O sofrimento precede a glória.",
-      "temas": [
-        "O Sofrimento do Messias",
-        "Rejeição",
-        "Ressurreição"
-      ],
-      "personagens": [
-        "Jesus",
-        "Pedro"
-      ]
+      "parafrase": "e explicou o motivo: É preciso que o Filho do Homem passe por muitos sofrimentos, seja rejeitado pelos líderes anciãos, pelos chefes dos sacerdotes e pelos mestres da lei, seja executado e volte à vida no terceiro dia.",
+      "referencias": ["Isaías 53:3-5", "Lucas 17:25", "Lucas 18:31-33", "Lucas 24:6-7"],
+      "comentario": "Logo após a confissão messiânica, Jesus redefine o messianismo à luz do sofrimento necessário ('é necessário', dei, indicando o propósito divino revelado nas Escrituras). Os três grupos mencionados compunham o Sinédrio, o conselho supremo judaico em Jerusalém.",
+      "temas": ["Sofrimento", "Morte de Jesus", "Ressurreição", "Propósito divino"],
+      "personagens": ["Jesus", "Anciãos", "Principais sacerdotes", "Escribas"]
     },
     "23": {
-      "parafrase": "Então, Jesus olhou para todos os que O seguiam e disse uma verdade fundamental para a vida cristã: 'Se alguém deseja vir após Mim, precisa negar completamente a si mesmo, tomar sua cruz pesada todos os dias, e seguir os Meus passos com lealdade total.'",
-      "referencias": [
-        "Mateus 16:24",
-        "Marcos 8:34"
-      ],
-      "comentario": "Negar a si mesmo (arnēsasthai heauton) significa renunciar ao direito de autodeterminação e centralidade egoísta. A cruz diária (bastazōstauron heautou kath' hēmeran) não era apenas um instrumento de tortura, mas o símbolo de uma rendição total e contínua à vontade de Deus.",
-      "temas": [
-        "Autonegação",
-        "Discipulado Radical",
-        "Seguir a Cristo"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Em seguida, dirigiu-se a todos e declarou: Se alguém deseja me acompanhar, precisa renunciar a si mesmo, carregar a própria cruz todos os dias e seguir os meus passos.",
+      "referencias": ["Mateus 10:38", "Mateus 16:24", "Marcos 8:34", "Lucas 14:27"],
+      "comentario": "Lucas acrescenta a expressão 'dia a dia', mostrando que tomar a cruz não é apenas um ato heroico isolado, mas uma disposição cotidiana de renúncia à própria vontade e fidelidade a Deus, mesmo diante de oposição.",
+      "temas": ["Discipulado", "Renúncia", "Cruz", "Perseverança"],
+      "personagens": ["Jesus", "Os discípulos", "Multidões"]
     },
     "24": {
-      "parafrase": "Pois quem se apegar desesperadamente à sua vida terrena, tentando salvá-la a todo custo, na verdade a perderá para sempre. Mas quem estiver disposto a perder a vida por Minha causa, este, ironicamente, é quem a encontrará e a conservará em sua plenitude.",
-      "referencias": [
-        "Mateus 16:25",
-        "João 12:25"
-      ],
-      "comentario": "Este é o paradoxo central da vida cristã: a salvação não se encontra na auto-preservação, mas no sacrifício. A vida 'salva' (psychē) é a vida focada apenas nos prazeres e seguranças deste mundo, que é transitória e será perdida.",
-      "temas": [
-        "Paradoxo da Vida",
-        "Perda e Ganho",
-        "Valor Eterno"
-      ],
-      "personagens": []
+      "parafrase": "Pois quem tentar preservar a própria vida a qualquer custo acabará perdendo-a; mas quem abrir mão da própria vida por amor a mim, esse realmente a salvará.",
+      "referencias": ["Mateus 10:39", "Lucas 17:33", "João 12:25"],
+      "comentario": "O paradoxo central do discipulado contrasta a autopreservação egoísta — que conduz à ruína espiritual — com a entrega leal a Jesus, que garante a vida verdadeira e eterna no reino de Deus.",
+      "temas": ["Discipulado", "Salvação", "Sacrifício", "Vida eterna"],
+      "personagens": ["Jesus"]
     },
     "25": {
-      "parafrase": "Que vantagem há para um ser humano se ele conquistar o mundo inteiro, ter todas as riquezas e glórias terrenas, mas, ao final, perder a sua própria alma para a destruição eterna? Não há troca que se compare a essa perda catastrófica!",
-      "referencias": [
-        "Mateus 16:26",
-        "Marcos 8:36"
-      ],
-      "comentario": "Jesus usa a hipérbole retórica do 'ganho do mundo inteiro' (kerdēsē holon ton kosmon) para ilustrar a desproporção. A alma (psychē) tem um valor incomensurável que nenhuma conquista temporal pode justificar perder. É a maior questão de prioridade espiritual.",
-      "temas": [
-        "Valor da Alma",
-        "Prioridades Espirituais",
-        "Conquista Terrena vs. Salvação"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "De que adianta uma pessoa conquistar todas as riquezas do mundo inteiro, se no fim arruinar ou perder a si mesma?",
+      "referencias": ["Salmos 49:6-8", "Mateus 16:26", "Lucas 12:20-21"],
+      "comentario": "A pergunta retórica expõe a insensatez de trocar a integridade espiritual e a salvação eterna por ganhos materiais passageiros.",
+      "temas": ["Prioridades", "Sabedoria", "Salvação", "Riquezas"],
+      "personagens": ["Jesus"]
     },
     "26": {
-      "parafrase": "Jesus declarou, com a força de um trovão, que quem se envergonhar de Mim e das Minhas palavras aqui, na presença de todos, será esquecido e desprezado por Mim quando Eu retornar em Meu esplendor e glória, juntamente com o Pai e os anjos santos. É um aviso solene sobre a lealdade pública.",
-      "referencias": [
-        "Mateus 10:32",
-        "Romanos 1:16",
-        "Apocalipse 3:5"
-      ],
-      "comentario": "O termo grego para 'envergonhar-se' é *epaischunthē* (ser envergonhado/confundido). Jesus estabelece a condição para a admissão no Reino: não negar ou esconder a fé publicamente. A retribuição é direta: se a pessoa não se identifica com Cristo aqui, Ele não se identificará com ela no Juízo Final. A glória futura mencionada (com o Pai e os anjos) estabelece a majestade do Seu retorno (Parousia).",
-      "temas": [
-        "Confissão Pública",
-        "Julgamento",
-        "Fidelidade"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Porque, se alguém tiver vergonha de mim e dos meus ensinamentos, o Filho do Homem também se envergonhará dessa pessoa quando vier revestido da sua própria glória, da glória do Pai e dos santos anjos.",
+      "referencias": ["Daniel 7:13-14", "Lucas 12:8-9", "Marcos 8:38", "2 Timóteo 2:12"],
+      "comentario": "A vinda gloriosa do Filho do Homem remete à visão de Daniel 7:13-14. A fidelidade presente a Jesus e às suas palavras determina o reconhecimento futuro no dia do juízo.",
+      "temas": ["Fidelidade", "Segunda vinda", "Juízo", "Glória"],
+      "personagens": ["Jesus", "Deus Pai", "Santos anjos"]
     },
     "27": {
-      "parafrase": "Eu lhes asseguro: alguns dentre vocês que estão me ouvindo agora, antes que a morte os leve, verão o Meu Reino se manifestar em todo o Seu poder e realidade! Será uma visão inesquecível.",
-      "referencias": [
-        "Mateus 16:28",
-        "Marcos 9:1",
-        "2 Pedro 1:16"
-      ],
-      "comentario": "Este versículo é frequentemente interpretado como uma referência à Transfiguração, que ocorre imediatamente após este discurso nos sinópticos. A expressão grega para 'Reino' é *basileia*, mas aqui o foco está na 'manifestação' (*erchomai* - vir) em poder, indicando uma antecipação da glória real de Cristo.",
-      "temas": [
-        "Manifestação do Reino",
-        "Revelação Divina",
-        "Tempo Futuro"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Eu lhes garanto com toda a certeza: existem algumas pessoas aqui presentes que não morrerão antes de presenciarem a manifestação do reino de Deus.",
+      "referencias": ["Mateus 16:28", "Marcos 9:1", "2 Pedro 1:16-18"],
+      "comentario": "Na sequência imediata de Lucas, essa promessa encontra seu primeiro cumprimento na transfiguração (vv. 28-36), quando Pedro, Tiago e João contemplaram uma antecipação visível da glória do reino, apontando também para a ressurreição e a expansão do evangelho em Atos.",
+      "temas": ["Reino de Deus", "Promessa", "Glória"],
+      "personagens": ["Jesus", "Os discípulos"]
     },
     "28": {
-      "parafrase": "Cerca de oito dias depois, Jesus levou Pedro, João e Tiago consigo, subindo sozinhos a um monte elevado para orar, imersos em comunhão íntima com o Pai.",
-      "referencias": [
-        "Mateus 17:1",
-        "Marcos 9:2"
-      ],
-      "comentario": "A menção do tempo (oito dias) é específica de Lucas e estabelece a cronologia para o evento seguinte. A ascensão ao monte (*oros*) é um cenário clássico de revelação teofânica (manifestação de Deus) na Escritura, como em Sinai ou Horebe.",
-      "temas": [
-        "Oração",
-        "Transfiguração",
-        "Isolamento Sagrado"
-      ],
-      "personagens": [
-        "Jesus",
-        "Pedro",
-        "João",
-        "Tiago"
-      ]
+      "parafrase": "Aproximadamente oito dias após ter falado essas coisas, Jesus chamou Pedro, João e Tiago e subiu com eles a uma montanha com o objetivo de orar.",
+      "referencias": ["Mateus 17:1", "Marcos 9:2", "Lucas 6:12"],
+      "comentario": "Lucas conta de modo inclusivo ('cerca de oito dias', equivalente aos 'seis dias' de Mateus e Marcos). Novamente, Lucas ressalta que a transfiguração ocorreu num contexto de oração no monte.",
+      "temas": ["Oração", "Comunhão", "Revelação"],
+      "personagens": ["Jesus", "Pedro", "João", "Tiago"]
     },
     "29": {
-      "parafrase": "E, enquanto Ele orava, a aparência do Seu rosto mudou drasticamente! Seu semblante começou a brilhar com um fulgor intenso, como o sol, e Suas vestes tornaram-se brancas como a luz mais pura, quase cegadoras.",
-      "referencias": [
-        "Daniel 7:9",
-        "Mateus 17:2"
-      ],
-      "comentario": "A transformação é descrita como *metamorphōthē* (transfiguração, mudança de forma). O brilho (*eidos*) e as vestes alvas como a luz (*leukos hōs phōs*) remetem diretamente às descrições de glória celestial, ligando Jesus à divindade pura.",
-      "temas": [
-        "Glória Divina",
-        "Transformação",
-        "Luz"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Enquanto ele estava orando, o aspecto do seu rosto mudou completamente e a sua roupa tornou-se brilhante e intensamente branca.",
+      "referencias": ["Êxodo 34:29-30", "Mateus 17:2", "Marcos 9:2-3", "Apocalipse 1:16"],
+      "comentario": "A transformação visível do rosto e das vestes de Jesus manifestou a glória celestial que lhe pertence como o Messias aprovado por Deus, lembrando o brilho do rosto de Moisés após falar com o Senhor no Sinai (Êxodo 34:29-30).",
+      "temas": ["Transfiguração", "Glória", "Oração"],
+      "personagens": ["Jesus"]
     },
     "30": {
-      "parafrase": "Naquele momento sublime, dois grandes personagens da história da salvação surgiram e começaram a conversar com Jesus. Eram Moisés, o grande legislador, e Elias, o profeta mais exaltado.",
-      "referencias": [
-        "Deuteronômio 18:15",
-        "2 Reis 2:11"
-      ],
-      "comentario": "A aparição de Moisés (a Lei) e Elias (os Profetas) simboliza o cumprimento de todo o Antigo Testamento, que testemunha sobre Cristo. Eles estavam falando sobre a partida (*exodos*) de Jesus, que seria consumada em Jerusalém—uma clara alusão à Sua crucificação e subsequente glória.",
-      "temas": [
-        "Cumprimento das Escrituras",
-        "Moisés",
-        "Elias",
-        "Crucificação"
-      ],
-      "personagens": [
-        "Moisés",
-        "Elias",
-        "Jesus"
-      ]
+      "parafrase": "De repente, dois homens apareceram conversando com ele: eram Moisés e Elias,",
+      "referencias": ["Mateus 17:3", "Marcos 9:4", "Lucas 24:27"],
+      "comentario": "Moisés representa a Lei e Elias representa os Profetas. A presença de ambos ao lado de Jesus confirma que toda a revelação do Antigo Testamento converge para ele e testemunha a seu favor.",
+      "temas": ["Lei e Profetas", "Transfiguração", "Cumprimento das Escrituras"],
+      "personagens": ["Jesus", "Moisés", "Elias"]
     },
     "31": {
-      "parafrase": "Eles não estavam conversando sobre coisas terrenas ou banais, mas sim sobre a gloriosa saída de Jesus, o ato supremo que Ele estava prestes a realizar em Jerusalém, culminando em Sua morte e ressurreição.",
-      "referencias": [
-        "João 19:30",
-        "Atos 1:11"
-      ],
-      "comentario": "O termo grego para 'partida' ou 'saída' é *exodos*, o mesmo termo usado para a libertação de Israel do Egito sob Moisés. Aqui, refere-se ao 'êxodo' final de Cristo: Sua morte, ressurreição e ascensão, que concretizariam a nova aliança.",
-      "temas": [
-        "Propósito da Missão",
-        "Morte e Ressurreição",
-        "Glória"
-      ],
-      "personagens": [
-        "Jesus",
-        "Moisés",
-        "Elias"
-      ]
+      "parafrase": "que se mostraram revestidos de glória e conversavam a respeito da partida dele, a qual ele estava prestes a realizar em Jerusalém.",
+      "referencias": ["Êxodo 12:41", "Lucas 9:51", "Lucas 24:26"],
+      "comentario": "A palavra traduzida como 'partida' é exodos (êxodo) no original grego. Lucas usa deliberadamente esse termo para apresentar a morte, ressurreição e ascensão de Jesus em Jerusalém como o novo e definitivo êxodo de libertação do povo de Deus.",
+      "temas": ["Redenção", "Morte de Jesus", "Propósito divino", "Glória"],
+      "personagens": ["Jesus", "Moisés", "Elias"]
     },
     "32": {
-      "parafrase": "Pedro e seus companheiros, apesar de estarem quase adormecidos pela pressão do momento e do lugar, despertaram completamente e viram a cena inteira em seu esplendor: Jesus em Sua majestade, ao lado dos dois homens gloriosos.",
-      "referencias": [
-        "Mateus 17:4"
-      ],
-      "comentario": "A dificuldade dos discípulos em lidar com o sono (*katarēgontas*) contrasta com a clareza da visão que tiveram ao despertar. O texto enfatiza que eles viram a 'glória' (*doxa*) de Jesus.",
-      "temas": [
-        "Testemunho Ocular",
-        "Glória",
-        "Sonolência Espiritual"
-      ],
-      "personagens": [
-        "Pedro",
-        "João",
-        "Tiago",
-        "Jesus",
-        "Moisés",
-        "Elias"
-      ]
+      "parafrase": "Pedro e os outros dois discípulos estavam vencidos pelo sono, mas conseguiram despertar totalmente e contemplaram a glória de Jesus e os dois homens que estavam ao lado dele.",
+      "referencias": ["Lucas 22:45", "João 1:14", "2 Pedro 1:16"],
+      "comentario": "O detalhe de que estavam despertos ao ver a glória reforça que não se tratou de um sonho ou ilusão, mas de uma experiência real testemunhada por três testemunhas oculares, conforme Pedro recordou em 2 Pedro 1:16-18.",
+      "temas": ["Testemunho ocular", "Glória", "Vigilância"],
+      "personagens": ["Pedro", "João", "Tiago", "Jesus", "Moisés", "Elias"]
     },
     "33": {
-      "parafrase": "Enquanto eles se preparavam para se despedir, Pedro, agindo impulsivamente e sem pensar, disse a Jesus: 'Mestre, que maravilhoso é estarmos aqui! Se for do seu agrado, façamos três construções temporárias, três tendas—uma para Você, uma para Moisés e outra para Elias.' Ele não tinha ideia do que estava dizendo.",
-      "referencias": [
-        "Mateus 17:4"
-      ],
-      "comentario": "A sugestão de Pedro de construir tendas (*skēnas*) remete à festa judaica de Tabernáculos (Sucot), que comemorava a morada de Deus com Israel no deserto. Pedro, em sua admiração, queria eternizar aquele momento de presença divina, mas ao igualar Jesus aos profetas em termos de necessidade de morada física, ele falhou em captar a singularidade de Cristo.",
-      "temas": [
-        "Impulsividade",
-        "Adoração",
-        "Tabernáculos"
-      ],
-      "personagens": [
-        "Pedro",
-        "Jesus",
-        "Moisés",
-        "Elias"
-      ]
+      "parafrase": "Quando Moisés e Elias já estavam se afastando de Jesus, Pedro disse a ele: Mestre, é maravilhoso estarmos neste lugar! Vamos montar três abrigos: um para ti, outro para Moisés e outro para Elias — embora nem soubesse bem o que estava falando.",
+      "referencias": ["Mateus 17:4", "Marcos 9:5-6"],
+      "comentario": "Tomado pelo espanto, Pedro quis prolongar o momento glorioso e colocou Jesus, Moisés e Elias no mesmo patamar ao propor três tendas. A voz celestial a seguir corrigirá esse equívoco, exaltando exclusivamente o Filho.",
+      "temas": ["Espanto", "Compreensão limitada", "Transfiguração"],
+      "personagens": ["Pedro", "Jesus", "Moisés", "Elias"]
     },
     "34": {
-      "parafrase": "Enquanto Pedro ainda falava, uma nuvem luminosa desceu sobre eles, cobrindo-os com sua sombra santa. E, vinda de dentro dessa nuvem, uma Voz poderosa ecoou: 'Este é o Meu Filho Amado, Aquele em quem depositei total satisfação! Escutem-No com atenção absoluta!'",
-      "referencias": [
-        "Gênesis 9:16",
-        "Mateus 17:5",
-        "Hebreus 1:2"
-      ],
-      "comentario": "A nuvem (*nephelē*) é o sinal clássico da presença de Deus (*Shekinah*). O comando 'Escutem-no' (*akouete autou*) é crucial. Enquanto a Lei (Moisés) e os Profetas (Elias) apontavam para Jesus, a voz divina estabelece que a autoridade final e a verdade completa residem apenas no Filho.",
-      "temas": [
-        "Voz de Deus",
-        "Autoridade de Cristo",
-        "Nuvem Divina"
-      ],
-      "personagens": [
-        "Jesus",
-        "Pedro",
-        "Pai (Voz)"
-      ]
+      "parafrase": "Antes mesmo que ele terminasse de falar, formou-se uma nuvem que os cobriu, e os discípulos ficaram tomados de temor quando a nuvem os envolveu.",
+      "referencias": ["Êxodo 19:9", "Êxodo 40:34-35", "1 Reis 8:10-11"],
+      "comentario": "Nas Escrituras Hebraicas, a nuvem luminosa (shekinah) é o sinal visível da presença santa de Deus, como no monte Sinai e na dedicação do tabernáculo e do templo.",
+      "temas": ["Presença de Deus", "Temor reverente", "Revelação"],
+      "personagens": ["Pedro", "João", "Tiago", "Jesus"]
     },
     "35": {
-      "parafrase": "Quando a voz cessou, todos ficaram em silêncio e temor. Os profetas e Moisés desapareceram, e restou apenas Jesus, radiante e sozinho, diante dos apóstolos atônitos.",
-      "referencias": [
-        "Mateus 17:8"
-      ],
-      "comentario": "A retirada de Moisés e Elias reafirma a conclusão da Era da Lei e dos Profetas, focando totalmente em Jesus. O silêncio atesta o impacto avassalador da revelação.",
-      "temas": [
-        "Supremacia de Cristo",
-        "Silêncio Reverente",
-        "Desaparecimento da Teofania"
-      ],
-      "personagens": [
-        "Jesus",
-        "Moisés",
-        "Elias"
-      ]
+      "parafrase": "Então, do interior da nuvem ouviu-se uma voz que dizia: Este é o meu Filho, o escolhido; deem ouvidos a ele.",
+      "referencias": ["Deuteronômio 18:15", "Salmos 2:7", "Isaías 42:1", "Lucas 3:22", "2 Pedro 1:17"],
+      "comentario": "A declaração divina reúne três textos-chave do Antigo Testamento: 'meu Filho' (Salmos 2:7), 'meu eleito/escolhido' (Isaías 42:1) e 'a ele ouvi' (Deuteronômio 18:15, a promessa do profeta semelhante a Moisés). A autoridade de Jesus supera a de Moisés e Elias.",
+      "temas": ["Filho de Deus", "Autoridade", "Obediência", "Revelação"],
+      "personagens": ["Deus Pai", "Jesus", "Pedro", "João", "Tiago"]
     },
     "36": {
-      "parafrase": "Naquele momento, tudo ficou claro para os três. Eles guardaram o segredo daquele evento magnífico para si, não comentando nada com ninguém até que o Filho do Homem ressuscitasse dos mortos.",
-      "referencias": [
-        "Marcos 9:9"
-      ],
-      "comentario": "O mandamento tácito de silêncio persistiu. A ressurreição (*egetai*) é explicitamente mencionada como o marco temporal para que pudessem falar sobre a visão da glória. A ressurreição validaria tudo o que viram.",
-      "temas": [
-        "Segredo da Transfiguração",
-        "Ressurreição",
-        "Discernimento"
-      ],
-      "personagens": [
-        "Jesus",
-        "Apóstolos"
-      ]
+      "parafrase": "Assim que a voz cessou, Jesus ficou novamente sozinho. Os discípulos guardaram silêncio e, durante aquele período, não relataram a absolutamente ninguém o que haviam presenciado.",
+      "referencias": ["Mateus 17:8-9", "Marcos 9:8-9"],
+      "comentario": "O desaparecimento de Moisés e Elias deixa Jesus sozinho no centro da cena, destacando visualmente que ele é o cumprimento definitivo da Lei e dos Profetas. O silêncio dos discípulos permaneceu até depois da ressurreição.",
+      "temas": ["Silêncio", "Centralidade de Cristo", "Transfiguração"],
+      "personagens": ["Jesus", "Pedro", "João", "Tiago"]
     },
     "37": {
-      "parafrase": "No dia seguinte, quando desceram do monte, uma grande multidão se reuniu ao redor de Jesus, cheia de expectativa.",
-      "referencias": [
-        "Mateus 17:14",
-        "Marcos 9:14"
-      ],
-      "comentario": "A descida do monte traz Jesus de volta ao mundo da necessidade e da doença, contrastando a glória celestial com a realidade terrena.",
-      "temas": [
-        "Retorno à Multidão",
-        "Expectativa Popular"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "No dia seguinte, quando eles desceram da montanha, uma grande multidão veio receber Jesus.",
+      "referencias": ["Mateus 17:14", "Marcos 9:14"],
+      "comentario": "O contraste é imediato: da glória silenciosa no alto do monte, Jesus desce diretamente para o vale do sofrimento humano e da incredulidade.",
+      "temas": ["Ministério", "Compaixão", "Realidade humana"],
+      "personagens": ["Jesus", "Pedro", "João", "Tiago", "Multidões"]
     },
     "38": {
-      "parafrase": "Nesse exato momento, um homem da multidão gritou, desesperado: 'Mestre, eu suplico que olhe para o meu filho! Ele é meu único herdeiro! Por favor, tenha misericórdia dele!'",
-      "referencias": [
-        "Mateus 17:15"
-      ],
-      "comentario": "A palavra grega para 'suplicar' é *deomai* (implorar fervorosamente), indicando grande aflição. O homem clama por misericórdia (*eleēson*) para seu filho.",
-      "temas": [
-        "Súplica",
-        "Aflição Familiar",
-        "Misericórdia"
-      ],
-      "personagens": [
-        "Pai",
-        "Jesus"
-      ]
+      "parafrase": "De repente, um homem saiu do meio do povo gritando: Mestre, eu te imploro que olhes pelo meu filho, pois ele é o único que eu tenho!",
+      "referencias": ["Lucas 7:12", "Lucas 8:42", "Mateus 17:15", "Marcos 9:17"],
+      "comentario": "Lucas observa com sensibilidade pastoral que o menino era filho único (monogenes), detalhe que também aparece nos relatos da viúva de Naim (Lucas 7:12) e da filha de Jairo (Lucas 8:42), ressaltando a angústia do pai.",
+      "temas": ["Súplica", "Amor paternal", "Sofrimento"],
+      "personagens": ["Pai do menino", "Jesus", "Menino enfermo"]
     },
     "39": {
-      "parafrase": "Pois, veja bem, um espírito maligno tomou posse dele; ele grita de repente, convulsiona violentamente, baba incessantemente e, por fim, é deixado machucado e exausto. Mesmo depois de eu implorar aos Seus discípulos que o expulsassem, eles falharam em conseguir a cura.",
-      "referencias": [
-        "Marcos 9:17-18"
-      ],
-      "comentario": "A descrição dos sintomas—convulsões (*sunepilassomai*), gritos, baba (*aphrizein*) e exaustão/lesões—sugere uma possessão demoníaca severa, possivelmente epilepsia secundária. A falha dos discípulos aponta para uma limitação de sua fé ou poder naquele momento específico.",
-      "temas": [
-        "Possessão Demoníaca",
-        "Falha da Fé",
-        "Doença Grave"
-      ],
-      "personagens": [
-        "Filho",
-        "Discípulos"
-      ]
+      "parafrase": "Um espírito mau toma conta dele, fazendo-o soltar gritos súbitos; ele o joga no chão e o sacode com convulsões até espumar pela boca, e só o larga com muita dificuldade, deixando-o todo machucado.",
+      "referencias": ["Marcos 9:18", "Marcos 9:20", "Lucas 8:29"],
+      "comentario": "Lucas descreve os sintomas com precisão, evidenciando a crueldade da opressão espiritual que devastava o corpo e a mente do garoto.",
+      "temas": ["Opressão espiritual", "Sofrimento", "Batalha espiritual"],
+      "personagens": ["Menino enfermo", "Espírito imundo", "Pai do menino"]
     },
     "40": {
-      "parafrase": "O pai então completou sua queixa com um tom de desespero: 'Eu pedi aos que seguem Você que agissem, mas não houve resposta! Não consigo encontrar ninguém com poder para libertá-lo deste sofrimento!'",
-      "referencias": [
-        "Mateus 17:16"
-      ],
-      "comentario": "O contraste entre o poder demonstrado no monte e a impotência dos discípulos na base é o ponto central. A incapacidade de expulsar o demônio expõe a necessidade da oração e da fé profunda.",
-      "temas": [
-        "Incapacidade Humana",
-        "Dependência de Cristo"
-      ],
-      "personagens": [
-        "Pai"
-      ]
+      "parafrase": "Eu pedi aos teus discípulos que expulsassem esse espírito, mas eles não conseguiram fazer nada.",
+      "referencias": ["Mateus 17:16", "Marcos 9:18", "Lucas 9:1"],
+      "comentario": "Apesar de terem recebido autoridade no versículo 1, os discípulos que ficaram ao pé do monte fracassaram diante desse caso, revelando que a autoridade espiritual exige fé viva e dependência constante de Deus.",
+      "temas": ["Incapacidade humana", "Fé", "Batalha espiritual"],
+      "personagens": ["Pai do menino", "Os discípulos"]
     },
     "41": {
-      "parafrase": "Jesus respondeu àquela geração incrédula e perversa com uma repreensão severa: 'Ó humanidade sem fé! Como posso suportar vocês por tanto tempo? Tragam-me o rapaz aqui!'",
-      "referencias": [
-        "Deuteronômio 32:5",
-        "Mateus 17:17"
-      ],
-      "comentario": "A palavra grega para 'tortuosa' ou 'perversa' é *diastrephē* (distorcida, pervertida). Jesus expressa frustração não só com o pai, mas com a descrença geral da geração presente. O comando de trazer o menino é o primeiro passo para a intervenção.",
-      "temas": [
-        "Incredulidade",
-        "Repreensão",
-        "Intervenção Imediata"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Jesus respondeu com lamento: Ó gente sem fé e desviada! Até quando precisarei ficar com vocês e suportá-los? Traga o seu filho até aqui.",
+      "referencias": ["Deuteronômio 32:5", "Mateus 17:17", "Marcos 9:19"],
+      "comentario": "As palavras de Jesus ecoam o lamento de Moisés sobre Israel no deserto (Deuteronômio 32:5). A repreensão atinge o clima geral de incredulidade daquela geração, mas não impede Jesus de agir com compaixão imediata pelo menino.",
+      "temas": ["Incredulidade", "Paciência", "Compaixão"],
+      "personagens": ["Jesus", "Pai do menino", "Multidões", "Os discípulos"]
     },
     "42": {
-      "parafrase": "Assim que o jovem se aproximou, o demônio o atingiu com violência, jogando-o no chão em meio a grandes espasmos e convulsões. Mas Jesus, com uma palavra de autoridade, repreendeu o espírito impuro, libertou o menino e o devolveu ao seu pai, curado por completo!",
-      "referencias": [
-        "Mateus 17:18",
-        "Marcos 9:27"
-      ],
-      "comentario": "A cura é instantânea e completa, realizada pela autoridade (*epitimēsas* - repreender com força) de Jesus sobre o espírito, não através de um ritual ou mediação. Lucas omite a menção explícita da queda, focando na libertação e restituição ao pai.",
-      "temas": [
-        "Poder sobre o Mal",
-        "Restauração",
-        "Autoridade de Jesus"
-      ],
-      "personagens": [
-        "Demônio",
-        "Menino",
-        "Jesus"
-      ]
+      "parafrase": "Enquanto o garoto se aproximava, o demônio o derrubou no chão e provocou uma forte convulsão. Mas Jesus deu uma ordem severa ao espírito impuro, restaurou a saúde do menino e o devolveu ao pai.",
+      "referencias": ["Lucas 4:35", "Lucas 7:15", "Mateus 17:18", "Marcos 9:25-27"],
+      "comentario": "Com uma única palavra de autoridade, Jesus realiza o que os discípulos não conseguiram. O gesto final de entregá-lo ao pai — semelhante ao de Lucas 7:15 — sublinha a restauração familiar trazida pelo reino de Deus.",
+      "temas": ["Libertação", "Cura", "Autoridade de Jesus", "Restauração"],
+      "personagens": ["Jesus", "Menino enfermo", "Espírito imundo", "Pai do menino"]
     },
     "43": {
-      "parafrase": "Então, toda a multidão ficou maravilhada com a manifestação do poder de Deus, ficando profundamente impressionada com tudo o que Jesus acabava de realizar.",
-      "referencias": [
-        "Marcos 9:15"
-      ],
-      "comentario": "A reação é de espanto (*ekplēssis*) diante do poder de Deus revelado (*dynamis tou theou*), o que prepara o terreno para a próxima lição de Jesus.",
-      "temas": [
-        "Assombro Público",
-        "Poder de Deus"
-      ],
-      "personagens": [
-        "Multidão",
-        "Jesus"
-      ]
+      "parafrase": "E todas as pessoas ficaram admiradas diante da grandiosidade do poder de Deus. Aproveitando o assombro geral diante de tudo o que ele realizava, Jesus disse aos seus discípulos:",
+      "referencias": ["Lucas 5:26", "Lucas 7:16", "2 Pedro 1:16"],
+      "comentario": "No auge da admiração popular, Jesus traz os discípulos de volta à realidade da cruz. O contraste entre o entusiasmo das multidões e o destino de sofrimento do Messias é intencional.",
+      "temas": ["Majestade de Deus", "Admiração", "Ensino"],
+      "personagens": ["Multidões", "Jesus", "Os discípulos"]
     },
     "44": {
-      "parafrase": "Prestem muita atenção ao que vou dizer agora, pois vocês precisam gravar isto no coração: o Filho do Homem será entregue nas mãos de homens que O trairão, e vocês não devem esquecer esta verdade.",
-      "referencias": [
-        "Mateus 17:22",
-        "Marcos 9:31"
-      ],
-      "comentario": "Jesus introduz a segunda profecia de Sua Paixão, contrastando a glória vista no monte com a humilhação vindoura. O verbo 'entregar' (*paradidotai*) aponta para a traição e a entrega judicial/voluntária de Cristo.",
-      "temas": [
-        "Profecia da Paixão",
-        "Traição",
-        "Humilhação"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Guardem bem na memória o que vou dizer agora: o Filho do Homem será entregue nas mãos de homens.",
+      "referencias": ["Mateus 17:22", "Marcos 9:31", "Lucas 18:32", "Lucas 24:7"],
+      "comentario": "Esta é a segunda predição da paixão em Lucas. O verbo passivo 'ser entregue' aponta tanto para a traição humana quanto para a entrega soberana prevista no plano de Deus.",
+      "temas": ["Sofrimento", "Traição", "Propósito divino"],
+      "personagens": ["Jesus", "Os discípulos"]
     },
     "45": {
-      "parafrase": "No entanto, os discípulos não conseguiam compreender o verdadeiro significado dessas palavras. O significado da Sua entrega estava obscurecido, e eles tinham medo de fazer perguntas sobre o assunto, receando a profundidade do que Ele falava.",
-      "referencias": [
-        "Mateus 17:23"
-      ],
-      "comentario": "A incompreensão (*suntēsan*) era persistente, pois os discípulos ainda esperavam um reino político e imediato. O mistério da Paixão ainda não se encaixava em sua visão messiânica.",
-      "temas": [
-        "Incompreensão Discipular",
-        "Mistério da Cruz",
-        "Medo"
-      ],
-      "personagens": [
-        "Discípulos"
-      ]
+      "parafrase": "Contudo, os discípulos não compreendiam o significado dessas palavras; o sentido permanecia oculto para eles, de modo que não conseguiam entendê-lo, e tinham receio de fazer perguntas sobre o assunto.",
+      "referencias": ["Marcos 9:32", "Lucas 18:34", "Lucas 24:45"],
+      "comentario": "A ideia de um Messias sofredor chocava-se frontalmente com as expectativas dos discípulos. Somente após a ressurreição Jesus lhes abriria o entendimento para compreenderem plenamente as Escrituras (Lucas 24:45).",
+      "temas": ["Incompreensão", "Temor", "Revelação progressiva"],
+      "personagens": ["Os discípulos", "Jesus"]
     },
     "46": {
-      "parafrase": "Então, uma discussão acalorada começou entre eles: quem dentre eles seria o maior no Reino de Deus? A ambição pelo primeiro lugar era a preocupação dominante em suas mentes.",
-      "referencias": [
-        "Marcos 9:33-34",
-        "Filipenses 2:3"
-      ],
-      "comentario": "Este é o ponto alto da ironia: logo após testemunharem a glória e ouvirem sobre a morte iminente de Jesus, a vaidade humana (*mēisōn* - maior) ressurge. Eles debatem hierarquia interna, ignorando o serviço sacrificial.",
-      "temas": [
-        "Ambição",
-        "Rivalidade",
-        "Vaidade"
-      ],
-      "personagens": [
-        "Discípulos"
-      ]
+      "parafrase": "Pouco depois, começou entre os discípulos uma disputa para saber qual deles seria considerado o mais importante.",
+      "referencias": ["Mateus 18:1", "Marcos 9:33-34", "Lucas 22:24"],
+      "comentario": "A ironia é marcante: enquanto Jesus anuncia sua entrega humilhante à morte, seus seguidores discutem por prestígio e hierarquia — um problema que voltaria a surgir até na Última Ceia (Lucas 22:24).",
+      "temas": ["Orgulho", "Ambição", "Conflito"],
+      "personagens": ["Os discípulos"]
     },
     "47": {
-      "parafrase": "Percebendo a natureza egoísta do debate deles, Jesus tomou uma criança—cujo nome não sabemos—e a colocou bem no centro do círculo, de pé ao Seu lado.",
-      "referencias": [
-        "Mateus 18:2",
-        "Marcos 9:35"
-      ],
-      "comentario": "Jesus utiliza um objeto didático vivo para confrontar a ambição. O uso de uma criança (*paidion*), que era a classe social mais baixa e dependente na sociedade judaica, serve como um poderoso antídoto contra a busca por status e poder.",
-      "temas": [
-        "Humildade",
-        "Uso de Exemplos",
-        "Status Social"
-      ],
-      "personagens": [
-        "Jesus",
-        "Criança"
-      ]
+      "parafrase": "Mas Jesus, percebendo o pensamento que havia no coração deles, pegou uma criança e a colocou bem ao seu lado,",
+      "referencias": ["1 Samuel 16:7", "Lucas 5:22", "Lucas 6:8", "Mateus 18:2"],
+      "comentario": "Na sociedade antiga, crianças não possuíam status social, influência ou poder. Ao colocar uma criança junto de si, Jesus usa um ensino visual contundente para inverter os valores humanos de grandeza.",
+      "temas": ["Discernimento", "Humildade", "Valores do Reino"],
+      "personagens": ["Jesus", "Criança", "Os discípulos"]
     },
     "48": {
-      "parafrase": "Ele lhes disse: 'Quem receber esta criança em Meu nome, ou seja, com o espírito e a autoridade que Eu represento, na verdade, está me recebendo. E quem me recebe, na verdade, está recebendo Aquele que Me enviou. Pois aquele que for o menor entre todos vocês, este sim, será o maior de todos!'",
-      "referencias": [
-        "Mateus 18:5",
-        "1 Coríntios 14:11"
-      ],
-      "comentario": "Aqui está o paradoxo central: a grandeza no Reino é medida pela capacidade de serviço e acolhimento aos 'pequenos'. Receber a criança no 'nome' de Jesus significa reconhecer sua dignidade inerente através da lente da autoridade de Cristo. O último será o maior, invertendo a lógica mundana.",
-      "temas": [
-        "Paradoxo do Reino",
-        "Serviço",
-        "Recepção dos Humildes"
-      ],
-      "personagens": [
-        "Jesus",
-        "Pai"
-      ]
+      "parafrase": "e declarou: Todo aquele que acolhe esta criança por minha causa está acolhendo a mim mesmo; e quem me acolhe também acolhe aquele que me enviou. Pois quem se comporta como o menor entre todos vocês, esse é verdadeiramente grande.",
+      "referencias": ["Mateus 10:40", "Mateus 18:4-5", "Marcos 9:37", "Lucas 10:16", "Lucas 22:26"],
+      "comentario": "A verdadeira grandeza no reino de Deus mede-se pela disposição de servir os humildes e os sem prestígio. Acolher os pequenos em nome de Jesus equivale a honrar o próprio Deus que o enviou.",
+      "temas": ["Humildade", "Serviço", "Acolhimento", "Grandeza no Reino"],
+      "personagens": ["Jesus", "Criança", "Deus Pai", "Os discípulos"]
     },
     "49": {
-      "parafrase": "João, um dos discípulos, interveio, dizendo: 'Mestre, nós tentamos impedir um homem que estava expulsando demônios usando o Seu nome, porque ele não fazia parte do nosso grupo de seguidores. Não deveríamos ter feito isso.'",
-      "referencias": [
-        "Marcos 9:38"
-      ],
-      "comentario": "João revela a mentalidade sectária e exclusivista do grupo. A 'proibição' baseada na afiliação (*ouk akolouthei hēmin* - não nos segue) mostra que eles mediam a legitimidade pela proximidade com o círculo interno, e não pelo fruto do Espírito.",
-      "temas": [
-        "Exclusivismo",
-        "Inveja",
-        "Uso do Nome de Jesus"
-      ],
-      "personagens": [
-        "João",
-        "Jesus",
-        "Homem Exorcista"
-      ]
+      "parafrase": "Então João disse a Jesus: Mestre, encontramos um homem expulsando demônios usando o teu nome e tentamos impedi-lo, porque ele não faz parte do nosso grupo.",
+      "referencias": ["Números 11:27-29", "Marcos 9:38"],
+      "comentario": "O zelo exclusivista de João lembra a reação de Josué quando Eldade e Medade profetizaram fora da tenda (Números 11:27-29). Os discípulos confundiam fidelidade a Jesus com monopólio institucional do seu grupo.",
+      "temas": ["Exclusivismo", "Zelo", "Discernimento"],
+      "personagens": ["João", "Jesus", "Exorcista anônimo"]
     },
     "50": {
-      "parafrase": "Jesus os corrigiu suavemente, mas com firmeza: 'Não tentem impedi-lo! Quem não está contra vocês, está do lado de vocês. Ele está fazendo o bem em Meu nome, portanto, não o proíbam de agir.'",
-      "referencias": [
-        "Mateus 12:30",
-        "Números 11:29"
-      ],
-      "comentario": "Esta é uma correção fundamental sobre o zelo. Jesus estabelece um princípio de inclusão baseada na ação em Seu nome, em vez de filiação institucional. O critério é a obra de Deus em ação, e não o rótulo ou a membresia do 'clube de Jesus'.",
-      "temas": [
-        "Inclusão",
-        "Zelo Espiritual",
-        "Obra de Deus"
-      ],
-      "personagens": [
-        "Jesus",
-        "João"
-      ]
+      "parafrase": "Jesus, porém, orientou: Não o impeçam, pois quem não se opõe a vocês está do lado de vocês.",
+      "referencias": ["Marcos 9:39-40", "Lucas 11:23", "Filipenses 1:15-18"],
+      "comentario": "A regra de Jesus promove generosidade espiritual diante de quem serve genuinamente em seu nome, mesmo fora do círculo imediato dos doze. Em Lucas 11:23, o princípio complementar trata da neutralidade impossível diante da própria pessoa de Cristo.",
+      "temas": ["Tolerância", "Unidade", "Reino de Deus"],
+      "personagens": ["Jesus", "João", "Os discípulos"]
     },
     "51": {
-      "parafrase": "À medida que se aproximavam do ponto culminante da jornada, quando estava determinado que Jesus seguiria para Jerusalém, o epicentro de Seu destino final, Ele não hesitou, mas firme e resolutamente, tomou o caminho que O levaria diretamente para a cidade santa.",
-      "referencias": [
-        "Mateus 16:21",
-        "Lucas 18:31"
-      ],
-      "comentario": "Este versículo marca um ponto de inflexão dramático. O grego \"ἐν τῷ πληροῦσθαι τὰς ἡμέρας\" significa literalmente 'quando os dias estavam sendo completados' ou 'se aproximando do tempo determinado'. Lucas enfatiza que a decisão de ir a Jerusalém não foi acidental, mas parte do plano divino ('He set His face steadfastly'). Jerusalém era o lugar do cumprimento da missão sacrificial.",
-      "temas": [
-        "Determinação de Jesus",
-        "Cumprimento da Missão",
-        "Jornada para Jerusalém"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Quando se aproximava o tempo determinado para que Jesus fosse elevado ao céu, ele assumiu com firmeza e coragem a decisão de seguir viagem para Jerusalém.",
+      "referencias": ["Isaías 50:7", "Lucas 13:22", "Lucas 17:11", "Lucas 19:28", "Atos 1:2"],
+      "comentario": "Este versículo inaugura a grande seção da viagem a Jerusalém (Lucas 9:51–19:27). A expressão 'manifestou no semblante a resolução' lembra o Servo sofredor de Isaías 50:7, e 'ser assunto ao céu' engloba todo o clímax redentor: cruz, ressurreição e ascensão.",
+      "temas": ["Determinação", "Propósito divino", "Ascensão", "Obediência"],
+      "personagens": ["Jesus"]
     },
     "52": {
-      "parafrase": "Jesus enviou mensageiros à frente, para que preparassem o caminho em uma aldeia de samaritanos. A intenção era que eles O recebessem e providenciassem hospedagem enquanto Ele passava.",
-      "referencias": [
-        "Mateus 10:5"
-      ],
-      "comentario": "Os discípulos foram enviados à frente para garantir hospitalidade. Os samaritanos (povo de Samaria) eram etnicamente e religiosamente distintos e frequentemente hostis aos judeus, especialmente aqueles que viajavam para a Páscoa em Jerusalém. O envio para uma aldeia samaritana era uma prova de fé e um teste inicial para os discípulos.",
-      "temas": [
-        "Hospitalidade",
-        "Relações Interculturais",
-        "Missão Preparatória"
-      ],
-      "personagens": [
-        "Jesus",
-        "Discípulos"
-      ]
+      "parafrase": "E mandou mensageiros à sua frente. Eles seguiram viagem e entraram num povoado samaritano a fim de preparar hospedagem para ele.",
+      "referencias": ["Lucas 10:1", "João 4:4-9"],
+      "comentario": "A rota mais direta da Galileia para a Judeia atravessava a Samaria. Jesus não evitou o território samaritano, demonstrando disposição de passar por ali em paz.",
+      "temas": ["Preparação", "Hospitalidade", "Missão"],
+      "personagens": ["Jesus", "Mensageiros", "Samaritanos"]
     },
     "53": {
-      "parafrase": "No entanto, os habitantes daquele lugar não O aceitaram nem O acolheram, pois perceberam que Sua rota era claramente direcionada a Jerusalém, e eles não queriam oferecer refúgio a alguém que se dirigia ao centro da fé judaica, rivalizando com seu próprio monte de adoração em Gerizim.",
-      "referencias": [
-        "João 4:9"
-      ],
-      "comentario": "A recusa não foi apenas sobre localização, mas sobre teologia e rivalidade histórica. Samaritanos e judeus tinham uma inimizade profunda. O grego usado para 'não o receberam' ('οὐκ ἐδέξαντο αὐτόν') indica uma recusa ativa e deliberada da hospitalidade.",
-      "temas": [
-        "Rejeição",
-        "Rivalidade Samaritana-Judaica",
-        "Preconceito"
-      ],
-      "personagens": [
-        "Samaritanos",
-        "Jesus"
-      ]
+      "parafrase": "Contudo, os moradores não quiseram recebê-lo, porque perceberam claramente que o seu destino final era Jerusalém.",
+      "referencias": ["João 4:9", "João 4:20"],
+      "comentario": "Havia antiga hostilidade religiosa e étnica entre judeus e samaritanos, centrada na disputa entre o templo de Jerusalém e o monte Gerizim (João 4:20). Por isso, peregrinos judeus rumo a Jerusalém frequentemente enfrentavam recusa na Samaria.",
+      "temas": ["Preconceito", "Rejeição", "Hostilidade religiosa"],
+      "personagens": ["Samaritanos", "Jesus"]
     },
     "54": {
-      "parafrase": "Vendo essa hostilidade aberta, Tiago e João, os discípulos mais impetuosos, perguntaram a Jesus: 'Mestre, queres que façamos descer fogo do céu agora mesmo para consumir esses habitantes, tal como Elias fez em tempos passados?' 🔥",
-      "referencias": [
-        "2 Reis 1:10-12"
-      ],
-      "comentario": "Tiago e João, conhecidos como 'Boanerges' ou 'Filhos do Trovão' (Marcos 3:17), demonstram aqui seu temperamento explosivo e sua mentalidade da Velha Aliança, buscando retaliação imediata e divina contra a recusa. A referência a Elias é direta.",
-      "temas": [
-        "Ira Justa",
-        "Zelo dos Discípulos",
-        "Poder Divino"
-      ],
-      "personagens": [
-        "Tiago",
-        "João",
-        "Jesus"
-      ]
+      "parafrase": "Diante daquela recusa, os discípulos Tiago e João perguntaram: Senhor, queres que ordenemos que caia fogo do céu para destruir essas pessoas?",
+      "referencias": ["2 Reis 1:10-12", "Marcos 3:17"],
+      "comentario": "Tiago e João — apelidados de 'filhos do trovão' em Marcos 3:17 — inspiraram-se no episódio de Elias fazendo descer fogo do céu sobre os soldados do rei Acazias (2 Reis 1:10-12), confundindo zelo pelo Mestre com desejo de vingança.",
+      "temas": ["Vingança", "Intolerância", "Zelo equivocado"],
+      "personagens": ["Tiago", "João", "Jesus", "Samaritanos"]
     },
     "55": {
-      "parafrase": "Mas Jesus se virou para eles, repreendendo-os com firmeza e advertência, perguntando-lhes com profunda seriedade: 'Vós não sabeis de que espírito sois, um espírito que deseja apenas destruição?'",
-      "referencias": [
-        "Mateus 18:14",
-        "1 João 4:8"
-      ],
-      "comentario": "Esta é uma correção crucial. Jesus confronta a motivação deles. O espírito que os movia (o espírito de Elias, talvez) não era o 'espírito de Cristo'. O termo 'espírito' (πνεῦμα) aqui implica a disposição interna e a natureza motivadora.",
-      "temas": [
-        "Natureza do Reino",
-        "Discernimento Espiritual",
-        "Repreensão"
-      ],
-      "personagens": [
-        "Jesus",
-        "Tiago",
-        "João"
-      ]
+      "parafrase": "Mas Jesus virou-se para eles e os repreendeu com firmeza, dizendo que eles não compreendiam que tipo de espírito os estava movendo.",
+      "referencias": ["Lucas 6:27-28", "Romanos 12:19-21"],
+      "comentario": "Jesus corrige prontamente o espírito vingativo dos discípulos. A frase entre colchetes na ARA (presente em muitos manuscritos antigos, embora ausente nos mais antigos) destaca que o impulso de destruição é incompatível com o caráter do reino de Deus.",
+      "temas": ["Repreensão", "Misericórdia", "Caráter cristão"],
+      "personagens": ["Jesus", "Tiago", "João"]
     },
     "56": {
-      "parafrase": "Pois Eu, o Filho do Homem, não vim para destruir as vidas das pessoas, mas sim para resgatá-las e trazê-las de volta à vida.' Então, prosseguiram a viagem em direção a outra aldeia.",
-      "referencias": [
-        "1 Timóteo 2:4",
-        "João 3:17"
-      ],
-      "comentario": "Esta é uma declaração fundamental sobre a missão de Jesus. O verbo grego para 'destruir' aqui é 'ἀπολέσαι' (apolesai), o mesmo usado para 'perder' ou 'perecer'. A missão oposta é a salvação ('σῶσαι' - sōsai). É a essência do Evangelho revelada em contraste com a vingança.",
-      "temas": [
-        "Missão de Salvação",
-        "Contraste entre os Espíritos",
-        "Propósito de Cristo"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
+      "parafrase": "Pois o Filho do Homem não veio para destruir a vida das pessoas, mas para salvá-las. Depois disso, prosseguiram viagem até outro povoado.",
+      "referencias": ["Lucas 19:10", "João 3:17", "João 12:47"],
+      "comentario": "A missão de Jesus na sua primeira vinda é de salvação e graça, não de destruição imediata (Lucas 19:10; João 3:17). Diante da recusa, ele simplesmente seguiu adiante em paz, praticando o que havia ensinado.",
+      "temas": ["Salvação", "Graça", "Paz", "Missão de Jesus"],
+      "personagens": ["Jesus", "Os discípulos"]
     },
     "57": {
-      "parafrase": "Enquanto caminhavam pela estrada, um homem se aproximou de Jesus, cheio de entusiasmo, e declarou: 'Mestre, eu O seguirei para onde quer que o Senhor vá, pois estou pronto para ir contigo! 🚶‍♂️'",
-      "referencias": [
-        "Mateus 8:19"
-      ],
-      "comentario": "Este é um exemplo do fervor superficial. O homem é impetuoso, mas a sua declaração não está temperada com a compreensão do custo. Ele oferece lealdade incondicional sem calcular o preço, um erro comum entre os seguidores superficiais.",
-      "temas": [
-        "Fervor versus Compromisso",
-        "Discipulado",
-        "Seguimento"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um pretendente"
-      ]
+      "parafrase": "Enquanto seguiam pela estrada, um homem aproximou-se de Jesus e disse: Eu vou te acompanhar para qualquer lugar aonde fores.",
+      "referencias": ["Mateus 8:19"],
+      "comentario": "Este primeiro diálogo inicia uma tríade sobre o custo do discipulado no caminho para Jerusalém. A oferta é entusiástica, mas Jesus sonda se o interessado avaliou realmente o preço de segui-lo.",
+      "temas": ["Discipulado", "Compromisso", "Entusiasmo"],
+      "personagens": ["Jesus", "Candidato a discípulo"]
     },
     "58": {
-      "parafrase": "Jesus olhou para ele e respondeu, com uma clareza que cortava a ilusão: 'Raposas têm tocas e as aves do céu têm seus ninhos, mas Eu, o Filho do Homem, não tenho um lugar sequer onde possa repousar a cabeça; não possuo um lar permanente.' 🏡",
-      "referencias": [
-        "Mateus 8:20",
-        "Filipenses 2:7"
-      ],
-      "comentario": "Jesus usa a natureza (raposas e pássaros) para ilustrar a radicalidade de Sua renúncia. O termo 'Filho do Homem' (referência a Daniel 7:13) aqui contrasta a glória celestial com a pobreza terrena. Sua residência é a missão, não a estabilidade física.",
-      "temas": [
-        "Renúncia Material",
-        "Identidade de Cristo",
-        "Ausência de Estabelecimento Terreno"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um pretendente"
-      ]
+      "parafrase": "Jesus lhe respondeu: As raposas possuem tocas e os pássaros do céu têm seus ninhos, mas o Filho do Homem não tem sequer um lugar fixo para descansar a cabeça.",
+      "referencias": ["Mateus 8:20", "2 Coríntios 8:9"],
+      "comentario": "Jesus não promete conforto, segurança material ou estabilidade terrena a quem o segue. O caminho do discípulo partilha da peregrinação e da simplicidade do próprio Mestre.",
+      "temas": ["Desprendimento", "Custo do discipulado", "Simplicidade"],
+      "personagens": ["Jesus", "Candidato a discípulo"]
     },
     "59": {
-      "parafrase": "Em seguida, Jesus chamou outro indivíduo e lhe disse: 'Siga-Me agora!' Mas este respondeu, com a voz carregada de dever familiar: 'Senhor, permita-me primeiro ir e enterrar meu pai; deixe-me cumprir meu último dever filial.'",
-      "referencias": [
-        "Mateus 8:21"
-      ],
-      "comentario": "Em algumas culturas, o enterro do pai era a honra suprema e precedia todos os compromissos. No entanto, a urgência da proclamação do Reino (o 'Agora') superava até mesmo as obrigações sociais e rituais mais sagradas da época.",
-      "temas": [
-        "Urgência do Chamado",
-        "Deveres Familiares",
-        "Prioridades"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um homem"
-      ]
+      "parafrase": "A um segundo homem Jesus fez o convite: Venha comigo! Ele, porém, respondeu: Deixa-me ir antes enterrar o meu pai.",
+      "referencias": ["1 Reis 19:20", "Mateus 8:21"],
+      "comentario": "O pedido refletia um dever filial sagrado na cultura judaica — provavelmente cuidar do pai idoso até sua morte e sepultamento, ou cumprir o período de luto. O dilema expõe o conflito entre obrigações familiares legítimas e a urgência do chamado do reino.",
+      "temas": ["Chamado", "Prioridades", "Família", "Discipulado"],
+      "personagens": ["Jesus", "Segundo candidato a discípulo"]
     },
     "60": {
-      "parafrase": "Jesus, porém, declarou-lhe, sem rodeios: 'Deixe que os mortos – aqueles que espiritualmente estão separados de Deus – cuidem de enterrar os seus próprios mortos. Você, vá e anuncie por toda parte o Reino de Deus!' 📢",
-      "referencias": [
-        "1 Tessalonicenses 4:16"
-      ],
-      "comentario": "A resposta de Jesus é chocante e exige uma leitura espiritual. Não se trata de desonrar o pai, mas de colocar o chamado celestial acima de tudo, até mesmo do luto imediato. Os 'mortos' são aqueles que não estão no Reino; o dever maior é trazer outros à vida espiritual.",
-      "temas": [
-        "Prioridade do Reino",
-        "Chamado Profético",
-        "Vida vs. Morte Espiritual"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um homem"
-      ]
+      "parafrase": "Mas Jesus insistiu: Deixe que os espiritualmente mortos cuidem de enterrar os seus mortos; quanto a você, vá agora mesmo anunciar o reino de Deus.",
+      "referencias": ["Mateus 8:22", "Lucas 14:26", "Efésios 2:1"],
+      "comentario": "Com linguagem forte e metafórica, Jesus ensina que o chamado para proclamar o reino de Deus tem prioridade absoluta sobre qualquer outro vínculo terreno. 'Os mortos' refere-se aos que permanecem espiritualmente alheios à vida do reino.",
+      "temas": ["Urgência", "Prioridades", "Reino de Deus", "Pregação"],
+      "personagens": ["Jesus", "Segundo candidato a discípulo"]
     },
     "61": {
-      "parafrase": "Outro, ainda mais ambicioso em sua lealdade aparente, se ofereceu: 'Senhor, eu O seguirei com fervor, mas, por favor, deixe-me primeiro me despedir da minha família, que deixarei para trás.' 👋",
-      "referencias": [
-        "1 Reis 19:20"
-      ],
-      "comentario": "Diferente do homem anterior, este pede permissão para um ato socialmente aceitável: a despedida familiar. Isso sugere um desejo de manter laços e talvez aliviar a culpa de uma partida abrupta.",
-      "temas": [
-        "Lealdade Condicional",
-        "Apego Familiar",
-        "Despedida"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um homem"
-      ]
+      "parafrase": "Um terceiro homem ainda lhe disse: Senhor, eu quero te seguir, mas permite que antes eu me despeça da minha família em casa.",
+      "referencias": ["1 Reis 19:20", "Lucas 14:26"],
+      "comentario": "O pedido lembra o de Eliseu diante de Elias em 1 Reis 19:20. Embora Elias tenha permitido a despedida, o chamado de Jesus exige uma decisão ainda mais imediata e indivisa.",
+      "temas": ["Discipulado", "Hesitação", "Família", "Compromisso"],
+      "personagens": ["Jesus", "Terceiro candidato a discípulo"]
     },
     "62": {
-      "parafrase": "Jesus respondeu-lhe com a autoridade de quem conhece o coração humano: 'Ninguém que coloca a mão no arado e olha para trás é apto para servir no Reino de Deus. A dedicação deve ser total e sem desvios.' 🎯",
-      "referencias": [
-        "Gênesis 19:26",
-        "2 Coríntios 5:17"
-      ],
-      "comentario": "Esta metáfora agrícola é extremamente poderosa. O agricultor que hesita ou olha para trás ao lavrar um sulco arruína a linha reta do plantio. O verbo grego para 'olhar para trás' é 'ἐμβλέψας εἰς τὰ ὀπίσω' (emblepsas eis ta opiso), indicando uma distração focada no que foi deixado. O discipulado exige um foco firme no futuro do Reino.",
-      "temas": [
-        "Compromisso Inabalável",
-        "Foco no Chamado",
-        "Integridade no Discipulado"
-      ],
-      "personagens": [
-        "Jesus",
-        "Um homem"
-      ]
+      "parafrase": "Jesus, porém, lhe respondeu: Quem coloca a mão no arado e fica olhando para trás não serve para o trabalho no reino de Deus.",
+      "referencias": ["Gênesis 19:26", "Lucas 17:32", "Filipenses 3:13-14", "Hebreus 10:38"],
+      "comentario": "Para abrir um sulco reto na terra, o lavrador precisa manter os olhos fixos adiante. A metáfora encerra o capítulo destacando que o serviço no reino de Deus exige dedicação inteira, sem nostalgia paralisante pelo passado.",
+      "temas": ["Perseverança", "Foco", "Reino de Deus", "Compromisso"],
+      "personagens": ["Jesus", "Terceiro candidato a discípulo"]
     }
   }
 }

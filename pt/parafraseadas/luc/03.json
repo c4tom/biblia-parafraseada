@@ -1,576 +1,774 @@
 {
   "livro": "Lucas",
   "capitulo": 3,
-  "contexto_historico": "Ver contexto anterior em Lucas 2. O capítulo 3 começa com datação histórica precisa do início do ministério de João — Lucas usa seis figuras políticas para ancorar o evento no tempo. Depois: o ministério de João, seu arresto, o batismo de Jesus e a genealogia ascendente de Jesus até Adão.",
-  "bloco_tematico": "O ministério de João, o batismo de Jesus e a genealogia",
+  "contexto_historico": "Situado no décimo quinto ano do governo de Tibério César, por volta de 28 ou 29 d.C., Lucas ancora o início do ministério de João Batista e de Jesus na história política e religiosa do Império Romano e da Judeia. Sob o domínio romano, a antiga região governada por Herodes, o Grande, estava dividida entre o governador Pôncio Pilatos e os tetrarcas Herodes Antipas, Filipe e Lisânias, enquanto Anás e Caifás exerciam influência no sumo sacerdócio em Jerusalém. Nesse cenário de expectativa messiânica, João proclama no deserto do Jordão um chamado ao arrependimento genuíno, batiza Jesus e acaba preso por denunciar a conduta de Herodes. O capítulo encerra com a genealogia de Jesus remontando até Adão, destacando o alcance universal de sua missão.",
+  "bloco_tematico": "O ministério de João Batista, o batismo de Jesus e sua genealogia até Adão",
   "versiculos": {
     "1": {
-      "parafrase": "No décimo quinto ano do reinado de Tibério César — sendo Pôncio Pilatos governador da Judeia, Herodes tetrarca da Galileia, seu irmão Filipe tetrarca da Itureia e da Traconítide, e Lisânias tetrarca de Abilene —",
+      "parafrase": "No décimo quinto ano do governo do imperador Tibério César, quando Pôncio Pilatos administrava a Judeia, Herodes governava como tetrarca a Galileia, seu irmão Filipe dirigia como tetrarca os territórios da Itureia e de Traconites, e Lisânias exercia a tetrarquia em Abilene,",
       "referencias": [
         "Lucas 1:5",
-        "Jó 1:19-23"
+        "Lucas 2:1",
+        "Mateus 14:1",
+        "Atos 4:27"
       ],
-      "comentario": "O décimo quinto ano de Tibério = 28-29 d.C. Lucas acumula seis figuras históricas para a datação mais precisa de qualquer evento evangélico. O contraste é deliberado: seis governantes poderosos são o contexto para a chegada da palavra de Deus a um filho de sacerdote no deserto.",
+      "comentario": "Lucas inaugura a narrativa pública do evangelho com um sincronismo histórico rigoroso, semelhante ao estilo dos historiadores greco-romanos e dos livros proféticos do Antigo Testamento. Ao listar o imperador romano, o governador da Judeia e os tetrarcas regionais, o autor situa a ação de Deus dentro de datas e jurisdições verificáveis, mostrando que a salvação anunciada não pertence ao mito, mas à história real.",
       "temas": [
-        "Datação histórica",
-        "Tibério",
-        "Âncora histórica"
+        "Historicidade do evangelho",
+        "Contexto político",
+        "Soberania de Deus na história"
       ],
       "personagens": [
-        "Tibério",
-        "Pilatos",
-        "Herodes Antipas",
-        "Filipe"
+        "Tibério César",
+        "Pôncio Pilatos",
+        "Herodes",
+        "Filipe",
+        "Lisânias"
       ]
     },
     "2": {
-      "parafrase": "sendo Anás e Caifás sumos sacerdotes, veio a palavra de Deus a João, filho de Zacarias, no deserto.",
+      "parafrase": "durante o sumo sacerdócio de Anás e Caifás, Deus dirigiu a sua mensagem a João, o filho de Zacarias, enquanto ele estava no deserto.",
       "referencias": [
-        "Jeremias 1:1-2",
-        "Oséias 1:1"
+        "Lucas 1:13",
+        "Lucas 1:80",
+        "João 18:13",
+        "Atos 4:6",
+        "Jeremias 1:2"
       ],
-      "comentario": "Dois sumos sacerdotes — tecnicamente havia um, mas Anás havia sido deposto pelos romanos e continuava sendo a autoridade de fato. A fórmula 'veio a palavra de Deus a...' é dos profetas do Antigo Testamento (Jr 1:1; Os 1:1; Jl 1:1). João é apresentado como profeta.",
+      "comentario": "Embora oficialmente apenas um homem ocupasse o cargo de sumo sacerdote por vez — neste período, Caifás —, seu sogro Anás, deposto pelos romanos anos antes, mantinha enorme prestígio e continuava sendo tratado pelo título. A expressão de que a palavra de Deus veio a João no deserto ecoa diretamente o chamado dos antigos profetas de Israel, indicando que o silêncio profético chegava ao fim fora dos centros de poder político e religioso.",
       "temas": [
+        "Chamado profético",
         "Palavra de Deus",
-        "João como profeta",
-        "Sumos sacerdotes"
+        "Deserto"
       ],
       "personagens": [
         "Anás",
         "Caifás",
-        "João Batista"
+        "Deus",
+        "João Batista",
+        "Zacarias"
       ]
     },
     "3": {
-      "parafrase": "Ele percorreu toda a região ao redor do Jordão, pregando um batismo de arrependimento para o perdão dos pecados,",
+      "parafrase": "Então João passou a viajar por toda a região ao redor do rio Jordão, anunciando um batismo ligado à mudança de vida para que os pecados fossem perdoados,",
       "referencias": [
+        "Mateus 3:1",
         "Marcos 1:4",
-        "Isaías 40:3"
+        "Atos 13:24",
+        "Atos 19:4"
       ],
-      "comentario": "O movimento de João é itinerante — percorreu a região, não ficou em um ponto. 'Batismo de arrependimento para o perdão' une o rito (imersão na água), a postura interior (arrependimento) e o resultado (perdão). O Jordão era limiar simbólico — Israel havia atravessado o Jordão para entrar na terra prometida.",
+      "comentario": "A atuação de João ocorre na bacia do Jordão, rio carregado de memória histórica para Israel desde a entrada na Terra Prometida. O batismo que ele proclamava não era um ritual automático, mas o sinal público de arrependimento sincero (no grego, metanoia, mudança profunda de mente e conduta), voltado para o perdão dos pecados e o preparo do povo para a chegada do Messias.",
       "temas": [
-        "Batismo de arrependimento",
-        "Perdão",
-        "Jordão"
+        "Arrependimento",
+        "Batismo",
+        "Perdão dos pecados"
       ],
       "personagens": [
         "João Batista"
       ]
     },
     "4": {
-      "parafrase": "conforme está escrito no livro das palavras do profeta Isaías: 'Voz do que clama no deserto: Preparai o caminho do Senhor, endireitai as suas veredas.'",
+      "parafrase": "exatamente como fora registrado no rolo das mensagens do profeta Isaías: Uma voz grita no deserto: Abram a estrada para o Senhor e tornem retos os seus caminhos.",
       "referencias": [
-        "Isaías 40:3-5"
+        "Isaías 40:3",
+        "Mateus 3:3",
+        "Marcos 1:3",
+        "João 1:23"
       ],
-      "comentario": "Lucas cita Is 40:3-5 mais extensamente que Marcos (que usa apenas 40:3). Is 40 anuncia a consolação de Israel após o exílio — o caminho preparado é para o retorno triunfal de Deus com seu povo. João prepara esse caminho.",
+      "comentario": "Lucas identifica o ministério de João como o cumprimento da profecia de Isaías 40:3. Na antiguidade, quando um monarca visitava uma província, mensageiros iam adiante ordenando que as estradas fossem reparadas e alinhadas. Aqui, a preparação exigida não é de engenharia, mas moral e espiritual: remover os obstáculos do coração para receber o enviado de Deus.",
       "temas": [
-        "Is 40:3",
-        "Preparar o caminho",
-        "Consolação de Israel"
+        "Cumprimento profético",
+        "Preparação do caminho",
+        "Escrituras"
       ],
-      "personagens": []
+      "personagens": [
+        "Isaías",
+        "João Batista",
+        "Senhor"
+      ]
     },
     "5": {
-      "parafrase": "'Todo vale será aterrado e todo monte e outeiro nivelado; os caminhos tortuosos serão retificados e os escabrosos serão aplanados;'",
+      "parafrase": "Cada depressão será preenchida, e todas as montanhas e colinas serão rebaixadas; as trilhas sinuosas ficarão retas, e os trechos ásperos serão nivelados;",
       "referencias": [
-        "Isaías 40:4"
+        "Isaías 40:4",
+        "Isaías 42:16",
+        "Lucas 1:52"
       ],
-      "comentario": "Continuação de Is 40:4. A linguagem é de terraplanagem de estradas para a chegada de um rei — no Oriente antigo, quando um rei viajava, servidores preparavam a estrada com antecedência. O 'rei' que vem é Deus mesmo.",
+      "comentario": "Ao continuar a citação de Isaías 40, Lucas emprega imagens vívidas de nivelamento do terreno para representar a transformação que a vinda do Senhor provoca. A linguagem lembra o cântico de Maria em Lucas 1:52, no qual os orgulhosos são abatidos e os humildes, exaltados, removendo toda barreira que impede o povo de acolher o propósito divino.",
       "temas": [
-        "Terraplanagem",
-        "Preparação do caminho",
-        "Vinda do Rei"
+        "Transformação espiritual",
+        "Humildade",
+        "Justiça de Deus"
       ],
       "personagens": []
     },
     "6": {
-      "parafrase": "'e toda carne verá a salvação de Deus.'",
+      "parafrase": "e toda a humanidade contemplará a salvação que vem de Deus.",
       "referencias": [
         "Isaías 40:5",
-        "Lucas 2:30-31"
+        "Isaías 52:10",
+        "Lucas 2:30",
+        "Atos 28:28"
       ],
-      "comentario": "Lucas acrescenta Is 40:5 — versículo ausente em Marcos e Mateus. 'Toda carne' (pan sarx) = toda a humanidade. É declaração de universalismo que ecoa o hino de Simeão (2:30-31) — Lucas desde o início aponta para o alcance universal do evangelho.",
+      "comentario": "Diferentemente de Mateus e Marcos, Lucas prolonga a citação de Isaías até esta frase decisiva. A expressão toda carne designa a humanidade inteira, sem distinção étnica. Essa ênfase percorre toda a obra lucana, desde o cântico de Simeão em Lucas 2:30-32 até o encerramento de Atos 28:28, anunciando que a salvação divina alcança todos os povos.",
       "temas": [
-        "Toda carne",
         "Salvação universal",
-        "Is 40:5"
-      ],
-      "personagens": []
-    },
-    "7": {
-      "parafrase": "Então dizia João às multidões que saíam para ser batizadas: 'Raça de víboras! Quem vos instigou a fugir da ira que se aproxima?'",
-      "referencias": [
-        "Isaías 59:5",
-        "Mateus 3:7"
-      ],
-      "comentario": "'Raça de víboras' é interpelação chocante para uma multidão. Víboras fugindo de queimada é a imagem: as serpentes que João vê são pessoas que buscam o batismo como seguro-contra-ira sem mudança real. João não aceita arrependimento cosmético.",
-      "temas": [
-        "Raça de víboras",
-        "Arrependimento verdadeiro",
-        "Ira que se aproxima"
+        "Propósito de Deus",
+        "Cumprimento profético"
       ],
       "personagens": [
-        "João Batista"
+        "Deus"
+      ]
+    },
+    "7": {
+      "parafrase": "Por isso, dirigindo-se às multidões que vinham até ele para receber o batismo, João declarava: Descendência de serpentes venenosas, quem os convenceu de que escapariam do juízo que está para chegar?",
+      "referencias": [
+        "Mateus 3:7",
+        "Mateus 23:33",
+        "Romanos 2:5",
+        "1 Tessalonicenses 1:10"
+      ],
+      "comentario": "Enquanto Mateus 3:7 registra essas palavras dirigidas especialmente a fariseus e saduceus, Lucas as apresenta às multidões em geral, reforçando que ninguém está isento do exame divino. A imagem das serpentes fugindo diante do fogo no mato seco ilustra a hipocrisia de quem busca o rito externo do batismo apenas para escapar do julgamento, sem abandonar o pecado.",
+      "temas": [
+        "Juízo divino",
+        "Advertência profética",
+        "Sinceridade no arrependimento"
+      ],
+      "personagens": [
+        "João Batista",
+        "Multidões"
       ]
     },
     "8": {
-      "parafrase": "'Produzi frutos dignos de arrependimento; e não comeceis a dizer: Temos Abraão por pai! — porque eu vos digo que destas pedras Deus é capaz de suscitar filhos a Abraão.'",
+      "parafrase": "Demonstrem, portanto, atitudes que comprovem um arrependimento verdadeiro, e não comecem a murmurar entre vocês: Somos descendentes de Abraão; pois eu garanto que até mesmo destas pedras Deus é capaz de fazer surgir filhos para Abraão.",
       "referencias": [
-        "Isaías 51:1-2",
-        "Jó 8:39"
+        "Mateus 3:8",
+        "Mateus 3:9",
+        "João 8:33",
+        "Romanos 2:28",
+        "Gálatas 3:7"
       ],
-      "comentario": "O argumento genealógico — 'somos filhos de Abraão' — não garante a bênção sem o caráter correspondente. João desfaz o automatismo da descendência étnica. 'Destas pedras' pode ser jogo de palavras em aramaico: 'pedras' (abanim) e 'filhos' (banim) são parecidos.",
+      "comentario": "João desmonta a confiança ilusória na ascendência biológica. Ser descendente físico de Abraão não assegurava aprovação diante de Deus sem frutos concretos de obediência. A declaração de que Deus pode suscitar filhos a Abraão até das pedras antecipa o ensinamento apostólico posterior de que a verdadeira descendência abraâmica se define pela fé e pela fidelidade, não apenas pela genealogia.",
       "temas": [
         "Frutos de arrependimento",
-        "Descendência de Abraão",
-        "Jogo de palavras"
+        "Falsa segurança religiosa",
+        "Soberania de Deus"
       ],
-      "personagens": []
+      "personagens": [
+        "João Batista",
+        "Abraão",
+        "Deus"
+      ]
     },
     "9": {
-      "parafrase": "'O machado já está posto à raiz das árvores; e toda árvore que não produzir bom fruto será cortada e atirada ao fogo.'",
+      "parafrase": "Além disso, o machado já está encostado na base das árvores; assim, qualquer árvore que não der fruto de qualidade será derrubada e jogada no fogo.",
       "referencias": [
-        "Isaías 10:33-34",
-        "Marcos 11:13-14"
+        "Mateus 3:10",
+        "Mateus 7:19",
+        "Lucas 13:6",
+        "João 15:2"
       ],
-      "comentario": "O julgamento já está em processo — 'já está posto' é presente, não futuro. A urgência do arrependimento não é teórica. A metáfora da árvore cortada ecoa a figueira maldita (Mc 11:14) e João 15:6.",
+      "comentario": "A metáfora do machado posicionado junto à raiz comunica urgência imediata: o tempo da indecisão acabou. Nas Escrituras, árvores infrutíferas simbolizam vidas ou comunidades que recebem os cuidados de Deus, mas não produzem justiça. O corte e o fogo apontam para a seriedade do juízo contra a esterilidade espiritual.",
       "temas": [
-        "Urgência do julgamento",
-        "Árvore frutífera",
-        "Fogo"
-      ],
-      "personagens": []
-    },
-    "10": {
-      "parafrase": "As multidões lhe perguntavam: 'Que devemos fazer, então?'",
-      "referencias": [
-        "Atos 2:37",
-        "Atos 16:30"
-      ],
-      "comentario": "A pergunta 'que devemos fazer?' é o eco do Pentecostes (At 2:37). A pregação que confronta produz a pergunta correta. João responde com instruções práticas e específicas — não abstrações.",
-      "temas": [
-        "Que fazer?",
-        "Resposta prática",
-        "Arrependimento concreto"
-      ],
-      "personagens": []
-    },
-    "11": {
-      "parafrase": "Respondeu-lhes: 'Quem tiver duas túnicas reparta com quem não tem; e quem tiver comida, faça o mesmo.'",
-      "referencias": [
-        "Tiago 2:14-17",
-        "1 João 3:17"
-      ],
-      "comentario": "A primeira instrução de João é de partilha material — o arrependimento se manifesta em generosidade concreta. Duas túnicas era conforto relativo; ter e não partilhar com quem nada tem é a injustiça que o arrependimento deve corrigir.",
-      "temas": [
-        "Partilha",
-        "Arrependimento material",
-        "Generosidade"
-      ],
-      "personagens": []
-    },
-    "12": {
-      "parafrase": "Vieram também publicanos para ser batizados e lhe perguntaram: 'Mestre, que devemos fazer?'",
-      "referencias": [
-        "Lucas 15:1",
-        "Lucas 19:2"
-      ],
-      "comentario": "Publicanos (coletores de impostos) eram vistos como traidores da nação e colaboradores de Roma. Sua presença no batismo de João é surpreendente. Sua pergunta é sincera — reconhecem que sua prática precisa mudar.",
-      "temas": [
-        "Publicanos",
-        "Arrependimento de marginalizados",
-        "Pergunta sincera"
-      ],
-      "personagens": []
-    },
-    "13": {
-      "parafrase": "Respondeu-lhes: 'Não cobreis mais do que o estipulado.'",
-      "referencias": [
-        "Lucas 19:8",
-        "Ezequiel 45:9"
-      ],
-      "comentario": "João não pede que os publicanos abandonem a profissão — apenas que a exerçam com justiça. O sistema permitia extorsão; o arrependimento era não abusar do sistema. Instrução mínima mas concreta.",
-      "temas": [
-        "Justiça nos impostos",
-        "Arrependimento profissional",
-        "Publicanos"
-      ],
-      "personagens": []
-    },
-    "14": {
-      "parafrase": "Soldados também lhe perguntavam: 'E nós, que devemos fazer?' Respondeu-lhes: 'A ninguém maltrateis, não extorquiais ninguém e contentai-vos com o vosso soldo.'",
-      "referencias": [
-        "Lucas 3:12",
-        "Salmos 72:12-14"
-      ],
-      "comentario": "Soldados — provavelmente da guarda de Herodes, não legionários romanos. Suas três tentações eram o abuso físico, a extorsão econômica e o descontentamento com o salário. João responde a cada uma.",
-      "temas": [
-        "Soldados",
-        "Sem violência",
-        "Sem extorsão"
-      ],
-      "personagens": []
-    },
-    "15": {
-      "parafrase": "O povo estava em expectativa e todos se interrogavam em seus corações sobre João: seria ele, por acaso, o Cristo?",
-      "referencias": [
-        "Jó 1:19-27",
-        "Atos 13:25"
-      ],
-      "comentario": "A expectativa messiânica estava em alto nível no primeiro século judaico. João era tão diferente e poderoso que a pergunta era natural. Lucas registra o debate interno do povo — a expectativa coletiva que João vai desfazer.",
-      "temas": [
-        "Expectativa messiânica",
-        "João como possível Cristo",
-        "Pergunta do povo"
+        "Urgência do arrependimento",
+        "Juízo",
+        "Frutificação espiritual"
       ],
       "personagens": [
         "João Batista"
+      ]
+    },
+    "10": {
+      "parafrase": "Diante disso, o povo reunido lhe perguntou: O que devemos fazer, então?",
+      "referencias": [
+        "Atos 2:37",
+        "Atos 16:30",
+        "Lucas 3:12",
+        "Lucas 3:14"
+      ],
+      "comentario": "A pergunta das multidões inaugura uma seção exclusiva do Evangelho de Lucas (versículos 10 a 14). A pregação de João produz consciência moral e desperta o desejo de ação prática, prenunciando a mesma indagação feita pelos ouvintes em Jerusalém no dia de Pentecostes em Atos 2:37.",
+      "temas": [
+        "Resposta à pregação",
+        "Ética prática",
+        "Arrependimento"
+      ],
+      "personagens": [
+        "Multidões",
+        "João Batista"
+      ]
+    },
+    "11": {
+      "parafrase": "Ele lhes respondeu: Aquele que possuir duas vestes divida com quem não possui nenhuma; e aquele que tiver mantimentos aja da mesma forma.",
+      "referencias": [
+        "Isaías 58:7",
+        "Lucas 11:41",
+        "Tiago 2:15",
+        "1 João 3:17"
+      ],
+      "comentario": "O arrependimento anunciado por João não exige retirar-se da sociedade, mas transformar o modo de tratar o próximo. Compartilhar roupas e alimento com os necessitados reflete a justiça social já ordenada pela Lei e pelos profetas, como em Isaías 58:7, evidenciando que a conversão genuína vence o egoísmo.",
+      "temas": [
+        "Generosidade",
+        "Justiça social",
+        "Amor ao próximo"
+      ],
+      "personagens": [
+        "João Batista"
+      ]
+    },
+    "12": {
+      "parafrase": "Cobradores de impostos também se aproximaram para ser batizados e indagaram a ele: Mestre, qual deve ser a nossa atitude?",
+      "referencias": [
+        "Lucas 7:29",
+        "Lucas 15:1",
+        "Lucas 18:13",
+        "Lucas 19:2"
+      ],
+      "comentario": "Os publicanos arrecadavam tributos sob o sistema romano e eram amplamente desprezados pelo povo judeu, tanto por colaborarem com o império quanto pelas práticas frequentes de extorsão. O fato de se aproximarem de João e o chamarem de Mestre mostra que a mensagem de arrependimento alcançava inclusive grupos marginalizados pela sociedade religiosa.",
+      "temas": [
+        "Inclusão dos marginalizados",
+        "Arrependimento",
+        "Ética profissional"
+      ],
+      "personagens": [
+        "Publicanos",
+        "João Batista"
+      ]
+    },
+    "13": {
+      "parafrase": "João orientou-os: Não exijam nada além do valor determinado por lei.",
+      "referencias": [
+        "Lucas 19:8",
+        "Deuteronômio 25:13",
+        "Provérbios 11:1"
+      ],
+      "comentario": "João não exige que os cobradores abandonem o ofício, mas que eliminem a corrupção que o caracterizava. Como o lucro de muitos publicanos vinha do excedente cobrado abusivamente da população, limitar-se ao valor estipulado representava uma ruptura radical com a ganância e uma prova concreta de mudança de vida.",
+      "temas": [
+        "Integridade",
+        "Honestidade financeira",
+        "Arrependimento prático"
+      ],
+      "personagens": [
+        "João Batista",
+        "Publicanos"
+      ]
+    },
+    "14": {
+      "parafrase": "Alguns soldados igualmente o questionaram: E quanto a nós, o que precisamos fazer? Ele lhes respondeu: Não pratiquem violência nem extorsão contra ninguém, não levantem acusações mentirosas e fiquem satisfeitos com o salário que recebem.",
+      "referencias": [
+        "Êxodo 20:16",
+        "Êxodo 23:1",
+        "Lucas 7:8",
+        "Hebreus 13:5"
+      ],
+      "comentario": "Esses soldados provavelmente integravam forças a serviço de Herodes Antipas ou patrulhas policiais ligadas à arrecadação na região. Em vez de exigir que deixassem as armas, João ataca os abusos típicos da profissão na época: intimidação física, falsas denúncias para obter suborno e insatisfação com o soldo. O arrependimento se manifesta na retidão dentro da própria vocação.",
+      "temas": [
+        "Justiça",
+        "Contentamento",
+        "Abuso de poder"
+      ],
+      "personagens": [
+        "Soldados",
+        "João Batista"
+      ]
+    },
+    "15": {
+      "parafrase": "Como a população vivia em grande expectativa e todos se perguntavam em seu coração se João não seria, afinal, o próprio Messias,",
+      "referencias": [
+        "Lucas 2:25",
+        "João 1:19",
+        "João 1:20",
+        "Atos 13:25"
+      ],
+      "comentario": "O impacto moral da pregação de João e a ausência de profetas por séculos despertaram no povo a suspeita de que ele fosse o Cristo, isto é, o Ungido prometido nas Escrituras. Lucas registra esse ambiente de intensa esperança messiânica para preparar o contraste claro que João fará entre si mesmo e aquele que viria depois dele.",
+      "temas": [
+        "Expectativa messiânica",
+        "Identidade do Messias",
+        "Discernimento"
+      ],
+      "personagens": [
+        "Povo",
+        "João Batista",
+        "Cristo"
       ]
     },
     "16": {
-      "parafrase": "Mas João respondeu a todos: 'Eu, na verdade, vos batizo com água; mas vem o que é mais poderoso do que eu, do qual não sou digno de desatar as correias das sandálias; ele vos batizará com o espírito santo e com fogo.'",
+      "parafrase": "João esclareceu diante de todos: Eu de fato batizo vocês em água, mas está chegando alguém muito mais poderoso do que eu, de quem não mereço sequer soltar as tiras das sandálias; ele batizará vocês com o espírito santo e com fogo.",
       "referencias": [
-        "Isaías 11:2-4",
-        "Atos 1:5"
+        "Mateus 3:11",
+        "Marcos 1:7",
+        "João 1:27",
+        "Atos 1:5",
+        "Atos 2:3"
       ],
-      "comentario": "João define o limite de sua missão em relação ao que vem. 'Desatar as correias das sandálias' era tarefa do escravo mais subalterno — João se coloca abaixo dessa posição. 'Espírito santo e fogo' — dois elementos: purificação e julgamento, ou o espírito como fogo purificador.",
+      "comentario": "Desatar as sandálias de um senhor era tarefa tão humilde que, segundo a tradição rabínica, nem mesmo um discípulo era obrigado a fazê-la pelo mestre. Com humildade exemplar, João rejeita qualquer pretensão messiânica e aponta para Jesus. O batismo com o espírito santo e com fogo anuncia a ação poderosa e purificadora de Deus por meio do Messias, cumprida no derramamento do espírito em Atos 2 e no discernimento juiz que purifica os fiéis e consome o mal.",
       "temas": [
-        "Mais poderoso",
-        "Espírito santo e fogo",
-        "Humildade de João"
+        "Humildade",
+        "Superioridade de Jesus",
+        "Batismo com o espírito santo",
+        "Purificação e juízo"
       ],
       "personagens": [
-        "João Batista"
+        "João Batista",
+        "Jesus"
       ]
     },
     "17": {
-      "parafrase": "'Ele tem a pá na mão para limpar completamente a sua eira e recolher o trigo no celeiro; mas queimará a palha com fogo inextinguível.'",
+      "parafrase": "Ele já segura a pá de separar o grão, pronto para limpar por inteiro a sua eira e guardar o trigo no celeiro; quanto à palha, porém, ele a consumirá num fogo que nunca se apaga.",
       "referencias": [
-        "Isaías 41:16",
-        "Malaquias 3:2-3"
+        "Mateus 3:12",
+        "Salmos 1:4",
+        "Isaías 66:24",
+        "Malaquias 4:1"
       ],
-      "comentario": "A pá de debulha era usada para jogar o trigo ao vento — grão pesado cai, palha leve é levada. A separação é completa e definitiva. A imagem do fogo inextinguível ecoa Ml 3:2-3.",
+      "comentario": "Na colheita agrícola da Palestina, o lavrador lançava ao vento o trigo debulhado usando uma pá: o grão pesado caía na eira para ser recolhido, enquanto a palha leve era levada e depois queimada. A imagem descreve o papel do Messias como agente do julgamento definitivo de Deus, separando os que acolhem a salvação dos que a rejeitam.",
       "temas": [
-        "Pá de debulha",
-        "Separação",
-        "Trigo e palha"
-      ],
-      "personagens": []
-    },
-    "18": {
-      "parafrase": "Com muitas outras exortações, João anunciava boas novas ao povo.",
-      "referencias": [
-        "Lucas 1:17",
-        "Atos 13:24"
-      ],
-      "comentario": "Paradoxal: João pregava julgamento e arrependimento — e isso era 'boas novas' (euangelizeto). O anúncio do julgamento que pode ser evitado é boa notícia para quem quer mudar.",
-      "temas": [
-        "Exortação como boa nova",
-        "Pregação de João",
-        "Paradoxo"
+        "Juízo final",
+        "Separação entre justos e ímpios",
+        "Autoridade do Messias"
       ],
       "personagens": [
-        "João Batista"
+        "João Batista",
+        "Jesus"
+      ]
+    },
+    "18": {
+      "parafrase": "Dessa maneira, recorrendo a muitos outros apelos, João proclamava as boas novas ao povo;",
+      "referencias": [
+        "Lucas 1:19",
+        "Lucas 4:18",
+        "Atos 13:24"
+      ],
+      "comentario": "Lucas resume o ministério de João observando que os discursos registrados representam apenas uma amostra de sua pregação. Ao dizer que João anunciava o evangelho — isto é, as boas notícias —, o evangelista mostra que até as advertências severas tinham como finalidade conduzir o povo à graça e à chegada do reino de Deus.",
+      "temas": [
+        "Pregação do evangelho",
+        "Exortação",
+        "Ministério profético"
+      ],
+      "personagens": [
+        "João Batista",
+        "Povo"
       ]
     },
     "19": {
-      "parafrase": "Mas Herodes, o tetrarca, repreendido por João por causa de Herodias, mulher de seu irmão, e por todas as maldades que havia feito,",
+      "parafrase": "contudo, Herodes, o tetrarca, tendo sido censurado por João por causa de Herodias, esposa de seu irmão, e por todas as outras injustiças que o próprio Herodes havia cometido,",
       "referencias": [
-        "Marcos 6:17-18",
-        "Levítico 18:16"
+        "Mateus 14:3",
+        "Marcos 6:17",
+        "Levítico 18:16",
+        "Lucas 9:7"
       ],
-      "comentario": "Lucas comprime o relato da morte de João (que Marcos narra extensamente em 6:17-29). A repreensão de João a Herodes por casamento ilegal (Lv 18:16) é a causa do arresto.",
+      "comentario": "Herodes Antipas havia tomado Herodias, esposa de seu meio-irmão, violando diretamente a Lei mosaica (Levítico 18:16). Fiel à coragem dos antigos profetas, João não se intimidou diante do poder político e denunciou tanto essa união ilícita quanto as demais maldades do governante.",
       "temas": [
-        "Repreensão profética ao poder",
-        "Herodes Antipas",
-        "Herodias"
+        "Coragem profética",
+        "Corrupção política",
+        "Fidelidade à lei de Deus"
       ],
       "personagens": [
-        "Herodes Antipas",
-        "Herodias",
-        "João Batista"
+        "Herodes",
+        "João Batista",
+        "Herodias"
       ]
     },
     "20": {
-      "parafrase": "acrescentou a todas as maldades a de encarreirar João.",
+      "parafrase": "somou ainda a todos esses erros o ato de mandar prender João na cadeia.",
       "referencias": [
+        "Mateus 14:3",
         "Marcos 6:17",
-        "Lucas 9:7-9"
+        "Lucas 7:18",
+        "Lucas 9:9"
       ],
-      "comentario": "Lucas registra o arresto de João antes do batismo de Jesus — cronologia narrativa que enfatiza que Jesus começa o ministério público depois que João termina o seu. Herodes acrescentou ao rol de maldades — o aprisionamento do profeta.",
+      "comentario": "Por uma escolha literária característica, Lucas conclui o relato sobre o ministério público de João antes mesmo de narrar o batismo de Jesus. Dessa forma, ele encerra a etapa do precursor para concentrar toda a atenção do leitor no início da missão pública de Jesus.",
       "temas": [
-        "Prisão de João",
-        "Maldade de Herodes",
-        "Fim do ministério de João"
+        "Perseguição aos profetas",
+        "Injustiça",
+        "Transição de ministérios"
       ],
       "personagens": [
-        "Herodes Antipas",
+        "Herodes",
         "João Batista"
       ]
     },
     "21": {
-      "parafrase": "Ora, quando todo o povo foi batizado e também Jesus foi batizado, estando ele a orar, o céu se abriu,",
+      "parafrase": "E sucedeu que, quando toda a multidão estava sendo batizada, Jesus também recebeu o batismo; e, enquanto ele orava, o céu se abriu,",
       "referencias": [
-        "Marcos 1:9-10",
-        "Ezequiel 1:1"
+        "Mateus 3:13",
+        "Marcos 1:9",
+        "Lucas 5:16",
+        "Lucas 6:12",
+        "Lucas 9:28"
       ],
-      "comentario": "Lucas posiciona o batismo de Jesus dentro do batismo do povo — solidariedade com a multidão. E acrescenta detalhe único: Jesus estava a orar quando o céu se abriu. Em Lucas, momentos decisivos acontecem durante a oração (6:12; 9:29).",
+      "comentario": "Lucas destaca dois traços marcantes neste episódio: Jesus se solidariza com o povo ao ser batizado junto com a multidão, e o céu se abre justamente enquanto ele ora. A oração de Jesus nos momentos decisivos de seu ministério é um tema recorrente no Evangelho de Lucas, revelando sua constante comunhão e dependência de Deus.",
       "temas": [
-        "Jesus batizado com o povo",
-        "Oração de Jesus",
-        "Céu aberto"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "22": {
-      "parafrase": "e o espírito santo desceu sobre ele em forma corpórea como pomba; e uma voz veio do céu: 'Tu és o meu Filho amado; em ti me comprazo.'",
-      "referencias": [
-        "Salmos 2:7",
-        "Isaías 42:1"
-      ],
-      "comentario": "O espírito santo em 'forma corpórea' — Lucas enfatiza a realidade física, não apenas visão. A declaração combina Sl 2:7 ('meu Filho') e Is 42:1 ('em quem me comprazo') — identidade messiânica e vocação de servo sofredor juntas.",
-      "temas": [
-        "Espírito santo como pomba",
-        "Filho amado",
-        "Voz do céu"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "23": {
-      "parafrase": "Jesus tinha cerca de trinta anos ao começar o seu ministério. Era, como se supunha, filho de José, filho de Eli;",
-      "referencias": [
-        "Números 4:3",
-        "Ezequiel 1:1"
-      ],
-      "comentario": "Trinta anos era a idade para o início do serviço levítico (Nm 4:3) e Davi começou a reinar (2Sm 5:4). 'Como se supunha' — Lucas preserva a ambiguidade: juridicamente filho de José, mas o leitor já sabe (1:34-35). A genealogia começa aqui, ascendendo até Adão.",
-      "temas": [
-        "Trinta anos",
-        "Como se supunha filho de José",
-        "Início do ministério"
+        "Batismo de Jesus",
+        "Oração",
+        "Revelação divina"
       ],
       "personagens": [
         "Jesus",
-        "José"
+        "Povo"
+      ]
+    },
+    "22": {
+      "parafrase": "e o espírito santo veio sobre ele em aparência visível semelhante a uma pomba; então ressoou uma voz vinda do céu dizendo: Tu és o meu Filho querido, em ti tenho plena alegria.",
+      "referencias": [
+        "Salmos 2:7",
+        "Isaías 42:1",
+        "Mateus 3:16",
+        "Marcos 1:10",
+        "Lucas 4:18",
+        "Atos 10:38"
+      ],
+      "comentario": "A descida do espírito santo em forma visível como pomba marca a unção de Jesus para o ministério messiânico, conforme Pedro explicará em Atos 10:38 ao afirmar que Deus ungiu Jesus com o espírito santo e com poder. A voz celestial combina Salmos 2:7, que declara o rei messiânico como Filho de Deus, com Isaías 42:1, que apresenta o Servo escolhido em quem Deus se agrada, confirmando publicamente a identidade e a missão de Jesus.",
+      "temas": [
+        "Unção messiânica",
+        "Filho de Deus",
+        "Aprovação divina"
+      ],
+      "personagens": [
+        "Jesus",
+        "Deus"
+      ]
+    },
+    "23": {
+      "parafrase": "Jesus tinha aproximadamente trinta anos quando deu início à sua missão pública. Segundo a opinião geral, era filho de José, que descendia de Eli;",
+      "referencias": [
+        "Números 4:3",
+        "2 Samuel 5:4",
+        "Lucas 1:27",
+        "Lucas 4:22",
+        "Mateus 1:16"
+      ],
+      "comentario": "A idade aproximada de trinta anos correspondia, nas Escrituras, à maturidade para o serviço sacerdotal levítico (Números 4:3) e à idade em que Davi assumiu o trono (2 Samuel 5:4). A ressalva como se cuidava protege o relato do nascimento virginal já narrado em Lucas 1:34-35, indicando que José era o pai legal de Jesus, não o genitor biológico. Diferentemente de Mateus, que parte de Abraão até Jesus, Lucas recua de Jesus até Adão.",
+      "temas": [
+        "Início do ministério",
+        "Genealogia de Jesus",
+        "Nascimento virginal"
+      ],
+      "personagens": [
+        "Jesus",
+        "José",
+        "Eli"
       ]
     },
     "24": {
-      "parafrase": "Eli, filho de Matate; Matate, filho de Levi; Levi, filho de Melqui; Melqui, filho de Janai; Janai, filho de José;",
+      "parafrase": "Eli descendia de Matate; Matate era gerado por Levi; Levi vinha de Melqui; este procedia de Janai, cuja origem estava em José;",
       "referencias": [
-        "Lucas 3:23"
+        "Lucas 3:23",
+        "Mateus 1:15"
       ],
-      "comentario": "A genealogia de Lucas difere da de Mateus a partir de Davi — Mateus segue Salomão; Lucas segue Natã (v. 31), outro filho de Davi. Isso pode representar a linhagem biológica de Maria ou a linha alternativa de José.",
+      "comentario": "Lucas inicia a contagem regressiva dos antepassados de Jesus pelo período pós-exílico tardio, cujos nomes não aparecem no Antigo Testamento. A preservação dessa lista demonstra o cuidado das famílias judaicas do primeiro século em registrar suas linhagens.",
       "temas": [
-        "Genealogia",
-        "Linhagem de Jesus"
-      ],
-      "personagens": []
-    },
-    "25": {
-      "parafrase": "José, filho de Matatias; Matatias, filho de Amós; Amós, filho de Naum; Naum, filho de Esli; Esli, filho de Nagai;",
-      "referencias": [
-        "Lucas 3:23"
-      ],
-      "comentario": "Continuação da genealogia entre o exílio babilônico e os tempos mais próximos ao nascimento de Jesus. Os nomes são em grande parte desconhecidos de outras fontes bíblicas.",
-      "temas": [
-        "Genealogia",
-        "Período intertestamentário"
-      ],
-      "personagens": []
-    },
-    "26": {
-      "parafrase": "Nagai, filho de Maate; Maate, filho de Matatias; Matatias, filho de Semei; Semei, filho de José; José, filho de Jodá;",
-      "referencias": [
-        "Lucas 3:23"
-      ],
-      "comentario": "Continuação da genealogia pós-exílica.",
-      "temas": [
-        "Genealogia"
-      ],
-      "personagens": []
-    },
-    "27": {
-      "parafrase": "Jodá, filho de Joanã; Joanã, filho de Resa; Resa, filho de Zorobabel; Zorobabel, filho de Salatiel; Salatiel, filho de Neri;",
-      "referencias": [
-        "Esdras 3:2",
-        "Hg 1:1"
-      ],
-      "comentario": "Zorobabel e Salatiel são nomes que aparecem também na genealogia de Mateus — ponto de convergência das duas linhagens na geração do retorno do exílio.",
-      "temas": [
-        "Genealogia",
-        "Zorobabel",
-        "Retorno do exílio"
+        "Genealogia de Jesus",
+        "Herança familiar"
       ],
       "personagens": [
+        "Eli",
+        "Matate",
+        "Levi",
+        "Melqui",
+        "Janai",
+        "José"
+      ]
+    },
+    "25": {
+      "parafrase": "José descendia de Matatias; Matatias era gerado por Amós; Amós vinha de Naum; este procedia de Esli, cuja origem estava em Nagai;",
+      "referencias": [
+        "Lucas 3:23"
+      ],
+      "comentario": "Os nomes mencionados nesta geração — como Matatias, Amós e Naum — eram comuns entre os judeus do período do Segundo Templo e refletem a continuidade da memória profética e patriarcal nas famílias de Israel.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Continuidade histórica"
+      ],
+      "personagens": [
+        "José",
+        "Matatias",
+        "Amós",
+        "Naum",
+        "Esli",
+        "Nagai"
+      ]
+    },
+    "26": {
+      "parafrase": "Nagai descendia de Maate; Maate era gerado por Matatias; Matatias vinha de Semei; este procedia de José, cuja origem estava em Jodá;",
+      "referencias": [
+        "Lucas 3:23"
+      ],
+      "comentario": "A repetição de nomes como Matatias e José ao longo de gerações distintas era prática habitual em Israel, onde netos e descendentes frequentemente recebiam o nome de antepassados honrados.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Linhagem de Israel"
+      ],
+      "personagens": [
+        "Nagai",
+        "Maate",
+        "Matatias",
+        "Semei",
+        "José",
+        "Jodá"
+      ]
+    },
+    "27": {
+      "parafrase": "Jodá descendia de Joanã; Joanã era gerado por Resa; Resa vinha de Zorobabel; este procedia de Salatiel, cuja origem estava em Neri;",
+      "referencias": [
+        "1 Crônicas 3:17",
+        "Esdras 3:2",
+        "Ageu 1:1",
+        "Mateus 1:12"
+      ],
+      "comentario": "Zorobabel e Salatiel constituem um ponto de convergência entre as genealogias de Lucas e de Mateus. Zorobabel foi o líder davídico que conduziu o retorno dos exilados da Babilônia e a reconstrução do templo em Jerusalém, ligando a linhagem de Jesus às promessas de restauração pós-exílica.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Restauração pós-exílica",
+        "Linhagem davídica"
+      ],
+      "personagens": [
+        "Jodá",
+        "Joanã",
+        "Resa",
         "Zorobabel",
-        "Salatiel"
+        "Salatiel",
+        "Neri"
       ]
     },
     "28": {
-      "parafrase": "Neri, filho de Melqui; Melqui, filho de Adi; Adi, filho de Cosã; Cosã, filho de Elmadã; Elmadã, filho de Er;",
+      "parafrase": "Neri descendia de Melqui; Melqui era gerado por Adi; Adi vinha de Cosã; este procedia de Elmadã, cuja origem estava em Er;",
       "referencias": [
-        "Lucas 3:23"
+        "Lucas 3:27"
       ],
-      "comentario": "Continuação da genealogia entre o exílio e Zorobabel. Nomes sem paralelo bíblico direto.",
+      "comentario": "A partir de Neri, a lista de Lucas percorre um ramo distinto da casa de Davi em comparação com a linha real apresentada por Mateus. Enquanto Mateus acompanha a sucessão dos reis de Judá por Salomão, Lucas segue a descendência por outro filho de Davi, Natã.",
       "temas": [
-        "Genealogia"
-      ],
-      "personagens": []
-    },
-    "29": {
-      "parafrase": "Er, filho de Josué; Josué, filho de Eliézer; Eliézer, filho de Jorim; Jorim, filho de Matate; Matate, filho de Levi;",
-      "referencias": [
-        "Lucas 3:23"
-      ],
-      "comentario": "Continuação. A genealogia está descendo no tempo — do período do exílio para a divisão do reino.",
-      "temas": [
-        "Genealogia"
-      ],
-      "personagens": []
-    },
-    "30": {
-      "parafrase": "Levi, filho de Simeão; Simeão, filho de Judá; Judá, filho de José; José, filho de Jonã; Jonã, filho de Eliaquim;",
-      "referencias": [
-        "Lucas 3:23"
-      ],
-      "comentario": "Continuação da genealogia na era do reino dividido.",
-      "temas": [
-        "Genealogia"
-      ],
-      "personagens": []
-    },
-    "31": {
-      "parafrase": "Eliaquim, filho de Meleá; Meleá, filho de Mená; Mená, filho de Matatá; Matatá, filho de Natã; Natã, filho de Davi;",
-      "referencias": [
-        "2 Samuel 5:14",
-        "1 Crônicas 3:5"
-      ],
-      "comentario": "Natã, filho de Davi (2Sm 5:14; 1Cr 3:5) — aqui a genealogia de Lucas diverge da de Mateus, que segue Salomão. Natã era irmão de Salomão, filho de Bate-Seba. Seguir Natã em vez de Salomão pode indicar a linha de Maria.",
-      "temas": [
-        "Natã filho de Davi",
-        "Divergência com Mateus",
-        "Davi"
+        "Genealogia de Jesus",
+        "Casa de Davi"
       ],
       "personagens": [
-        "Davi",
-        "Natã"
+        "Neri",
+        "Melqui",
+        "Adi",
+        "Cosã",
+        "Elmadã",
+        "Er"
+      ]
+    },
+    "29": {
+      "parafrase": "Er descendia de Josué; Josué era gerado por Eliézer; Eliézer vinha de Jorim; este procedia de Matate, cuja origem estava em Levi;",
+      "referencias": [
+        "Lucas 3:28"
+      ],
+      "comentario": "Essas gerações intermediárias preenchem o intervalo entre o período monárquico e o exílio babilônico dentro do ramo não reinante da família de Davi, evidenciando que Deus preservou sua promessa mesmo em linhagens discretas.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Fidelidade de Deus"
+      ],
+      "personagens": [
+        "Er",
+        "Josué",
+        "Eliézer",
+        "Jorim",
+        "Matate",
+        "Levi"
+      ]
+    },
+    "30": {
+      "parafrase": "Levi descendia de Simeão; Simeão era gerado por Judá; Judá vinha de José; este procedia de Jonã, cuja origem estava em Eliaquim;",
+      "referencias": [
+        "Lucas 3:29"
+      ],
+      "comentario": "A presença de nomes dos patriarcas das tribos de Israel — como Levi, Simeão, Judá e José — nesse trecho mostra como a identidade das doze tribos permanecia viva na nomeação dos descendentes de Davi.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Herança de Israel"
+      ],
+      "personagens": [
+        "Levi",
+        "Simeão",
+        "Judá",
+        "José",
+        "Jonã",
+        "Eliaquim"
+      ]
+    },
+    "31": {
+      "parafrase": "Eliaquim descendia de Meleá; Meleá era gerado por Mená; Mená vinha de Matatá; este procedia de Natã, cuja origem estava em Davi;",
+      "referencias": [
+        "2 Samuel 5:14",
+        "1 Crônicas 3:5",
+        "Zacarias 12:12",
+        "Lucas 1:32"
+      ],
+      "comentario": "Aqui a genealogia alcança o rei Davi por meio de seu filho Natã, mencionado em 2 Samuel 5:14 e 1 Crônicas 3:5. A ligação com Davi é fundamental no Evangelho de Lucas, confirmando o anúncio do anjo Gabriel de que Deus daria a Jesus o trono de seu pai Davi.",
+      "temas": [
+        "Linhagem davídica",
+        "Promessa messiânica",
+        "Genealogia de Jesus"
+      ],
+      "personagens": [
+        "Eliaquim",
+        "Meleá",
+        "Mená",
+        "Matatá",
+        "Natã",
+        "Davi"
       ]
     },
     "32": {
-      "parafrase": "Davi, filho de Jessé; Jessé, filho de Obede; Obede, filho de Boaz; Boaz, filho de Salá; Salá, filho de Naassom;",
+      "parafrase": "Davi descendia de Jessé; Jessé era gerado por Obede; Obede vinha de Boaz; este procedia de Salá, cuja origem estava em Naassom;",
       "referencias": [
-        "Rute 4:18-22",
-        "1 Crônicas 2:10-12"
+        "Rute 4:18",
+        "1 Crônicas 2:10",
+        "Isaías 11:1",
+        "Mateus 1:4"
       ],
-      "comentario": "A linhagem de Davi retroage por Rute e Boaz (Rt 4:18-22). Boaz é o parente-redentor de Rute — mais um padrão de redenção que aponta para Jesus.",
+      "comentario": "A partir de Davi até Abraão, a lista de Lucas coincide com o registro de Rute 4:18-22 e 1 Crônicas 2. O vínculo com Jessé e Boaz recorda a história de Rute, na qual a fidelidade divina incluiu até mesmo uma estrangeira moabita na linhagem do Messias.",
       "temas": [
-        "Davi",
-        "Boaz e Rute",
-        "Linhagem real"
+        "Genealogia de Jesus",
+        "Raiz de Jessé",
+        "Providência divina"
       ],
       "personagens": [
         "Davi",
         "Jessé",
-        "Boaz"
+        "Obede",
+        "Boaz",
+        "Salá",
+        "Naassom"
       ]
     },
     "33": {
-      "parafrase": "Naassom, filho de Aminadabe; Aminadabe, filho de Admim; Admim, filho de Arni; Arni, filho de Esrom; Esrom, filho de Perez; Perez, filho de Judá;",
+      "parafrase": "Naassom descendia de Aminadabe; Aminadabe era gerado por Admim; Admim vinha de Arni; Arni procedia de Esrom; este era oriundo de Perez, cuja origem estava em Judá;",
       "referencias": [
         "Gênesis 38:29",
-        "Números 1:7"
+        "Rute 4:18",
+        "1 Crônicas 2:5",
+        "Mateus 1:3"
       ],
-      "comentario": "A linhagem de Judá desde Perez — filho de Judá e Tamar (Gn 38). Judá é a tribo messiânica prometida desde Gn 49:10.",
+      "comentario": "Esta sequência liga a família de Davi diretamente à tribo de Judá, cumprindo a bênção profética de Jacó em Gênesis 49:10, segundo a qual o cetro não se afastaria de Judá.",
       "temas": [
         "Tribo de Judá",
-        "Perez",
-        "Linhagem de Judá"
+        "Genealogia de Jesus",
+        "Aliança"
       ],
       "personagens": [
+        "Naassom",
+        "Aminadabe",
+        "Admim",
+        "Arni",
+        "Esrom",
+        "Perez",
         "Judá"
       ]
     },
     "34": {
-      "parafrase": "Judá, filho de Jacó; Jacó, filho de Isaque; Isaque, filho de Abraão; Abraão, filho de Tera; Tera, filho de Naor;",
+      "parafrase": "Judá descendia de Jacó; Jacó era gerado por Isaque; Isaque vinha de Abraão; este procedia de Tera, cuja origem estava em Naor;",
       "referencias": [
-        "Gênesis 11:26",
-        "Gênesis 21:3"
+        "Gênesis 11:24",
+        "Gênesis 21:3",
+        "Gênesis 25:26",
+        "Gênesis 29:35",
+        "Mateus 1:2"
       ],
-      "comentario": "Os patriarcas: Abraão, Isaque, Jacó — a cadeia da aliança. A genealogia vai além de onde Mateus para (Abraão) — Lucas continua retroagindo.",
+      "comentario": "A linhagem atravessa os grandes patriarcas da aliança — Jacó, Isaque e Abraão —, mas não se detém em Abraão como faz Mateus. Ao prosseguir para Tera e Naor, Lucas prepara o leitor para enxergar Jesus não apenas como o Messias de Israel, mas como o salvador ligado a toda a família humana.",
       "temas": [
         "Patriarcas",
-        "Aliança",
-        "Abraão"
+        "Aliança com Abraão",
+        "Genealogia de Jesus"
       ],
       "personagens": [
-        "Abraão",
+        "Judá",
+        "Jacó",
         "Isaque",
-        "Jacó"
+        "Abraão",
+        "Tera",
+        "Naor"
       ]
     },
     "35": {
-      "parafrase": "Naor, filho de Serugue; Serugue, filho de Ragaú; Ragaú, filho de Faleque; Faleque, filho de Éber; Éber, filho de Salá;",
+      "parafrase": "Naor descendia de Serugue; Serugue era gerado por Ragaú; Ragaú vinha de Faleque; este procedia de Éber, cuja origem estava em Salá;",
       "referencias": [
-        "Gênesis 11:12-25"
+        "Gênesis 11:14",
+        "1 Crônicas 1:25"
       ],
-      "comentario": "Continuação da linhagem pré-abraâmica de Gn 11. Éber dá origem ao nome 'hebreu'.",
+      "comentario": "Estes nomes reproduzem a genealogia pós-diluviana de Gênesis 11, acompanhando a linhagem de Éber, de onde tradicionalmente se associa o termo hebreu, e atravessando o período da dispersão dos povos na terra.",
       "temas": [
-        "Genealogia pré-abraâmica",
-        "Éber/Hebreus",
-        "Gn 11"
-      ],
-      "personagens": []
-    },
-    "36": {
-      "parafrase": "Salá, filho de Cainã; Cainã, filho de Arfaxade; Arfaxade, filho de Sem; Sem, filho de Noé; Noé, filho de Lameque;",
-      "referencias": [
-        "Gênesis 5:28-32",
-        "Gênesis 10:22-24"
-      ],
-      "comentario": "A linhagem de Noé e seus descendentes após o dilúvio. Sem é o filho de Noé da linhagem prometida. Cainã aparece na LXX entre Arfaxade e Salá (Gn 11:13) mas não no hebraico massorético.",
-      "temas": [
-        "Noé",
-        "Pós-dilúvio",
-        "Linhagem semita"
+        "Genealogia de Jesus",
+        "História das origens"
       ],
       "personagens": [
+        "Naor",
+        "Serugue",
+        "Ragaú",
+        "Faleque",
+        "Éber",
+        "Salá"
+      ]
+    },
+    "36": {
+      "parafrase": "Salá descendia de Cainã; Cainã era gerado por Arfaxade; Arfaxade vinha de Sem; este procedia de Noé, cuja origem estava em Lameque;",
+      "referencias": [
+        "Gênesis 5:28",
+        "Gênesis 11:10",
+        "1 Crônicas 1:24"
+      ],
+      "comentario": "A inclusão de Cainã entre Salá e Arfaxade segue a versão grega do Antigo Testamento (Septuaginta) de Gênesis 11:12-13, amplamente utilizada pelos autores do Novo Testamento. Por meio de Sem e Noé, Lucas conecta Jesus à preservação da humanidade após o dilúvio.",
+      "temas": [
+        "Genealogia de Jesus",
+        "Preservação da humanidade",
+        "História bíblica"
+      ],
+      "personagens": [
+        "Salá",
+        "Cainã",
+        "Arfaxade",
+        "Sem",
         "Noé",
-        "Sem"
+        "Lameque"
       ]
     },
     "37": {
-      "parafrase": "Lameque, filho de Metusalém; Metusalém, filho de Enoque; Enoque, filho de Jarede; Jarede, filho de Maalalel; Maalalel, filho de Cainã;",
+      "parafrase": "Lameque descendia de Metusalém; Metusalém era gerado por Enoque; Enoque vinha de Jarede; este procedia de Maalalel, cuja origem estava em Cainã;",
       "referencias": [
-        "Gênesis 5:3-32"
+        "Gênesis 5:12",
+        "1 Crônicas 1:2",
+        "Hebreus 11:5",
+        "Judas 1:14"
       ],
-      "comentario": "Os antediluvianos de Gn 5. Enoque, que 'andou com Deus e desapareceu' (Gn 5:24), é mencionado aqui sem comentário. Metusalém, o mais velho dos humanos segundo o texto bíblico (969 anos).",
+      "comentario": "Recuando ao período anterior ao dilúvio, Lucas cita a linhagem fiel de Gênesis 5, incluindo Enoque, lembrado nas Escrituras por andar com Deus. A continuidade da lista reforça a unidade do plano divino desde os primórdios da criação.",
       "temas": [
-        "Antediluvianos",
-        "Enoque",
-        "Gn 5"
+        "Genealogia de Jesus",
+        "Origens da humanidade",
+        "Fidelidade de Deus"
       ],
       "personagens": [
+        "Lameque",
+        "Metusalém",
         "Enoque",
-        "Metusalém"
+        "Jarede",
+        "Maalalel",
+        "Cainã"
       ]
     },
     "38": {
-      "parafrase": "Cainã, filho de Enos; Enos, filho de Sete; Sete, filho de Adão; Adão, filho de Deus.",
+      "parafrase": "Cainã descendia de Enos; Enos era gerado por Sete; e este procedia de Adão, que veio diretamente de Deus.",
       "referencias": [
-        "Gênesis 4:26",
-        "Gênesis 1:26-27"
+        "Gênesis 1:27",
+        "Gênesis 4:25",
+        "Gênesis 5:3",
+        "Romanos 5:14",
+        "1 Coríntios 15:45"
       ],
-      "comentario": "A genealogia de Lucas termina onde a de Mateus não chega: Adão, filho de Deus. Enquanto Mateus vai a Abraão (início do povo de Deus), Lucas vai a Adão (início da humanidade). Jesus não é apenas Salvador de Israel — é Salvador de toda a humanidade criada por Deus.",
+      "comentario": "O desfecho da genealogia em Adão, chamado filho de Deus por ter sido criado diretamente por ele, possui profundo alcance teológico. Ele conecta Jesus a toda a raça humana — não apenas a Israel — e prepara o episódio seguinte das tentações no deserto (Lucas 4:1-13), no qual Jesus, como o verdadeiro Filho de Deus, vencerá onde Adão falhou.",
       "temas": [
-        "Adão",
+        "Criação",
+        "Universalidade da salvação",
         "Filho de Deus",
-        "Universalismo de Lucas"
+        "Genealogia de Jesus"
       ],
       "personagens": [
-        "Adão"
+        "Cainã",
+        "Enos",
+        "Sete",
+        "Adão",
+        "Deus"
       ]
     }
   }

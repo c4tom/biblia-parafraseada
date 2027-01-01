@@ -1,95 +1,105 @@
 {
   "livro": "Lucas",
   "capitulo": 1,
-  "contexto_historico": "Lucas é o único evangelista que explicita seu método: investigação cuidadosa, fontes testemunhais, exposição ordenada. Escreveu provavelmente entre 60 e 80 d.C., possivelmente companheiro de Paulo (Cl 4:14; 2Tm 4:11). Dirige-se a Teófilo — nome que significa 'amigo de Deus', possivelmente patrono ou funcionário romano de alta posição. O capítulo 1 é o mais longo do evangelho: dois anúncios angélicos paralelos (Zacarias e Maria), o encontro das duas mães grávidas, e dois hinos (Magnificat e Benedictus). O estilo é deliberadamente hebraico — Lucas imita o grego da LXX para evocar o mundo das Escrituras.",
-  "bloco_tematico": "Prólogo e anúncios: o nascimento de João e de Jesus anunciados",
+  "contexto_historico": "Escrito provavelmente no início da década de 60 d.C., o Evangelho de Lucas abre com um prólogo literário formal dirigido a Teófilo, seguindo a tradição dos historiadores greco-romanos, e logo mergulha no ambiente religioso da Judeia sob o reinado de Herodes, o Grande (37–4 a.C.). O capítulo apresenta em paralelo os anúncios e nascimentos de João Batista e de Jesus, conectando as promessas feitas a Abraão e a Davi no Antigo Testamento ao cumprimento messiânico no primeiro século.",
+  "bloco_tematico": "Prólogo a Teófilo, anúncios dos nascimentos de João Batista e de Jesus, visita de Maria a Isabel e o cântico profético de Zacarias",
   "versiculos": {
     "1": {
-      "parafrase": "Visto que muitos se dispuseram a redigir uma narrativa ordenada dos acontecimentos que se cumpriram entre nós,",
+      "parafrase": "Como diversas pessoas já se dedicaram a organizar um relato ordenado dos acontecimentos que se cumpriram no meio de nós,",
       "referencias": [
         "Atos 1:1",
-        "Jó 20:30-31"
+        "João 20:30"
       ],
-      "comentario": "O prólogo de Lucas é o mais elaborado dos evangelhos — em grego clássico de alta qualidade, semelhante ao de historiadores como Tucídides. 'Que se cumpriram entre nós' (peplērophorēmenōn) — realizações, eventos que chegaram ao seu pleno cumprimento, não apenas ocorrências.",
+      "comentario": "Lucas inicia seu evangelho com um prefácio formal, reconhecendo que outros escritos sobre o ministério de Jesus já circulavam entre as comunidades cristãs primitivas. A expressão sobre os fatos cumpridos indica que ele vê a história de Jesus como realização das promessas divinas.",
       "temas": [
-        "Prólogo",
-        "Narração histórica",
-        "Cumprimento"
+        "Historiografia bíblica",
+        "Cumprimento das promessas"
       ],
-      "personagens": []
+      "personagens": [
+        "Lucas"
+      ]
     },
     "2": {
-      "parafrase": "tal como nos transmitiram os que desde o princípio foram testemunhas oculares e servidores da palavra,",
+      "parafrase": "de acordo com o que nos repassaram aqueles que, desde o começo, presenciaram tudo pessoalmente e serviram como anunciadores da mensagem,",
       "referencias": [
-        "1 Coríntios 15:3-8",
-        "1 João 1:1-3"
+        "Atos 1:21",
+        "1 João 1:1",
+        "Hebreus 2:3"
       ],
-      "comentario": "Lucas distingue as fontes: testemunhas oculares que viram e servos da palavra que transmitiram. Ele próprio não foi testemunha ocular — recebeu a tradição por transmissão. 'Servidores da palavra' é descrição dos apóstolos como transmissores da mensagem.",
+      "comentario": "O autor não afirma ter sido testemunha ocular dos eventos iniciais, mas fundamenta sua narrativa no testemunho direto dos apóstolos e discípulos da primeira geração que acompanharam o ministério de Jesus desde o princípio.",
       "temas": [
-        "Testemunhas oculares",
-        "Transmissão",
-        "Fontes"
+        "Testemunho ocular",
+        "Transmissão apostólica"
       ],
-      "personagens": []
+      "personagens": [
+        "Testemunhas oculares",
+        "Ministros da palavra"
+      ]
     },
     "3": {
-      "parafrase": "igualmente a mim me pareceu bem, depois de seguir tudo com cuidado desde as origens, escrever-te em ordem, ilustríssimo Teófilo,",
+      "parafrase": "também julguei oportuno, após pesquisar cuidadosamente cada detalhe desde a sua origem, redigir para ti, ilustríssimo Teófilo, uma narrativa bem estruturada,",
       "referencias": [
-        "Atos 1:1"
+        "Atos 1:1",
+        "Atos 23:26",
+        "Atos 26:25"
       ],
-      "comentario": "'Me pareceu bem' não é capricho, mas julgamento ponderado após investigação. 'Em ordem' (kathexēs) não necessariamente ordem cronológica, mas narrativa coerente e bem estruturada. 'Ilustríssimo Teófilo' — tratamento honorífico para funcionário de alta posição ou patrono.",
+      "comentario": "O título de cortesia aplicado a Teófilo era usado para pessoas de posição social elevada ou autoridades romanas. A investigação cuidadosa de Lucas destaca o rigor histórico de sua obra em dois volumes, que inclui também o livro de Atos.",
       "temas": [
         "Investigação histórica",
-        "Teófilo",
-        "Narrativa ordenada"
+        "Dedicação literária"
+      ],
+      "personagens": [
+        "Lucas",
+        "Teófilo"
+      ]
+    },
+    "4": {
+      "parafrase": "com o objetivo de confirmar com segurança a solidez dos ensinamentos que já recebeste.",
+      "referencias": [
+        "João 20:31",
+        "Atos 18:25",
+        "2 Pedro 1:12"
+      ],
+      "comentario": "O verbo grego katecheo, traduzido como instruir, sugere que Teófilo já havia recebido ensino oral sobre a fé cristã. O propósito do evangelho é oferecer base histórica confiável para fortalecer essa convicção.",
+      "temas": [
+        "Certeza da fé",
+        "Ensino cristão"
       ],
       "personagens": [
         "Teófilo"
       ]
     },
-    "4": {
-      "parafrase": "para que reconheças a solidez dos ensinamentos que recebeste.",
-      "referencias": [
-        "Romanos 10:17",
-        "1 Pedro 1:23-25"
-      ],
-      "comentario": "'Plena certeza' (asphaleia) — firmeza, estabilidade, o oposto de terreno instável. Teófilo já havia recebido instrução oral; Lucas escreve para confirmar que essa instrução tem fundamento histórico sólido. O evangelho tem propósito apologético.",
-      "temas": [
-        "Instrução confirmada",
-        "Fundamento histórico",
-        "Propósito do evangelho"
-      ],
-      "personagens": []
-    },
     "5": {
-      "parafrase": "Nos dias de Herodes, rei da Judeia, havia um sacerdote chamado Zacarias, do turno de Abias; e sua esposa era descendente de Arão e se chamava Isabel.",
+      "parafrase": "Durante o reinado de Herodes sobre a Judeia, vivia um sacerdote de nome Zacarias, pertencente à divisão sacerdotal de Abias; sua esposa, chamada Isabel, descendia da linhagem de Arão.",
       "referencias": [
         "1 Crônicas 24:10",
-        "Lucas 1:36"
+        "Mateus 2:1",
+        "Êxodo 28:1"
       ],
-      "comentario": "Lucas ancora a narrativa na história: Herodes o Grande reinou de 37 a 4 a.C. Os sacerdotes eram divididos em 24 turnos que se alternavam no Templo (1Cr 24); Abias era o oitavo turno. Zacarias e Isabel representam a elite sacerdotal de Israel.",
+      "comentario": "Herodes, o Grande, governou a Judeia como rei cliente de Roma entre 37 e 4 a.C. Os sacerdotes eram organizados em 24 turnos desde o tempo de Davi, sendo o de Abias o oitavo. Tanto Zacarias quanto Isabel possuíam ascendência sacerdotal.",
       "temas": [
         "Contexto histórico",
-        "Herodes",
-        "Sacerdote Zacarias"
+        "Sacerdócio levítico"
       ],
       "personagens": [
+        "Herodes",
         "Zacarias",
         "Isabel",
-        "Herodes"
+        "Abias",
+        "Arão"
       ]
     },
     "6": {
-      "parafrase": "Ambos eram justos diante de Deus, andando sem reprovação em todos os mandamentos e ordenanças do Senhor.",
+      "parafrase": "Os dois eram íntegros aos olhos de Deus e obedeciam sem falhas a todas as leis e ordenanças estabelecidas pelo Senhor.",
       "referencias": [
         "Gênesis 6:9",
-        "Salmos 119:1"
+        "Jó 1:1",
+        "Filipenses 3:6"
       ],
-      "comentario": "Zacarias e Isabel são descritos com linguagem da piedade do Antigo Testamento — 'justos diante de Deus', como Noé (Gn 6:9) e Jó (Jó 1:1). A dupla qualificação (mandamentos = preceitos morais; ordenanças = ritos e cerimônias) cobre toda a vida religiosa.",
+      "comentario": "A fidelidade de Zacarias e Isabel à Lei de Moisés mostra que eles representavam o remanescente piedoso de Israel. A conduta irrepreensível indica devoção sincera e observância fiel, não ausência absoluta de falhas humanas.",
       "temas": [
         "Justiça",
-        "Piedade",
-        "Sem reprovação"
+        "Obediência à Lei"
       ],
       "personagens": [
         "Zacarias",
@@ -97,16 +107,17 @@
       ]
     },
     "7": {
-      "parafrase": "Mas não tinham filhos, pois Isabel era estéril; e ambos já eram de idade avançada.",
+      "parafrase": "Contudo, o casal não possuía descendência, pois Isabel não podia engravidar e ambos já tinham idade bastante avançada.",
       "referencias": [
         "Gênesis 11:30",
-        "Gênesis 25:21"
+        "Gênesis 18:11",
+        "1 Samuel 1:2"
       ],
-      "comentario": "O padrão da esterilidade superada por Deus percorre as Escrituras hebraicas: Sara, Rebeca, Raquel, Ana. A combinação de esterilidade e velhice torna a situação humanamente impossível — preparando o terreno para a intervenção divina.",
+      "comentario": "A esterilidade de Isabel ecoa grandes narrativas do Antigo Testamento, como as de Sara, Rebeca, Raquel e Ana. Em todos esses casos, a incapacidade humana prepara o cenário para uma intervenção extraordinária de Deus.",
       "temas": [
         "Esterilidade",
-        "Idosos",
-        "Impossibilidade humana"
+        "Velhice",
+        "Ação divina"
       ],
       "personagens": [
         "Zacarias",
@@ -114,72 +125,79 @@
       ]
     },
     "8": {
-      "parafrase": "Ora, aconteceu que, quando Zacarias exercia o sacerdócio diante de Deus segundo a ordem do seu turno,",
+      "parafrase": "Certa ocasião, enquanto Zacarias cumpria suas funções sacerdotais perante Deus na semana destinada ao seu grupo,",
       "referencias": [
-        "1 Crônicas 24:10"
+        "1 Crônicas 24:19",
+        "2 Crônicas 8:14"
       ],
-      "comentario": "'Aconteceu' (egeneto) — fórmula narrativa típica de Lucas que imita a LXX. O turno de Abias servia duas vezes por ano, por uma semana cada vez. O sorteio era o único momento em que a maioria dos sacerdotes chegava perto do altar do incenso.",
+      "comentario": "Cada um dos 24 turnos sacerdotais servia no templo de Jerusalém por uma semana, duas vezes ao ano, além das grandes festas de peregrinação em que todos colaboravam.",
       "temas": [
-        "Turno sacerdotal",
-        "Sorteio",
-        "Templo"
+        "Serviço no templo",
+        "Liturgia sacerdotal"
       ],
       "personagens": [
         "Zacarias"
       ]
     },
     "9": {
-      "parafrase": "coube-lhe, segundo o costume sacerdotal, entrar no santuário do Senhor para queimar o incenso.",
+      "parafrase": "foi escolhido mediante sorteio, conforme a prática dos sacerdotes, para ingressar no recinto sagrado do Senhor e oferecer o incenso;",
       "referencias": [
-        "Êxodo 30:7-8",
-        "Salmos 141:2"
+        "Êxodo 30:7",
+        "Êxodo 30:8",
+        "1 Crônicas 24:5"
       ],
-      "comentario": "O queimar do incenso era o serviço mais próximo da presença de Deus — no Lugar Santo, ao lado do véu. Sorteava-se porque era privilégio cobiçado; um sacerdote poderia esperar a vida toda sem nunca ganhar o sorteio.",
+      "comentario": "Devido ao grande número de sacerdotes no primeiro século, o privilégio de queimar o incenso no Lugar Santo era sorteado e normalmente cabia a um sacerdote apenas uma vez em toda a vida.",
       "temas": [
-        "Incenso",
-        "Lugar Santo",
-        "Sorteio"
+        "Oferta de incenso",
+        "Santuário"
       ],
-      "personagens": []
+      "personagens": [
+        "Zacarias"
+      ]
     },
     "10": {
-      "parafrase": "E toda a multidão do povo estava orando do lado de fora no momento do incenso.",
+      "parafrase": "enquanto isso ocorria no interior, uma grande quantidade de fiéis aguardava do lado de fora, dedicada à oração.",
       "referencias": [
         "Salmos 141:2",
-        "Apocalipse 8:3-4"
+        "Apocalipse 8:3",
+        "Apocalipse 8:4"
       ],
-      "comentario": "A oferta do incenso era acompanhada de oração coletiva — o incenso subia como símbolo das orações subindo a Deus (Ap 8:3-4). A multidão aguardava do lado de fora enquanto Zacarias entrava no santuário.",
+      "comentario": "A queima diária do incenso acontecia pela manhã e à tarde, simbolizando as orações do povo subindo à presença de Deus. Os adoradores ficavam nos pátios externos em silêncio e prece.",
       "temas": [
-        "Oração coletiva",
-        "Incenso como oração",
-        "Multidão"
+        "Oração comunitária",
+        "Adoração no templo"
       ],
-      "personagens": []
+      "personagens": [
+        "Multidão do povo"
+      ]
     },
     "11": {
-      "parafrase": "Apareceu-lhe então um anjo do Senhor, em pé, à direita do altar do incenso.",
+      "parafrase": "De repente, um mensageiro angelical do Senhor manifestou-se a ele, parado ao lado direito do altar onde se queimava o incenso.",
       "referencias": [
-        "Daniel 8:16",
-        "Juízes 13:3"
+        "Êxodo 30:1",
+        "Juízes 6:12",
+        "Atos 7:30"
       ],
-      "comentario": "A aparição do anjo no Templo durante o serviço mais sagrado é teofania no coração da religiosidade judaica. 'À direita' é posição de honra e favor. O padrão de aparição angélica (perturbação, 'não temas', mensagem) é comum nas Escrituras.",
+      "comentario": "O altar do incenso ficava no Lugar Santo, diante do véu que separava o Lugar Santíssimo. Após séculos sem profecia registrada nas Escrituras hebraicas, a aparição angelical no coração do templo inaugura um novo tempo de revelação.",
       "temas": [
-        "Aparição angélica",
-        "Altar do incenso",
-        "Teofania"
+        "Aparição angelical",
+        "Revelação divina"
       ],
-      "personagens": []
+      "personagens": [
+        "Zacarias",
+        "Anjo do Senhor"
+      ]
     },
     "12": {
-      "parafrase": "Ao vê-lo, Zacarias ficou perturbado, e o temor se apoderou dele.",
+      "parafrase": "Ao enxergá-lo, Zacarias ficou profundamente abalado e foi tomado por grande pavor.",
       "referencias": [
-        "Juízes 6:22",
-        "Daniel 10:7"
+        "Juízes 13:22",
+        "Daniel 10:7",
+        "Lucas 2:9"
       ],
-      "comentario": "A reação de terror diante do sagrado é constante nas Escrituras (Jz 6:22; Dn 10:7; Is 6:5). Não é fraqueza, mas resposta apropriada à presença do numinoso.",
+      "comentario": "O espanto e o temor são reações recorrentes nas Escrituras quando seres humanos se deparam com mensageiros celestiais, evidenciando o contraste entre a fragilidade humana e a santidade divina.",
       "temas": [
-        "Terror sagrado",
-        "Presença divina",
+        "Temor diante do sagrado",
         "Reação humana"
       ],
       "personagens": [
@@ -187,667 +205,742 @@
       ]
     },
     "13": {
-      "parafrase": "Mas o anjo lhe disse: 'Não temas, Zacarias; a tua oração foi ouvida, e Isabel, tua esposa, te dará um filho, e o chamarás João.'",
+      "parafrase": "O anjo, contudo, acalmou-o dizendo: Não tenhas medo, Zacarias, pois Deus atendeu à tua súplica; tua esposa Isabel terá um menino, e tu lhe porás o nome de João.",
       "referencias": [
+        "Daniel 10:12",
         "Gênesis 17:19",
-        "1 Samuel 1:17"
+        "Lucas 1:60"
       ],
-      "comentario": "'Não temas' é a fórmula de encorajamento angélico. 'A tua oração foi ouvida' — Zacarias havia orado por filho; Deus responde depois de décadas. O nome João (Yôhanan em hebraico) significa 'o Senhor é gracioso'.",
+      "comentario": "A oração de Zacarias possivelmente envolvia tanto o pedido pessoal por um filho quanto a intercessão pela redenção de Israel. O nome João, do hebraico Yohanan, significa o Senhor é gracioso.",
       "temas": [
-        "Não temas",
         "Oração respondida",
-        "Nome João"
+        "Anúncio de nascimento",
+        "Graça divina"
       ],
       "personagens": [
-        "Zacarias"
+        "Anjo do Senhor",
+        "Zacarias",
+        "Isabel",
+        "João"
       ]
     },
     "14": {
-      "parafrase": "'Ele será para ti motivo de alegria e regozijo, e muitos se regozijarão com o seu nascimento,'",
+      "parafrase": "Esse acontecimento trará imensa satisfação e júbilo ao teu coração, e muitas outras pessoas festejarão quando ele nascer.",
       "referencias": [
-        "Isaías 9:3",
-        "Jó 3:29"
+        "Lucas 1:58",
+        "Provérbios 23:24"
       ],
-      "comentario": "A alegria pelo nascimento de João não é apenas de Zacarias — é coletiva. O precursor traz alegria antes mesmo do que anuncia. João Batista, o austero pregador do deserto, nasce em alegria.",
+      "comentario": "A alegria não se restringirá ao âmbito familiar de Zacarias e Isabel, mas alcançará muitos em Israel, pois o nascimento de João marca o início do cumprimento das esperanças messiânicas.",
       "temas": [
-        "Alegria coletiva",
-        "Nascimento significativo"
-      ],
-      "personagens": []
-    },
-    "15": {
-      "parafrase": "'porque ele será grande diante do Senhor, não beberá vinho nem bebida fermentada, e será cheio do espírito santo, já desde o ventre da mãe.'",
-      "referencias": [
-        "Números 6:3",
-        "Juízes 13:4-5"
-      ],
-      "comentario": "A abstinência de vinho evoca o voto nazireano (Nm 6) e o nascimento de Sansão (Jz 13:4-5). 'Cheio do espírito santo desde o ventre' é único — João está ungido para a missão antes mesmo de nascer. 'Grande diante do Senhor' é a maior grandeza possível.",
-      "temas": [
-        "Nazireano",
-        "Espírito santo desde o ventre",
-        "Grandeza"
-      ],
-      "personagens": []
-    },
-    "16": {
-      "parafrase": "'E converterá muitos dos filhos de Israel ao Senhor, seu Deus.'",
-      "referencias": [
-        "Malaquias 4:5-6",
-        "Lucas 3:3"
-      ],
-      "comentario": "O propósito de João é preparatório e restaurador: trazer Israel de volta a Deus. 'Seus filhos de Israel' — João ministrará dentro do próprio povo, não além dele.",
-      "temas": [
-        "Conversão de Israel",
-        "Missão preparatória",
-        "Restauração"
-      ],
-      "personagens": []
-    },
-    "17": {
-      "parafrase": "'Ele irá na frente do Senhor com o espírito e o poder de Elias, para voltar o coração dos pais aos filhos e os desobedientes à sabedoria dos justos, e preparar para o Senhor um povo bem disposto.'",
-      "referencias": [
-        "Malaquias 4:5-6",
-        "Isaías 40:3"
-      ],
-      "comentario": "Citação quase direta de Ml 4:5-6, onde Elias precede o 'grande e terrível dia do Senhor'. João não é Elias reencarnado, mas atua com o mesmo espírito e poder. 'Voltar o coração dos pais aos filhos' — restauração de relações familiares como sinal de renovação social mais ampla.",
-      "temas": [
-        "Espírito de Elias",
-        "Ml 4:5-6",
-        "Povo preparado"
-      ],
-      "personagens": []
-    },
-    "18": {
-      "parafrase": "Então Zacarias perguntou ao anjo: 'Como saberei isso? Pois eu sou velho e minha esposa é de idade avançada.'",
-      "referencias": [
-        "Gênesis 15:8",
-        "Gênesis 17:17"
-      ],
-      "comentario": "A pergunta de Zacarias é paralela à de Abraão (Gn 15:8) e Maria (v. 34) — mas a resposta será diferente. Abraão e Maria recebem sinais; Zacarias recebe julgamento. A diferença pode estar no tom: Zacarias pede prova da impossibilidade; Maria pede entendimento do como.",
-      "temas": [
-        "Dúvida",
-        "Velhice",
-        "Pedido de sinal"
+        "Alegria",
+        "Esperança de Israel"
       ],
       "personagens": [
-        "Zacarias"
+        "Zacarias",
+        "João"
+      ]
+    },
+    "15": {
+      "parafrase": "Ele terá grande importância diante do Senhor, jamais consumirá vinho ou qualquer bebida fermentada e será preenchido pelo espírito santo ainda no útero de sua mãe.",
+      "referencias": [
+        "Números 6:3",
+        "Juízes 13:4",
+        "Jeremias 1:5",
+        "Lucas 7:28"
+      ],
+      "comentario": "A abstinência de bebidas alcoólicas lembra o voto de nazireado descrito em Números 6 e a consagração de Sansão e Samuel. Ser cheio do espírito santo desde o ventre indica capacitação divina especial desde o início de sua existência.",
+      "temas": [
+        "Consagração",
+        "Ação do espírito santo",
+        "Chamado profético"
+      ],
+      "personagens": [
+        "João"
+      ]
+    },
+    "16": {
+      "parafrase": "Por meio de sua missão, conduzirá numerosos israelitas de volta ao Senhor, o Deus deles.",
+      "referencias": [
+        "Malaquias 2:6",
+        "Lucas 3:3",
+        "Mateus 3:5"
+      ],
+      "comentario": "A tarefa central de João será promover o arrependimento e a reconciliação espiritual em Israel, reconduzindo o povo à fidelidade à aliança com Deus.",
+      "temas": [
+        "Arrependimento",
+        "Conversão",
+        "Restauração de Israel"
+      ],
+      "personagens": [
+        "João",
+        "Filhos de Israel"
+      ]
+    },
+    "17": {
+      "parafrase": "Ele avançará à frente do Senhor revestido da mesma disposição e força de Elias, para reconciliar pais e filhos, levar os rebeldes à sabedoria dos íntegros e deixar pronto para o Senhor um povo bem disposto.",
+      "referencias": [
+        "Malaquias 4:5",
+        "Malaquias 4:6",
+        "Isaías 40:3",
+        "Mateus 11:14"
+      ],
+      "comentario": "O anjo cita diretamente a profecia final de Malaquias. João não seria a reencarnação literal de Elias, mas atuaria no mesmo espírito e poder profético, preparando espiritualmente o povo para a vinda do Senhor.",
+      "temas": [
+        "Ministério de Elias",
+        "Reconciliação familiar",
+        "Preparação espiritual"
+      ],
+      "personagens": [
+        "João",
+        "Elias"
+      ]
+    },
+    "18": {
+      "parafrase": "Zacarias então indagou ao mensageiro: De que maneira posso ter certeza disso, visto que já estou idoso e minha esposa também tem muitos anos de vida?",
+      "referencias": [
+        "Gênesis 15:8",
+        "Gênesis 17:17",
+        "Juízes 6:36"
+      ],
+      "comentario": "A pergunta de Zacarias assemelha-se à de Abraão em Gênesis 17, mas revela incredulidade diante de uma promessa clara entregue no próprio santuário. Ele pede uma prova material em vez de confiar na palavra recebida.",
+      "temas": [
+        "Dúvida",
+        "Limitação humana"
+      ],
+      "personagens": [
+        "Zacarias",
+        "Isabel"
       ]
     },
     "19": {
-      "parafrase": "Respondeu-lhe o anjo: 'Eu sou Gabriel, que assisto diante de Deus; fui enviado a falar-te e a anunciar-te estas boas novas.'",
+      "parafrase": "O anjo lhe replicou: Eu me chamo Gabriel, sirvo continuamente na presença de Deus e recebi a incumbência de falar contigo e anunciar-te esta boa notícia.",
       "referencias": [
         "Daniel 8:16",
-        "Daniel 9:21"
+        "Daniel 9:21",
+        "Lucas 1:26"
       ],
-      "comentario": "Gabriel é um dos poucos anjos nomeados nas Escrituras (Dn 8:16; 9:21). 'Que assisto diante de Deus' — posição de serviço imediato ao trono divino, a mais alta. A identificação do anjo reforça a autoridade da mensagem.",
+      "comentario": "Gabriel é o mesmo mensageiro celestial que apareceu ao profeta Daniel para explicar visões sobre o tempo do fim e a vinda do Messias. Sua identificação reforça a autoridade divina da mensagem anunciada.",
       "temas": [
-        "Gabriel",
-        "Presença diante de Deus",
-        "Autoridade da mensagem"
+        "Autoridade divina",
+        "Boas-novas"
       ],
       "personagens": [
-        "Gabriel"
+        "Gabriel",
+        "Zacarias"
       ]
     },
     "20": {
-      "parafrase": "'E eis que ficarás mudo e sem poder falar até ao dia em que estas coisas se cumpram, porque não acreditaste nas minhas palavras, que se cumprirão a seu tempo.'",
+      "parafrase": "Por isso, perderás a capacidade de falar e permanecerás em silêncio até o dia em que tudo isso se concretize, já que não deste crédito às minhas palavras, que certamente se realizarão no momento determinado.",
       "referencias": [
         "Ezequiel 3:26",
-        "Lucas 1:64"
+        "Lucas 1:64",
+        "Números 20:12"
       ],
-      "comentario": "O silêncio é consequência da incredulidade — não castigo arbitrário, mas sinal. O mutismo de Zacarias será testemunho para os que esperavam do lado de fora. 'A seu tempo' — as palavras de Deus têm tempo próprio.",
+      "comentario": "A mudez temporária de Zacarias serve ao mesmo tempo como disciplina pela incredulidade e como sinal concreto de que a promessa divina é irrevogável e se cumprirá no tempo devido.",
       "temas": [
-        "Mutismo como sinal",
-        "Incredulidade",
-        "Tempo de Deus"
+        "Disciplina divina",
+        "Fidelidade da promessa"
       ],
       "personagens": [
+        "Gabriel",
         "Zacarias"
       ]
     },
     "21": {
-      "parafrase": "O povo estava esperando por Zacarias e se admirava com a demora no santuário.",
+      "parafrase": "Do lado de fora, a multidão aguardava o retorno de Zacarias e estranhava a demora prolongada dele no interior do santuário.",
       "referencias": [
-        "Lucas 1:9-10"
+        "Números 6:24",
+        "Levítico 16:17"
       ],
-      "comentario": "O serviço do incenso não devia demorar — um sacerdote que ficava longo tempo no Lugar Santo era motivo de alarme, pois poderia ter morrido (como acontecia se entrasse em estado inadequado). A demora prenunciava algo.",
+      "comentario": "O sacerdote que oferecia o incenso costumava sair rapidamente para não gerar apreensão entre o povo, que temia que algum erro ritual pudesse ter provocado juízo dentro do Lugar Santo.",
       "temas": [
-        "Espera do povo",
-        "Admiração",
-        "Demora suspeita"
-      ],
-      "personagens": []
-    },
-    "22": {
-      "parafrase": "Mas quando saiu, não conseguia falar com eles; e entenderam que havia tido uma visão no santuário. E ele fazia sinais com as mãos e continuava mudo.",
-      "referencias": [
-        "Daniel 10:15",
-        "Ezequiel 24:27"
-      ],
-      "comentario": "O mutismo visível confirmou a visão. Zacarias comunicava por acenos — forma de comunicação que ao mesmo tempo revelava e escondia. A cena combina o maravilhoso e o humano.",
-      "temas": [
-        "Comunicação por sinais",
-        "Visão confirmada",
-        "Mutismo"
+        "Expectativa do povo",
+        "Ritual do templo"
       ],
       "personagens": [
-        "Zacarias"
+        "Zacarias",
+        "Multidão do povo"
+      ]
+    },
+    "22": {
+      "parafrase": "Quando enfim apareceu, não conseguia pronunciar nenhuma palavra; assim, o povo compreendeu que ele havia presenciado uma manifestação sobrenatural ali dentro, enquanto ele se comunicava apenas por gestos e seguia sem voz.",
+      "referencias": [
+        "Lucas 1:62",
+        "Números 6:23"
+      ],
+      "comentario": "Era costume que o sacerdote, ao sair, participasse da bênção sacerdotal sobre a congregação. A incapacidade de falar deixou evidente aos presentes que algo extraordinário ocorrera no santuário.",
+      "temas": [
+        "Sinal miraculoso",
+        "Visão no templo"
+      ],
+      "personagens": [
+        "Zacarias",
+        "Multidão do povo"
       ]
     },
     "23": {
-      "parafrase": "Quando se completaram os dias do seu serviço, ele voltou para casa.",
+      "parafrase": "Assim que concluiu o período de seu serviço sacerdotal, ele retornou à sua residência.",
       "referencias": [
-        "1 Crônicas 24:19"
+        "2 Reis 11:5",
+        "1 Crônicas 9:25"
       ],
-      "comentario": "O turno de serviço tinha duração definida. Mesmo após a experiência extraordinária, Zacarias cumpriu o restante de sua obrigação litúrgica antes de partir.",
+      "comentario": "Apesar de mudo, Zacarias permaneceu fielmente até o fim de sua semana de serviço no templo antes de regressar à sua casa na região montanhosa da Judeia.",
       "temas": [
-        "Fidelidade ao dever",
-        "Fim do turno",
-        "Retorno"
+        "Fidelidade no serviço",
+        "Retorno ao lar"
       ],
       "personagens": [
         "Zacarias"
       ]
     },
     "24": {
-      "parafrase": "Depois daqueles dias, Isabel, sua esposa, concebeu e ficou reclusa por cinco meses, dizendo:",
+      "parafrase": "Algum tempo depois, sua esposa Isabel ficou grávida e preferiu manter-se recolhida durante cinco meses, declarando:",
       "referencias": [
-        "Gênesis 25:21",
-        "1 Samuel 1:20"
+        "Gênesis 21:1",
+        "Gênesis 21:2"
       ],
-      "comentario": "A concepção é registrada com discrição. Isabel escolheu o recolhimento por cinco meses — talvez para guardar o segredo até que a gravidez fosse visível, talvez por gratidão em silêncio antes de compartilhar.",
+      "comentario": "O recolhimento de Isabel por cinco meses permitiu-lhe meditar em gratidão sobre a obra de Deus em sua vida e aguardar que a gravidez se tornasse visível e inquestionável.",
       "temas": [
-        "Concepção de Isabel",
-        "Recolhimento",
-        "Silêncio contemplativo"
+        "Cumprimento da promessa",
+        "Recolhimento"
       ],
       "personagens": [
         "Isabel"
       ]
     },
     "25": {
-      "parafrase": "'Assim agiu o Senhor comigo nos dias em que se dignou olhar para mim, para tirar o meu opróbrio diante dos homens.'",
+      "parafrase": "Foi isso que o Senhor realizou em meu favor, olhando para mim com bondade a fim de remover a vergonha que eu carregava diante das pessoas.",
       "referencias": [
         "Gênesis 30:23",
-        "1 Samuel 1:11"
+        "1 Samuel 1:6",
+        "Isaías 4:1"
       ],
-      "comentario": "Isabel usa a linguagem de Raquel (Gn 30:23) e Ana (1Sm 1:11). A esterilidade era sentida como desonra social no mundo antigo. O que Isabel celebra não é apenas o filho, mas o olhar de Deus que a viu.",
+      "comentario": "Na cultura israelita antiga, a esterilidade era frequentemente vista como motivo de tristeza e constrangimento social. Isabel reconhece a gravidez como ato direto de misericórdia de Deus.",
       "temas": [
-        "Opróbrio removido",
-        "Olhar de Deus",
-        "Gratidão"
+        "Misericórdia de Deus",
+        "Restauração da honra"
       ],
       "personagens": [
         "Isabel"
       ]
     },
     "26": {
-      "parafrase": "No sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia chamada Nazaré,",
+      "parafrase": "Quando Isabel estava no sexto mês de gestação, Deus enviou o anjo Gabriel a Nazaré, um povoado situado na Galileia,",
       "referencias": [
         "Lucas 1:19",
-        "Jó 1:46"
+        "Mateus 2:23",
+        "João 1:46"
       ],
-      "comentario": "O paralelo estrutural é preciso: o mesmo anjo, o mesmo Deus que envia, mas agora para a periferia religiosa — Nazaré na Galileia, longe de Jerusalém e do Templo. 'No sexto mês' da gravidez de Isabel liga as duas narrativas.",
+      "comentario": "O cenário muda do centro religioso de Jerusalém para Nazaré, uma pequena vila obscura na Galileia, nunca mencionada no Antigo Testamento. Esse contraste ressalta a preferência de Deus em agir por meios humildes.",
       "temas": [
-        "Gabriel enviado de novo",
-        "Nazaré",
-        "Galileia"
+        "Anunciação",
+        "Humildade geográfica"
       ],
       "personagens": [
         "Gabriel"
       ]
     },
     "27": {
-      "parafrase": "a uma virgem prometida em casamento a um homem chamado José, da casa de Davi; e o nome da virgem era Maria.",
+      "parafrase": "para visitar uma jovem virgem chamada Maria, que estava comprometida em casamento com um homem chamado José, descendente da linhagem de Davi.",
       "referencias": [
         "Isaías 7:14",
-        "Mateus 1:18"
+        "Mateus 1:18",
+        "Lucas 2:4"
       ],
-      "comentario": "Lucas identifica Maria pelo estado civil (virgem, desposada) e pela linhagem do noivo (casa de Davi). O desposório (erusin) judaico era contrato legalmente vinculante — Maria era juridicamente esposa de José, embora não vivessem juntos.",
+      "comentario": "O noivado judaico da época já possuía força legal semelhante ao casamento, embora o casal ainda não coabitasse. A descendência davídica de José é crucial para o direito legal de Jesus ao trono de Davi.",
       "temas": [
-        "Maria",
-        "José",
-        "Casa de Davi"
+        "Linhagem de Davi",
+        "Virgindade de Maria"
       ],
       "personagens": [
         "Maria",
-        "José"
+        "José",
+        "Davi"
       ]
     },
     "28": {
-      "parafrase": "O anjo entrou onde ela estava e disse: 'Alegra-te, cheia de graça! O Senhor está contigo.'",
+      "parafrase": "Ao entrar no local onde ela se encontrava, o mensageiro a saudou: Alegra-te, mulher grandemente abençoada! O Senhor está ao teu lado.",
       "referencias": [
         "Juízes 6:12",
-        "Sofonias 3:14-17"
+        "Sofonias 3:14",
+        "Zacarias 9:9"
       ],
-      "comentario": "'Cheia de graça' (kecharitōmenē) — participio perfeito passivo: aquela que foi e continua sendo favorecida por Deus. É qualificação recebida, não conquistada. 'O Senhor está contigo' é saudação da aliança (Jz 6:12 — a mesma a Gideão).",
+      "comentario": "A expressão muito favorecida indica que Maria é objeto da graça gratuita de Deus, não fonte dela. A promessa de que o Senhor está com ela ecoa o chamado de figuras bíblicas como Gideão e Moisés.",
       "temas": [
-        "Cheia de graça",
-        "Presença de Deus",
-        "Saudação"
+        "Graça divina",
+        "Presença de Deus"
       ],
       "personagens": [
-        "Maria",
-        "Gabriel"
+        "Gabriel",
+        "Maria"
       ]
     },
     "29": {
-      "parafrase": "Mas ela, perturbada com essas palavras, pôs-se a considerar que tipo de saudação seria aquela.",
+      "parafrase": "Ao escutar aquelas palavras, Maria ficou bastante inquieta e começou a refletir sobre o sentido daquela saudação incomum.",
       "referencias": [
+        "Lucas 1:12",
         "Lucas 2:19"
       ],
-      "comentario": "Maria não ficou perturbada com o anjo (como Zacarias ficou — v. 12), mas com as palavras. A distinção é sutil mas relevante: Maria reflete sobre o significado, não recua do encontro. 'Pôs-se a considerar' — deliberação interior, característica marcante de Maria em Lucas.",
+      "comentario": "Diferente de Zacarias, que se assustou com a visão, Lucas destaca que Maria ficou intrigada com o conteúdo da saudação, demonstrando desde o início uma postura ponderada e reflexiva.",
       "temas": [
-        "Perturbação de Maria",
         "Reflexão",
-        "Significado das palavras"
+        "Humildade"
       ],
       "personagens": [
         "Maria"
       ]
     },
     "30": {
-      "parafrase": "O anjo lhe disse: 'Maria, não temas; pois achaste graça diante de Deus.'",
+      "parafrase": "O anjo, porém, a tranquilizou: Não tenhas receio, Maria, pois encontraste favor diante de Deus.",
       "referencias": [
-        "Lucas 1:13",
-        "Gênesis 6:8"
+        "Gênesis 6:8",
+        "Êxodo 33:17",
+        "Lucas 1:13"
       ],
-      "comentario": "A fórmula 'não temas' repete-se (v. 13 para Zacarias). 'Achaste graça diante de Deus' — encontrou favor, como Noé (Gn 6:8) e Moisés (Êx 33:17). É declaração de eleição, não de mérito.",
+      "comentario": "Encontrar graça diante de Deus é uma fórmula clássica do Antigo Testamento que expressa escolha soberana e benevolência divina para o cumprimento de um propósito específico.",
       "temas": [
-        "Não temas",
-        "Graça de Deus",
-        "Eleição"
+        "Favor divino",
+        "Encorajamento"
       ],
       "personagens": [
+        "Gabriel",
         "Maria"
       ]
     },
     "31": {
-      "parafrase": "'Eis que conceberás e darás à luz um filho, e o chamarás pelo nome de Jesus.'",
+      "parafrase": "Sabe que ficarás grávida e darás à luz um menino, a quem deverás dar o nome de Jesus.",
       "referencias": [
         "Isaías 7:14",
-        "Mateus 1:21"
+        "Mateus 1:21",
+        "Lucas 2:21"
       ],
-      "comentario": "A estrutura do anúncio ecoa Is 7:14 (conceberás e darás à luz). O nome Jesus (Iēsous em grego, Yeshua em hebraico) significa 'o Senhor salva' — cumprimento do nome no que virá a ser.",
+      "comentario": "O nome Jesus corresponde ao hebraico Yeshua ou Josué, que significa o Senhor salva. Ele resume a missão redentora da criança que nasceria de Maria.",
       "temas": [
-        "Anúncio do nascimento",
-        "Is 7:14",
-        "Nome Jesus"
-      ],
-      "personagens": []
-    },
-    "32": {
-      "parafrase": "'Ele será grande e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu pai;'",
-      "referencias": [
-        "2 Samuel 7:12-16",
-        "Isaías 9:6-7"
-      ],
-      "comentario": "'Grande' — como João (v. 15), mas enquanto João é 'grande diante do Senhor', Jesus simplesmente 'será grande' — sem qualificação, absoluto. 'Filho do Altíssimo' é título divino. O trono de Davi aponta para 2Sm 7:12-16 — a aliança davídica.",
-      "temas": [
-        "Filho do Altíssimo",
-        "Trono de Davi",
-        "2Sm 7"
-      ],
-      "personagens": []
-    },
-    "33": {
-      "parafrase": "'e reinará para sempre sobre a casa de Jacó, e o seu reino não terá fim.'",
-      "referencias": [
-        "Isaías 9:7",
-        "Daniel 7:14"
-      ],
-      "comentario": "Dois aspectos da realeza: escopo (casa de Jacó — Israel, e por extensão toda a humanidade) e duração (sem fim). Dn 7:14 e Is 9:7 prometiam exatamente isso para o ungido final de Deus.",
-      "temas": [
-        "Reino eterno",
-        "Casa de Jacó",
-        "Dn 7:14"
-      ],
-      "personagens": []
-    },
-    "34": {
-      "parafrase": "Então Maria disse ao anjo: 'Como se fará isso, visto que não tenho relações com homem algum?'",
-      "referencias": [
-        "Lucas 1:18",
-        "Gênesis 18:14"
-      ],
-      "comentario": "A pergunta de Maria é sobre o como, não sobre a possibilidade — contraste com Zacarias, que perguntou como saberia (pedindo prova). Maria aceita o que foi dito e pergunta sobre o mecanismo. É fé buscando entendimento.",
-      "temas": [
-        "Pergunta de fé",
-        "Como será",
-        "Contraste com Zacarias"
+        "Nascimento de Jesus",
+        "Salvação"
       ],
       "personagens": [
-        "Maria"
+        "Gabriel",
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "32": {
+      "parafrase": "Ele será extraordinário e receberá o título de Filho do Altíssimo; o Senhor Deus lhe entregará o trono de Davi, seu antepassado,",
+      "referencias": [
+        "2 Samuel 7:12",
+        "2 Samuel 7:13",
+        "Salmos 2:7",
+        "Isaías 9:6"
+      ],
+      "comentario": "O anúncio liga diretamente Jesus à aliança davídica de 2 Samuel 7. O título Filho do Altíssimo identifica o Messias prometido que herda a autoridade real concedida por Deus.",
+      "temas": [
+        "Aliança davídica",
+        "Filho do Altíssimo",
+        "Realeza messiânica"
+      ],
+      "personagens": [
+        "Jesus",
+        "Davi"
+      ]
+    },
+    "33": {
+      "parafrase": "e ele governará eternamente sobre o povo descendente de Jacó, sem que o seu reino jamais chegue ao fim.",
+      "referencias": [
+        "2 Samuel 7:16",
+        "Isaías 9:7",
+        "Daniel 7:14",
+        "Miquéias 4:7"
+      ],
+      "comentario": "Enquanto todos os reinos terrenos são transitórios, o governo do Messias é eterno, cumprindo as profecias de Daniel 7 e Isaías 9 sobre um domínio perpétuo de justiça e paz.",
+      "temas": [
+        "Reino eterno",
+        "Promessa messiânica"
+      ],
+      "personagens": [
+        "Jesus",
+        "Jacó"
+      ]
+    },
+    "34": {
+      "parafrase": "Maria então perguntou ao mensageiro: De que maneira isso acontecerá, se eu nunca tive relações com nenhum homem?",
+      "referencias": [
+        "Mateus 1:18",
+        "Lucas 1:27"
+      ],
+      "comentario": "A pergunta de Maria não nasce de incredulidade, como no caso de Zacarias, mas do desejo sincero de entender como a promessa se realizaria, uma vez que ela era virgem e ainda não vivia com José.",
+      "temas": [
+        "Concepção virginal",
+        "Busca de entendimento"
+      ],
+      "personagens": [
+        "Maria",
+        "Gabriel"
       ]
     },
     "35": {
-      "parafrase": "Respondeu-lhe o anjo: 'O espírito santo descerá sobre ti, e o poder do Altíssimo te envolverá com a sua sombra; por isso, o ente santo que nascerá será chamado Filho de Deus.'",
+      "parafrase": "O anjo lhe esclareceu: O espírito santo virá sobre ti, e a força do Altíssimo te cobrirá com sua sombra; por essa razão, a criança santa que vai nascer será chamada Filho de Deus.",
       "referencias": [
+        "Gênesis 1:2",
         "Êxodo 40:35",
-        "Isaías 32:15"
+        "Salmos 2:7",
+        "Mateus 1:20"
       ],
-      "comentario": "A 'sombra do Altíssimo' evoca a nuvem que cobriu o tabernáculo em Êx 40:35 — presença divina que envolve e consagra. O texto não descreve mecanismo biológico; descreve ato criador de Deus. 'Filho de Deus' é título que identifica Jesus em relação a Deus, não formulação de duas naturezas.",
+      "comentario": "O anjo usa paralelismo poético típico do Antigo Testamento: o espírito santo corresponde ao poder do Altíssimo, evocando a nuvem da presença divina que cobria o tabernáculo em Êxodo 40. É por causa dessa concepção milagrosa operada por Deus que o menino santo é chamado Filho de Deus.",
       "temas": [
-        "Espírito santo",
-        "Sombra do Altíssimo",
+        "Concepção pelo espírito santo",
+        "Poder do Altíssimo",
         "Filho de Deus"
       ],
-      "personagens": []
+      "personagens": [
+        "Gabriel",
+        "Maria",
+        "Jesus"
+      ]
     },
     "36": {
-      "parafrase": "'E Isabel, tua parenta, também concebeu um filho na sua velhice; este é já o sexto mês para aquela que chamavam estéril,'",
+      "parafrase": "Além disso, tua parenta Isabel também engravidou de um menino mesmo na velhice, e aquela que todos consideravam estéril já entrou no sexto mês de gestação.",
       "referencias": [
         "Lucas 1:7",
         "Lucas 1:24"
       ],
-      "comentario": "O anjo oferece a gravidez de Isabel como sinal — não como prova exigida, mas como encorajamento oferecido. As duas concepções miraculosas se correspondem e se iluminam mutuamente.",
+      "comentario": "Sem que Maria tivesse pedido uma prova, Gabriel lhe oferece graciosamente o sinal da gravidez de Isabel, confirmando que Deus já estava operando maravilhas na própria família dela.",
       "temas": [
-        "Isabel como sinal",
-        "Gravidez miraculosa",
-        "Ligação das histórias"
+        "Sinal divino",
+        "Vínculo familiar"
       ],
       "personagens": [
-        "Isabel"
+        "Isabel",
+        "Maria",
+        "Gabriel"
       ]
     },
     "37": {
-      "parafrase": "'porque para Deus nada é impossível.'",
+      "parafrase": "Pois nenhuma palavra ou promessa vinda de Deus deixará de se cumprir por ser impossível.",
       "referencias": [
         "Gênesis 18:14",
-        "Jeremias 32:17"
+        "Jeremias 32:17",
+        "Lucas 18:27"
       ],
-      "comentario": "Eco de Gn 18:14 — a pergunta retórica para Sara: 'Será que alguma coisa é difícil demais para o Senhor?' A resposta aqui é declaração positiva: nenhuma palavra de Deus ficará sem poder de realização.",
+      "comentario": "A declaração ecoa a resposta de Deus a Abraão e Sara em Gênesis 18:14. Toda promessa divina carrega em si mesma o poder de Deus para torná-la realidade.",
       "temas": [
         "Onipotência de Deus",
-        "Nada impossível",
-        "Gn 18:14"
-      ],
-      "personagens": []
-    },
-    "38": {
-      "parafrase": "Então disse Maria: 'Eis aqui a serva do Senhor; faça-se em mim conforme a tua palavra.' E o anjo se retirou.",
-      "referencias": [
-        "1 Samuel 1:11",
-        "Salmos 116:16"
-      ],
-      "comentario": "A resposta de Maria é o modelo de fé receptiva — 'serva do Senhor' é título de humildade e disponibilidade. 'Faça-se em mim' é consentimento ativo, não resignação passiva. Depois que o anjo vai embora, Maria carrega sozinha a responsabilidade e o mistério.",
-      "temas": [
-        "Fiat de Maria",
-        "Serva do Senhor",
-        "Consentimento"
+        "Fidelidade divina"
       ],
       "personagens": [
-        "Maria"
+        "Gabriel"
+      ]
+    },
+    "38": {
+      "parafrase": "Maria então respondeu: Sou serva do Senhor; que aconteça comigo exatamente segundo o que disseste. E, em seguida, o anjo partiu da presença dela.",
+      "referencias": [
+        "1 Samuel 3:18",
+        "Salmos 116:16",
+        "Lucas 22:42"
+      ],
+      "comentario": "A submissão voluntária de Maria torna-se modelo de fé e discipulado. Mesmo ciente dos riscos sociais que uma gravidez antes do casamento traria, ela se coloca inteiramente à disposição da vontade de Deus.",
+      "temas": [
+        "Submissão à vontade de Deus",
+        "Fé obediente"
+      ],
+      "personagens": [
+        "Maria",
+        "Gabriel"
       ]
     },
     "39": {
-      "parafrase": "Naqueles dias Maria se levantou e foi depressa à região montanhosa, a uma cidade de Judá,",
+      "parafrase": "Logo depois desses acontecimentos, Maria aprontou-se e viajou com pressa até uma cidade localizada na região serrana de Judá,",
       "referencias": [
-        "Lucas 1:36",
-        "Josué 21:11"
+        "Josué 21:11",
+        "Lucas 1:65"
       ],
-      "comentario": "A pressa de Maria para visitar Isabel sugere tanto urgência quanto desejo de compartilhar o segredo com quem poderia entender. A região montanhosa da Judeia é onde ficava Ein Kerem, a tradição associa ao lar de Zacarias.",
+      "comentario": "A viagem de Nazaré, na Galileia, até a região montanhosa da Judeia exigia vários dias de caminhada. A pressa de Maria reflete entusiasmo e confiança na palavra do anjo sobre Isabel.",
       "temas": [
-        "Pressa de Maria",
-        "Visita a Isabel",
-        "Região montanhosa"
+        "Prontidão",
+        "Comunhão familiar"
       ],
       "personagens": [
         "Maria"
       ]
     },
     "40": {
-      "parafrase": "entrou na casa de Zacarias e saudou Isabel.",
+      "parafrase": "chegou à residência de Zacarias e cumprimentou Isabel.",
       "referencias": [
-        "Lucas 1:26-27"
+        "Lucas 1:36",
+        "Lucas 1:44"
       ],
-      "comentario": "O encontro das duas mães grávidas é o coração do capítulo — duas histórias de concepção miraculosa se encontram. A saudação de Maria desencadeia a reação de Isabel.",
+      "comentario": "O encontro das duas mulheres une os dois anúncios miraculosos do capítulo: a mãe do precursor e a mãe do Messias prometido.",
       "temas": [
-        "Encontro das mães",
-        "Saudação",
-        "Casa de Zacarias"
+        "Encontro",
+        "Hospitalidade"
       ],
       "personagens": [
         "Maria",
+        "Zacarias",
         "Isabel"
       ]
     },
     "41": {
-      "parafrase": "Quando Isabel ouviu a saudação de Maria, o bebê pulou no seu ventre; e Isabel ficou cheia do espírito santo.",
+      "parafrase": "No instante em que Isabel escutou o cumprimento de Maria, o bebê mexeu-se bruscamente em seu ventre, e ela foi tomada pelo espírito santo.",
       "referencias": [
         "Lucas 1:15",
+        "Lucas 1:67",
         "Gênesis 25:22"
       ],
-      "comentario": "O bebê que saltou é João — já 'cheio do espírito santo desde o ventre' (v. 15), reconhece a presença de Jesus antes de nascer. A cena antecipa o batismo — João reconhecendo Jesus. Isabel é preenchida pelo espírito para profetizar.",
+      "comentario": "Cumpre-se o que Gabriel dissera sobre João ser cheio do espírito santo desde o ventre. A reação da criança e a inspiração profética de Isabel confirmam a identidade do filho que Maria carregava.",
       "temas": [
-        "João reconhece Jesus",
-        "Espírito santo",
-        "Alegria no ventre"
+        "Ação do espírito santo",
+        "Reconhecimento profético"
       ],
       "personagens": [
         "Isabel",
-        "João Batista"
+        "Maria",
+        "João"
       ]
     },
     "42": {
-      "parafrase": "E exclamou em alta voz: 'Bendita és tu entre as mulheres, e bendito o fruto do teu ventre!'",
+      "parafrase": "Então ela declarou em voz bem alta: Abençoada és tu acima de todas as mulheres, e abençoada é a criança que carregas no ventre!",
       "referencias": [
         "Juízes 5:24",
-        "Deuteronômio 28:4"
+        "Deuteronômio 28:4",
+        "Lucas 11:27"
       ],
-      "comentario": "A exclamação de Isabel ecoa Jz 5:24 (Jael, 'bendita entre as mulheres'). Lucas preserva a fórmula de bênção hebraica. Isabel reconhece Maria como mãe do Senhor antes que Maria diga uma palavra sobre a gravidez.",
+      "comentario": "A exclamação de Isabel usa uma forma hebraica de bênção que reconhece o privilégio singular concedido a Maria por Deus ao ser escolhida para gerar o Messias.",
       "temas": [
-        "Bênção a Maria",
-        "Jz 5:24",
-        "Reconhecimento"
-      ],
-      "personagens": [
-        "Isabel"
-      ]
-    },
-    "43": {
-      "parafrase": "'E de onde me vem que a mãe do meu Senhor venha a mim?'",
-      "referencias": [
-        "2 Samuel 6:9",
-        "Salmos 24:1"
-      ],
-      "comentario": "Isabel chama Maria de 'mãe do meu Senhor' — o título mais explícito do capítulo sobre a identidade de Jesus. Ecoa 2Sm 6:9 (Davi diante da arca: 'Como virá a mim a arca do Senhor?'). Maria é apresentada como a nova arca que carrega a presença divina.",
-      "temas": [
-        "Mãe do Senhor",
-        "2Sm 6:9",
-        "Reconhecimento de Isabel"
+        "Bênção",
+        "Louvor profético"
       ],
       "personagens": [
         "Isabel",
-        "Maria"
+        "Maria",
+        "Jesus"
+      ]
+    },
+    "43": {
+      "parafrase": "E como mereço tamanha honra de receber em minha casa a mãe do meu Senhor?",
+      "referencias": [
+        "2 Samuel 6:9",
+        "Salmos 110:1",
+        "Lucas 2:11"
+      ],
+      "comentario": "Guiada pelo espírito santo, Isabel chama o filho ainda não nascido de Maria de meu Senhor, ecoando o Salmo 110:1, onde Davi se refere ao Messias com esse mesmo título de soberania.",
+      "temas": [
+        "Humildade",
+        "Senhorio do Messias"
+      ],
+      "personagens": [
+        "Isabel",
+        "Maria",
+        "Jesus"
       ]
     },
     "44": {
-      "parafrase": "'Pois, logo que a voz da tua saudação chegou aos meus ouvidos, o bebê pulou de alegria no meu ventre.'",
+      "parafrase": "Afinal, assim que o som da tua saudação chegou aos meus ouvidos, o bebê saltou de contentamento no meu interior.",
       "referencias": [
         "Lucas 1:41",
-        "Jó 3:29"
+        "Malaquias 4:2"
       ],
-      "comentario": "Isabel explica o que aconteceu: a voz de Maria desencadeou a reação de João. João Batista é descrito por João evangelista como 'amigo do noivo, que se regozija com a voz do noivo' (Jo 3:29) — essa cena é a prefiguração desse papel.",
+      "comentario": "Isabel interpreta o movimento de João no ventre como um salto de alegria diante da presença do Messias, antecipando o papel de João como amigo do noivo que se alegra com a sua voz.",
       "temas": [
-        "Alegria de João",
-        "Voz de Maria",
-        "Precursor"
+        "Alegria messiânica",
+        "Testemunho de João"
       ],
       "personagens": [
-        "João Batista"
+        "Isabel",
+        "Maria",
+        "João"
       ]
     },
     "45": {
-      "parafrase": "'Bem-aventurada a que creu, pois haverá cumprimento do que lhe foi dito da parte do Senhor.'",
+      "parafrase": "Feliz é aquela que confiou, pois tudo o que lhe foi anunciado da parte do Senhor haverá de se realizar.",
       "referencias": [
         "Lucas 1:38",
-        "Hebreus 11:1"
+        "Lucas 11:28",
+        "João 20:29"
       ],
-      "comentario": "A bênção de Isabel sobre a fé de Maria é contraste implícito com Zacarias, que não creu. A bem-aventurança é por crer — a fé que diz 'faça-se em mim' antes de ver o cumprimento.",
+      "comentario": "Esta é a primeira bem-aventurança do Evangelho de Lucas. Isabel elogia Maria não apenas pela maternidade, mas sobretudo pela fé obediente, em contraste implícito com a hesitação de Zacarias.",
       "temas": [
-        "Bem-aventurança da fé",
-        "Cumprimento",
-        "Contraste com Zacarias"
+        "Bem-aventurança",
+        "Fé na promessa"
       ],
       "personagens": [
+        "Isabel",
         "Maria"
       ]
     },
     "46": {
-      "parafrase": "Então disse Maria: 'A minha alma engrandece o Senhor,'",
+      "parafrase": "Diante disso, Maria declarou: Meu ser exalta profundamente o Senhor,",
       "referencias": [
         "1 Samuel 2:1",
+        "Salmos 34:2",
         "Salmos 34:3"
       ],
-      "comentario": "Começa o Magnificat — hino de Maria composto inteiramente de ecos das Escrituras hebraicas, especialmente do cântico de Ana (1Sm 2:1-10). Lucas apresenta Maria como excelente conhecedora das Escrituras, não como camponesa ingênua.",
+      "comentario": "Inicia-se o cântico conhecido tradicionalmente como Magnificat. Profundamente enraizado nas Escrituras hebraicas, especialmente no cântico de Ana em 1 Samuel 2, o hino celebra a grandeza e a fidelidade de Deus.",
       "temas": [
-        "Magnificat",
-        "Ana",
-        "Louvor"
+        "Louvor",
+        "Adoração"
       ],
       "personagens": [
         "Maria"
       ]
     },
     "47": {
-      "parafrase": "'e o meu espírito se alegra em Deus, meu Salvador,'",
+      "parafrase": "e o meu íntimo transbordou de júbilo em Deus, que me salva,",
       "referencias": [
+        "1 Samuel 2:1",
         "Habacuque 3:18",
-        "Isaías 61:10"
+        "Salmos 35:9"
       ],
-      "comentario": "'Meu Salvador' — Maria chama Deus de Salvador pessoal, o que pressupõe que ela também precisa de salvação. O Magnificat não é auto-exaltação de Maria, mas celebração do que Deus fez.",
+      "comentario": "Alma e espírito funcionam em paralelismo poético para expressar a totalidade do ser de Maria. Ao chamar Deus de seu Salvador, Maria reconhece sua própria dependência da graça redentora divina.",
       "temas": [
-        "Deus Salvador",
-        "Alegria espiritual",
-        "Humildade"
-      ],
-      "personagens": []
-    },
-    "48": {
-      "parafrase": "'porque contemplou a humildade de sua serva. Pois desde agora todas as gerações me chamarão bem-aventurada,'",
-      "referencias": [
-        "1 Samuel 1:11",
-        "Gênesis 30:13"
-      ],
-      "comentario": "'Humildade' (tapeinōsin) — condição baixa, posição social modesta. Deus olhou para a pequenez de Maria, não para sua grandeza. A promessa de que 'todas as gerações chamarão bem-aventurada' é uma das mais notáveis do evangelho — cumprida na tradição cristã.",
-      "temas": [
-        "Humildade de Maria",
-        "Bem-aventurada por gerações",
-        "Olhar de Deus"
-      ],
-      "personagens": []
-    },
-    "49": {
-      "parafrase": "'porque o Poderoso fez grandes coisas por mim. Santo é o seu nome.'",
-      "referencias": [
-        "Deuteronômio 10:21",
-        "Salmos 111:9"
-      ],
-      "comentario": "As 'grandes coisas' (megaleia) são obra de Deus, não de Maria. A santidade do nome divino é a garantia de que o que foi prometido será cumprido — Deus não pode contradizer seu próprio caráter.",
-      "temas": [
-        "Obras de Deus",
-        "Santo é seu nome",
-        "Grandeza divina"
-      ],
-      "personagens": []
-    },
-    "50": {
-      "parafrase": "'A sua misericórdia se estende de geração em geração sobre os que o temem.'",
-      "referencias": [
-        "Salmos 103:17",
-        "Salmos 100:5"
-      ],
-      "comentario": "A misericórdia (eleos) de Deus é o tema central do Magnificat — aparecerá de novo nos vv. 54, 58, 72, 78. É a qualidade que liga as gerações e explica o que Deus está fazendo em Maria.",
-      "temas": [
-        "Misericórdia geracional",
-        "Temor de Deus",
-        "Continuidade"
-      ],
-      "personagens": []
-    },
-    "51": {
-      "parafrase": "'Exerceu o poder de seu braço; dispersou os que são arrogantes em seus pensamentos.'",
-      "referencias": [
-        "Salmos 89:10",
-        "1 Samuel 2:3"
-      ],
-      "comentario": "O 'braço de Deus' é imagem bíblica de poder redentor (Êx 6:6; Dt 4:34). A dispersão dos arrogantes é ação histórica e escatológica — Deus desfaz o que o orgulho humano construiu.",
-      "temas": [
-        "Braço de Deus",
-        "Dispersão dos arrogantes",
-        "Poder divino"
-      ],
-      "personagens": []
-    },
-    "52": {
-      "parafrase": "'Derrubou do trono os poderosos e exaltou os humildes.'",
-      "referencias": [
-        "1 Samuel 2:7-8",
-        "Jó 5:11"
-      ],
-      "comentario": "A inversão dos poderosos e humildes é tema central do evangelho de Lucas — Bem-aventuranças (6:20-26), o rico e Lázaro (16:19-31), o fariseu e o publicano (18:9-14). O Magnificat é o manifesto programático.",
-      "temas": [
-        "Inversão social",
-        "Poderosos derrubados",
-        "Humildes exaltados"
-      ],
-      "personagens": []
-    },
-    "53": {
-      "parafrase": "'Encheu de bens os famintos e despediu vazios os ricos.'",
-      "referencias": [
-        "1 Samuel 2:5",
-        "Salmos 107:9"
-      ],
-      "comentario": "O paralelo com os poderosos/humildes se repete com ricos/famintos. Lucas será o evangelista que mais enfatiza o perigo da riqueza e a bênção dos pobres (6:20, 24; 12:21; 16:19-31). O Magnificat já antecipa esse eixo.",
-      "temas": [
-        "Famintos saciados",
-        "Ricos enviados vazios",
-        "Inversão econômica"
-      ],
-      "personagens": []
-    },
-    "54": {
-      "parafrase": "'Amparou a Israel, seu servo, lembrando-se da sua misericórdia,'",
-      "referencias": [
-        "Isaías 41:8-9",
-        "Salmos 98:3"
-      ],
-      "comentario": "Israel como 'servo' de Deus é linguagem de Is 41:8-9. O amparo (antelabeto — tomar pela mão, ajudar) é gesto de Deus levantando o caído. A misericórdia é o motivo, não o mérito de Israel.",
-      "temas": [
-        "Israel como servo",
-        "Misericórdia de Deus",
-        "Amparo"
-      ],
-      "personagens": []
-    },
-    "55": {
-      "parafrase": "'como prometera a nossos pais, a Abraão e à sua descendência, para sempre.'",
-      "referencias": [
-        "Gênesis 17:7",
-        "Miquéias 7:20"
-      ],
-      "comentario": "O Magnificat encerra com a aliança abraâmica — a promessa mais fundamental das Escrituras hebraicas. O que Deus faz em Maria é cumprimento da promessa feita a Abraão, não improviso.",
-      "temas": [
-        "Aliança abraâmica",
-        "Promessa cumprida",
-        "Para sempre"
+        "Alegria em Deus",
+        "Salvação"
       ],
       "personagens": [
+        "Maria"
+      ]
+    },
+    "48": {
+      "parafrase": "pois ele voltou seu olhar para a condição simples da sua serva; por isso, de hoje em diante, todas as épocas me chamarão de feliz,",
+      "referencias": [
+        "1 Samuel 1:11",
+        "Gênesis 30:13",
+        "Salmos 138:6"
+      ],
+      "comentario": "Maria reconhece sua posição humilde e sabe que sua bem-aventurança futura decorre inteiramente daquilo que Deus realizou por intermédio dela.",
+      "temas": [
+        "Humildade",
+        "Graça de Deus"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "49": {
+      "parafrase": "visto que o Todo-Poderoso realizou maravilhas em meu favor; o seu nome é santo.",
+      "referencias": [
+        "Deuteronômio 10:21",
+        "Salmos 71:19",
+        "Salmos 111:9"
+      ],
+      "comentario": "O foco do cântico permanece totalmente em Deus: ele é o Poderoso que age com soberania e cujo caráter é perfeitamente santo e separado de toda impureza.",
+      "temas": [
+        "Poder de Deus",
+        "Santidade divina"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "50": {
+      "parafrase": "A sua compaixão estende-se de uma geração à outra sobre todos os que o reverenciam.",
+      "referencias": [
+        "Êxodo 20:6",
+        "Salmos 103:17"
+      ],
+      "comentario": "Maria amplia o horizonte de sua experiência pessoal para toda a comunidade dos fiéis. A misericórdia de Deus é contínua para aqueles que vivem em temor reverente diante dele.",
+      "temas": [
+        "Misericórdia",
+        "Temor do Senhor"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "51": {
+      "parafrase": "Ele demonstrou a força do seu braço com bravura e espalhou aqueles que nutriam planos arrogantes no íntimo do coração.",
+      "referencias": [
+        "Salmos 89:10",
+        "Isaías 51:9",
+        "Provérbios 3:34"
+      ],
+      "comentario": "O braço do Senhor é uma metáfora bíblica para a intervenção poderosa de Deus na história, como no êxodo do Egito. A vinda do Messias confronta o orgulho humano e inverte valores mundanos.",
+      "temas": [
+        "Justiça divina",
+        "Queda dos soberbos"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "52": {
+      "parafrase": "Removeu governantes de seus tronos e elevou pessoas de condição humilde.",
+      "referencias": [
+        "1 Samuel 2:7",
+        "1 Samuel 2:8",
+        "Jó 5:11",
+        "Lucas 14:11"
+      ],
+      "comentario": "O tema da grande reversão atravessa todo o Evangelho de Lucas: Deus derruba a autossuficiência dos poderosos e honra os que dependem dele com humildade.",
+      "temas": [
+        "Inversão de valores",
+        "Exaltação dos humildes"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "53": {
+      "parafrase": "Saciou de boas dádivas os que passavam fome e mandou embora os ricos de mãos abanando.",
+      "referencias": [
+        "1 Samuel 2:5",
+        "Salmos 107:9",
+        "Lucas 6:21",
+        "Lucas 6:24"
+      ],
+      "comentario": "Tanto a necessidade material quanto a carência espiritual são contempladas pela generosidade de Deus, enquanto os ricos que confiam em suas posses ficam sem a verdadeira plenitude.",
+      "temas": [
+        "Provisão divina",
+        "Justiça social e espiritual"
+      ],
+      "personagens": [
+        "Maria"
+      ]
+    },
+    "54": {
+      "parafrase": "Veio em socorro de Israel, o seu servo, recordando-se da sua fiel compaixão,",
+      "referencias": [
+        "Isaías 41:8",
+        "Isaías 41:9",
+        "Salmos 98:3"
+      ],
+      "comentario": "Lembrar-se, na linguagem bíblica, não significa recuperar algo esquecido, mas agir fielmente para cumprir uma aliança estabelecida. Deus intervém para socorrer seu povo.",
+      "temas": [
+        "Fidelidade à aliança",
+        "Socorro a Israel"
+      ],
+      "personagens": [
+        "Maria",
+        "Israel"
+      ]
+    },
+    "55": {
+      "parafrase": "em benefício de Abraão e de toda a sua posteridade para sempre, exatamente como havia assegurado aos nossos antepassados.",
+      "referencias": [
+        "Gênesis 17:7",
+        "Gênesis 22:18",
+        "Miquéias 7:20"
+      ],
+      "comentario": "O cântico termina ancorando o nascimento de Jesus na promessa feita a Abraão, mostrando a continuidade ininterrupta do plano salvífico de Deus desde o livro de Gênesis.",
+      "temas": [
+        "Aliança abraâmica",
+        "Cumprimento das promessas"
+      ],
+      "personagens": [
+        "Maria",
         "Abraão"
       ]
     },
     "56": {
-      "parafrase": "Maria ficou com Isabel cerca de três meses, e depois voltou para casa.",
+      "parafrase": "Depois de ficar aproximadamente três meses na companhia de Isabel, Maria retornou ao seu lar.",
       "referencias": [
-        "Lucas 1:39-40"
+        "Lucas 1:26",
+        "Lucas 1:36"
       ],
-      "comentario": "Três meses com Isabel — Maria provavelmente esteve presente no nascimento de João (Isabel estava no sexto mês quando Maria chegou; três meses depois seria o nono). Lucas narra o retorno de Maria sem mencionar o nascimento de João, que virá a seguir.",
+      "comentario": "Como Maria chegou no sexto mês da gravidez de Isabel e permaneceu cerca de três meses, sua partida ocorreu pouco antes ou logo na época do nascimento de João.",
       "temas": [
-        "Visita prolongada",
-        "Três meses",
-        "Retorno de Maria"
+        "Convivência familiar",
+        "Retorno a Nazaré"
       ],
       "personagens": [
         "Maria",
@@ -855,119 +948,126 @@
       ]
     },
     "57": {
-      "parafrase": "A Isabel chegou o tempo de dar à luz, e ela deu um filho.",
+      "parafrase": "Quando chegou o momento do parto de Isabel, ela deu à luz um menino.",
       "referencias": [
-        "Gênesis 21:2",
-        "Lucas 1:13"
+        "Lucas 1:13",
+        "Gênesis 21:2"
       ],
-      "comentario": "O cumprimento simples da promessa angélica. 'Chegou o tempo' — o tempo de Deus, o tempo da promessa. Lucas narra o nascimento sem detalhe dramático — o milagre já havia sido anunciado; a realização confirma.",
+      "comentario": "A palavra entregue por Gabriel no templo cumpre-se fielmente no tempo certo, trazendo ao mundo o precursor do Messias.",
       "temas": [
         "Nascimento de João",
         "Cumprimento da promessa"
       ],
       "personagens": [
-        "Isabel"
+        "Isabel",
+        "João"
       ]
     },
     "58": {
-      "parafrase": "E os seus vizinhos e parentes ouviram que o Senhor havia exercido grande misericórdia para com ela, e se alegraram com ela.",
+      "parafrase": "Os vizinhos e familiares souberam da imensa bondade que o Senhor havia demonstrado para com ela e celebraram juntos a sua alegria.",
       "referencias": [
-        "Lucas 1:50",
+        "Lucas 1:14",
         "Romanos 12:15"
       ],
-      "comentario": "A misericórdia de Deus para com Isabel torna-se alegria comunitária. 'Alegrar-se com quem se alegra' (Rm 12:15) — a cena antecipa a comunidade de alegria que o evangelho chamará a existir.",
+      "comentario": "A alegria coletiva dos parentes e vizinhos confirma literalmente o que o anjo havia predito a Zacarias no versículo 14.",
       "temas": [
         "Alegria comunitária",
-        "Misericórdia compartilhada",
-        "Vizinhos"
-      ],
-      "personagens": []
-    },
-    "59": {
-      "parafrase": "Ao oitavo dia, foram circuncidar o menino e queriam chamá-lo pelo nome de seu pai, Zacarias.",
-      "referencias": [
-        "Gênesis 17:12",
-        "Lucas 2:21"
-      ],
-      "comentario": "A circuncisão no oitavo dia (Gn 17:12) era o rito de entrada na aliança. O costume de dar o nome do pai ou de um parente era comum. A comunidade assume que o menino se chamará Zacarias.",
-      "temas": [
-        "Circuncisão",
-        "Nomear",
-        "Costumes judeus"
+        "Misericórdia divina"
       ],
       "personagens": [
-        "Zacarias"
+        "Isabel",
+        "Vizinhos e parentes"
+      ]
+    },
+    "59": {
+      "parafrase": "No oitavo dia após o nascimento, reuniram-se para realizar a circuncisão da criança e pretendiam batizá-la com o mesmo nome do pai, Zacarias.",
+      "referencias": [
+        "Gênesis 17:12",
+        "Levítico 12:3",
+        "Lucas 2:21"
+      ],
+      "comentario": "Conforme a Lei de Moisés, todo menino israelita era circuncidado no oitavo dia como sinal da aliança abraâmica, ocasião em que também era costume anunciar oficialmente o nome da criança.",
+      "temas": [
+        "Circuncisão",
+        "Tradição familiar"
+      ],
+      "personagens": [
+        "João",
+        "Zacarias",
+        "Vizinhos e parentes"
       ]
     },
     "60": {
-      "parafrase": "Mas sua mãe disse: 'De modo algum! Ele se chamará João.'",
+      "parafrase": "A mãe, contudo, recusou prontamente, afirmando que o menino teria o nome de João.",
       "referencias": [
-        "Lucas 1:13"
+        "Lucas 1:13",
+        "Lucas 1:63"
       ],
-      "comentario": "Isabel conhecia a instrução angélica — Zacarias havia se comunicado com ela durante os meses de mutismo. Ela resiste à pressão social com firmeza. 'De modo algum' (ouchi) é negativa enfática.",
+      "comentario": "A firmeza de Isabel indica que Zacarias já lhe havia comunicado por escrito a mensagem do anjo Gabriel, ou que ela mesma agia em plena obediência à orientação divina.",
       "temas": [
-        "Firmeza de Isabel",
-        "Nome João",
-        "Instrução cumprida"
+        "Obediência",
+        "Nome dado por Deus"
       ],
       "personagens": [
-        "Isabel"
+        "Isabel",
+        "João"
       ]
     },
     "61": {
-      "parafrase": "Disseram-lhe: 'Não há ninguém na tua parentela que tenha esse nome.'",
+      "parafrase": "Eles objetaram, lembrando que nenhum membro da família carregava esse nome.",
       "referencias": [
-        "Lucas 1:5"
+        "Lucas 1:59"
       ],
-      "comentario": "A objeção é razoável — nomear fora da linhagem familiar era incomum. A comunidade apela ao costume para contrapor o nome escolhido.",
+      "comentario": "Dar à criança o nome de um parente era um costume forte para preservar a memória familiar. A quebra dessa tradição reforça que João pertencia a um propósito especial de Deus.",
       "temas": [
-        "Pressão da tradição",
-        "Nome incomum",
-        "Parentela"
+        "Tradição versus chamado divino"
       ],
-      "personagens": []
+      "personagens": [
+        "Vizinhos e parentes"
+      ]
     },
     "62": {
-      "parafrase": "E perguntaram ao pai, por sinais, como queria que se chamasse.",
+      "parafrase": "Recorreram então a gestos para consultar o pai sobre qual nome desejava atribuir ao recém-nascido.",
       "referencias": [
         "Lucas 1:20",
         "Lucas 1:22"
       ],
-      "comentario": "O uso de sinais confirma que Zacarias era também surdo, ou que a comunidade o tratava como tal. Consultar o pai era o passo correto quando a mãe contrariava o costume.",
+      "comentario": "O fato de se comunicarem por sinais com Zacarias sugere que ele talvez estivesse também surdo, ou simplesmente reflete o hábito das pessoas de gesticular ao falar com alguém incapaz de falar.",
       "temas": [
-        "Comunicação por sinais",
-        "Consulta ao pai"
+        "Autoridade paterna",
+        "Comunicação"
       ],
       "personagens": [
-        "Zacarias"
+        "Zacarias",
+        "Vizinhos e parentes"
       ]
     },
     "63": {
-      "parafrase": "Ele, pedindo uma tabuinha, escreveu: 'João é o seu nome.' E todos ficaram admirados.",
+      "parafrase": "Zacarias solicitou uma pequena placa de escrita e registrou: O nome dele é João. Todos os presentes ficaram surpresos.",
       "referencias": [
         "Lucas 1:13",
         "Lucas 1:60"
       ],
-      "comentario": "A tabuinha de cera (pinakidion) era usada para escrita temporária. Zacarias confirma o que Isabel havia dito — a concordância do casal surpreende a comunidade. A admiração é o início do reconhecimento de que algo especial está acontecendo.",
+      "comentario": "A tabuinha era geralmente uma prancha de madeira coberta de cera sobre a qual se escrevia com um estilete. Ao escrever João é o seu nome, Zacarias demonstra obediência plena à ordem que antes duvidara.",
       "temas": [
-        "Tabuinha",
-        "Confirmação do nome",
-        "Admiração"
+        "Fé restaurada",
+        "Obediência"
       ],
       "personagens": [
-        "Zacarias"
+        "Zacarias",
+        "João"
       ]
     },
     "64": {
-      "parafrase": "Imediatamente se abriu a boca e se soltou a língua de Zacarias, e ele falava louvando a Deus.",
+      "parafrase": "No mesmo instante, sua boca voltou a abrir-se, a língua se soltou e ele passou a falar, bendizendo a Deus.",
       "referencias": [
         "Lucas 1:20",
-        "Ezequiel 24:27"
+        "Salmos 51:15",
+        "Isaías 35:6"
       ],
-      "comentario": "O cumprimento preciso da promessa angélica (v. 20) — o mutismo se encerra exatamente no dia do cumprimento. E as primeiras palavras de Zacarias são louvor — não reclamação por ter ficado mudo meses, mas alabança.",
+      "comentario": "Assim como Gabriel havia prometido, a mudez cessou no exato cumprimento dos fatos. As primeiras palavras de Zacarias após nove meses de silêncio são de louvor a Deus.",
       "temas": [
-        "Língua solta",
-        "Cumprimento do sinal",
+        "Cura milagrosa",
         "Louvor"
       ],
       "personagens": [
@@ -975,235 +1075,267 @@
       ]
     },
     "65": {
-      "parafrase": "Tomou-se de temor todos os seus vizinhos, e esses acontecimentos foram divulgados por toda a região montanhosa da Judeia.",
+      "parafrase": "Um profundo respeito tomou conta de toda a vizinhança, e a notícia desses acontecimentos espalhou-se rapidamente por toda a zona montanhosa da Judeia.",
       "referencias": [
-        "Lucas 1:12",
-        "Lucas 2:17-18"
+        "Lucas 1:39",
+        "Lucas 7:16",
+        "Atos 2:43"
       ],
-      "comentario": "O temor sagrado se propaga com a notícia. O que começou no Templo em Jerusalém (vv. 11-20) agora alcança as aldeias da Judeia. A boa nova se expande antes mesmo do início do ministério de Jesus.",
+      "comentario": "O temor que se apoderou dos vizinhos não era pânico, mas reverência diante da clara manifestação do poder de Deus naqueles eventos extraordinários.",
       "temas": [
-        "Temor sagrado",
-        "Propagação da notícia",
-        "Região da Judeia"
+        "Temor reverente",
+        "Divulgação dos fatos"
       ],
-      "personagens": []
+      "personagens": [
+        "Vizinhos"
+      ]
     },
     "66": {
-      "parafrase": "Todos que ouviam guardavam estas coisas no coração, dizendo: 'Que virá a ser este menino?' — porque a mão do Senhor estava com ele.",
+      "parafrase": "Quantos tomavam conhecimento da história refletiam sobre ela com atenção e se perguntavam: Qual será, afinal, o futuro desta criança? Pois o poder protetor do Senhor acompanhava o menino.",
       "referencias": [
         "Lucas 2:19",
-        "1 Samuel 3:19"
+        "1 Samuel 3:19",
+        "Atos 11:21"
       ],
-      "comentario": "Guardar no coração é gesto de Maria (2:19, 51) — aqui a comunidade inteira o faz. 'Que virá a ser este menino?' ecoa reações a nascimentos especiais (Jz 13:12). 'A mão do Senhor estava com ele' — expressão de bênção e direção divina.",
+      "comentario": "A expressão a mão do Senhor estava com ele é uma fórmula bíblica que indica favor, proteção e capacitação divina contínua sobre a vida do jovem João.",
       "temas": [
-        "Guardar no coração",
-        "Pergunta sobre o futuro",
-        "Mão do Senhor"
+        "Expectativa",
+        "Presença de Deus"
       ],
-      "personagens": []
+      "personagens": [
+        "João"
+      ]
     },
     "67": {
-      "parafrase": "Zacarias, seu pai, cheio do espírito santo, profetizou, dizendo:",
+      "parafrase": "Então Zacarias, o pai do menino, pleno do espírito santo, proferiu uma mensagem profética:",
       "referencias": [
         "Lucas 1:41",
-        "Atos 2:4"
+        "2 Pedro 1:21",
+        "Joel 2:28"
       ],
-      "comentario": "O Benedictus é o hino profético de Zacarias — paralelo ao Magnificat de Maria. Ambos são compostos de linguagem das Escrituras hebraicas. Cheio do espírito santo, Zacarias fala sobre o que ainda não aconteceu como se já fosse certo.",
+      "comentario": "O cântico de Zacarias, conhecido como Benedictus, nasce diretamente da inspiração do espírito santo e celebra a salvação que Deus está trazendo ao seu povo.",
       "temas": [
-        "Benedictus",
-        "Profecia de Zacarias",
-        "Espírito santo"
+        "Profecia",
+        "Inspiração pelo espírito santo"
       ],
       "personagens": [
         "Zacarias"
       ]
     },
     "68": {
-      "parafrase": "'Bendito seja o Senhor, Deus de Israel, porque visitou e redimiu o seu povo,'",
+      "parafrase": "Louvado seja o Senhor, o Deus de Israel, porque interveio em favor do seu povo e promoveu a sua libertação,",
       "referencias": [
         "Salmos 41:13",
-        "Salmos 72:18"
+        "Salmos 72:18",
+        "Êxodo 3:16",
+        "Salmos 111:9"
       ],
-      "comentario": "A abertura com 'Bendito seja o Senhor' é forma litúrgica judaica (berakah). 'Visitou' (epeskepsato) — Deus veio pessoalmente verificar a condição do povo; é gesto pastoral do pastor que visita o rebanho. 'Redimiu' — libertação com preço pago.",
+      "comentario": "Na linguagem bíblica, Deus visitar o seu povo significa intervir decisivamente na história para salvar. Zacarias fala no passado profético, tamanha é a certeza da redenção já iniciada.",
       "temas": [
-        "Benedictus",
-        "Visita de Deus",
-        "Redenção"
+        "Redenção",
+        "Louvor ao Deus de Israel"
       ],
-      "personagens": []
+      "personagens": [
+        "Zacarias",
+        "Israel"
+      ]
     },
     "69": {
-      "parafrase": "'e nos suscitou um poderoso Salvador na casa de Davi, seu servo,'",
+      "parafrase": "fazendo surgir para nós um Salvador poderoso na linhagem de Davi, seu servo,",
       "referencias": [
-        "Salmos 18:2",
-        "2 Samuel 7:12"
+        "1 Samuel 2:10",
+        "Salmos 132:17",
+        "Ezequiel 29:21"
       ],
-      "comentario": "'Poderoso Salvador' (keras sōtērias — literalmente 'chifre de salvação') é imagem de força animal. O chifre erguido era símbolo de poder (Sl 75:10; 1Sm 2:10). A localização na 'casa de Davi' ancora a promessa na aliança davídica.",
+      "comentario": "No grego aparece a imagem hebraica de um chifre de salvação, símbolo de força real e vitória. Zacarias olha além do próprio filho João e aponta para o Messias da casa de Davi.",
       "temas": [
-        "Poderoso Salvador",
-        "Casa de Davi",
-        "Aliança davídica"
+        "Salvação messiânica",
+        "Casa de Davi"
       ],
-      "personagens": []
+      "personagens": [
+        "Davi",
+        "Jesus"
+      ]
     },
     "70": {
-      "parafrase": "'como prometeu, desde os tempos antigos, pela boca dos seus santos profetas,'",
+      "parafrase": "conforme já havia anunciado desde tempos remotos por intermédio dos seus profetas consagrados,",
       "referencias": [
+        "Jeremias 23:5",
         "Atos 3:21",
         "Romanos 1:2"
       ],
-      "comentario": "A ação presente de Deus é cumprimento de promessa antiga — não improviso. 'Desde os tempos antigos' (ap aiōnos — desde o início dos tempos) enfatiza que o plano de Deus é eterno.",
+      "comentario": "A vinda do Messias não é um evento improvisado, mas o ponto culminante da mensagem anunciada ao longo dos séculos pelos profetas de Israel.",
       "temas": [
-        "Profetas anteriores",
-        "Promessa antiga",
-        "Continuidade"
+        "Cumprimento profético",
+        "Continuidade bíblica"
       ],
-      "personagens": []
+      "personagens": [
+        "Profetas"
+      ]
     },
     "71": {
-      "parafrase": "'para nos salvar dos nossos inimigos e das mãos de todos os que nos odeiam,'",
+      "parafrase": "a fim de nos livrar dos nossos adversários e do domínio de todos aqueles que nos detestam;",
       "referencias": [
         "Salmos 106:10",
-        "Salmos 18:17"
+        "Isaías 14:2"
       ],
-      "comentario": "A libertação prometida é apresentada em linguagem política — inimigos, ódio. Zacarias fala da perspectiva da esperança judaica de libertação da opressão estrangeira. O cumprimento virá de modo diferente do esperado.",
+      "comentario": "A libertação prometida abrange a proteção do povo de Deus contra toda opressão, encontrando sua expressão mais profunda no livramento do pecado e do mal.",
       "temas": [
-        "Salvação dos inimigos",
-        "Libertação política",
-        "Esperança judaica"
+        "Libertação",
+        "Proteção divina"
       ],
-      "personagens": []
+      "personagens": [
+        "Israel"
+      ]
     },
     "72": {
-      "parafrase": "'para usar de misericórdia com os nossos pais e lembrar-se da sua santa aliança,'",
+      "parafrase": "para demonstrar compaixão aos nossos antepassados e honrar o compromisso da sua santa aliança,",
       "referencias": [
-        "Miquéias 7:20",
-        "Levítico 26:42"
-      ],
-      "comentario": "A misericórdia e a lembrança da aliança são os dois motores da ação de Deus. 'Lembrar-se' em linguagem bíblica não é simplesmente recordar — é agir em consequência do que foi prometido.",
-      "temas": [
-        "Misericórdia com os pais",
-        "Aliança lembrada",
-        "Fidelidade de Deus"
-      ],
-      "personagens": []
-    },
-    "73": {
-      "parafrase": "'e do juramento que fez a Abraão, nosso pai,'",
-      "referencias": [
-        "Gênesis 22:16-18",
+        "Levítico 26:42",
+        "Salmos 105:8",
         "Miquéias 7:20"
       ],
-      "comentario": "O juramento de Deus a Abraão em Gn 22:16-18 — após o sacrifício de Isaque — é o fundamento da promessa. Zacarias ancora a salvação presente no mesmo juramento que Ana invocou (1Sm 1:11) e que o Magnificat celebrou (v. 55).",
+      "comentario": "Deus permanece fiel aos pactos firmados com os patriarcas. A salvação presente é a realização concreta da misericórdia prometida às gerações anteriores.",
       "temas": [
-        "Juramento a Abraão",
-        "Gn 22:16-18",
-        "Fundamento da promessa"
+        "Aliança de Deus",
+        "Misericórdia"
+      ],
+      "personagens": [
+        "Antepassados de Israel"
+      ]
+    },
+    "73": {
+      "parafrase": "bem como a promessa solene que jurou ao nosso patriarca Abraão,",
+      "referencias": [
+        "Gênesis 22:16",
+        "Gênesis 22:17",
+        "Hebreus 6:13"
+      ],
+      "comentario": "Zacarias recorda o juramento feito por Deus a Abraão no monte Moriá, reafirmando que a obra redentora tem raízes na aliança abraâmica.",
+      "temas": [
+        "Juramento divino",
+        "Aliança com Abraão"
       ],
       "personagens": [
         "Abraão"
       ]
     },
     "74": {
-      "parafrase": "'de conceder-nos que, resgatados das mãos dos inimigos, o sirvamos sem temor,'",
+      "parafrase": "assegurando-nos que, resgatados do poder dos inimigos, poderíamos prestar-lhe culto sem medo,",
       "referencias": [
-        "Salmos 97:1",
-        "Romanos 6:22"
+        "Êxodo 3:12",
+        "Romanos 8:15",
+        "Hebreus 2:15"
       ],
-      "comentario": "O propósito da libertação é o serviço a Deus sem medo — não liberdade para fazer o que se quer, mas liberdade para servir o verdadeiro Senhor. O medo que impedia o serviço é o medo dos inimigos humanos.",
+      "comentario": "O propósito último da libertação divina não é meramente político ou egoísta, mas capacitar o povo redimido a servir e adorar a Deus em liberdade e segurança.",
       "temas": [
-        "Serviço sem temor",
-        "Propósito da libertação",
-        "Liberdade para servir"
-      ],
-      "personagens": []
-    },
-    "75": {
-      "parafrase": "'em santidade e justiça diante dele, todos os nossos dias.'",
-      "referencias": [
-        "Efésios 4:24",
-        "1 Tessalonicenses 2:10"
-      ],
-      "comentario": "O serviço tem qualidade (santidade e justiça) e duração (todos os nossos dias). Santidade é relação correta com Deus; justiça, relação correta com os outros. Os dois juntos descrevem a vida plena da aliança.",
-      "temas": [
-        "Santidade e justiça",
-        "Serviço permanente",
-        "Vida de aliança"
-      ],
-      "personagens": []
-    },
-    "76": {
-      "parafrase": "'E tu, menino, serás chamado profeta do Altíssimo, porque precederás o Senhor para preparar os seus caminhos,'",
-      "referencias": [
-        "Isaías 40:3",
-        "Malaquias 3:1"
-      ],
-      "comentario": "Zacarias finalmente fala diretamente ao filho — o único a quem ele havia pedido como prova da mensagem angélica. João é 'profeta do Altíssimo' — não apenas mensageiro, mas porta-voz de Deus. A missão de preparar caminhos ecoa Is 40:3.",
-      "temas": [
-        "João como profeta",
-        "Preparar os caminhos",
-        "Is 40:3"
+        "Adoração livre",
+        "Propósito da salvação"
       ],
       "personagens": [
-        "João Batista"
+        "Israel"
+      ]
+    },
+    "75": {
+      "parafrase": "vivendo em consagração e retidão na presença dele ao longo de toda a nossa existência.",
+      "referencias": [
+        "Efésios 4:24",
+        "Tito 2:12",
+        "1 Pedro 1:15"
+      ],
+      "comentario": "Santidade refere-se à devoção dedicada a Deus, e justiça, à conduta reta diante dele e do próximo. A adoração autêntica abrange toda a vida diária.",
+      "temas": [
+        "Santidade",
+        "Justiça",
+        "Perseverança"
+      ],
+      "personagens": [
+        "Israel"
+      ]
+    },
+    "76": {
+      "parafrase": "E quanto a ti, criança, serás reconhecido como profeta do Altíssimo, pois irás à frente do Senhor para preparar-lhe o caminho,",
+      "referencias": [
+        "Isaías 40:3",
+        "Malaquias 3:1",
+        "Lucas 7:26",
+        "Lucas 7:27"
+      ],
+      "comentario": "Zacarias volta-se agora diretamente para o pequeno João, declarando sua vocação profética de preparar o povo para a manifestação do Senhor, em cumprimento de Isaías 40 e Malaquias 3.",
+      "temas": [
+        "Vocação profética",
+        "Preparação do caminho"
+      ],
+      "personagens": [
+        "Zacarias",
+        "João"
       ]
     },
     "77": {
-      "parafrase": "'para dar ao seu povo conhecimento da salvação pelo perdão dos seus pecados,'",
+      "parafrase": "a fim de levar ao seu povo o entendimento da salvação, que consiste no perdão dos seus pecados,",
       "referencias": [
         "Jeremias 31:34",
-        "Isaías 53:11"
+        "Lucas 3:3",
+        "Atos 5:31"
       ],
-      "comentario": "O 'conhecimento da salvação' não é informação abstrata — é experiência do perdão. João preparará o povo para receber Jesus proclamando arrependimento e perdão como fundamento da salvação que viria.",
+      "comentario": "Este versículo esclarece o caráter espiritual da redenção: antes de qualquer libertação externa, a salvação trazida por Deus passa pelo perdão dos pecados e pela reconciliação com ele.",
       "temas": [
-        "Conhecimento da salvação",
         "Perdão dos pecados",
-        "Preparação"
-      ],
-      "personagens": []
-    },
-    "78": {
-      "parafrase": "'graças à entranhável misericórdia do nosso Deus, pela qual nos visitará o sol nascente das alturas,'",
-      "referencias": [
-        "Malaquias 4:2",
-        "Isaías 60:1-2"
-      ],
-      "comentario": "'Entranhável misericórdia' (splagchna eleous) — compaixão visceral, das entranhas. 'Sol nascente das alturas' (anatole ex hypsous) evoca Ml 4:2 ('o sol da justiça') e Is 60:1 ('levanta-te, resplandece'). Jesus é o sol que nasce para iluminar.",
-      "temas": [
-        "Misericórdia visceral",
-        "Sol nascente",
-        "Ml 4:2"
-      ],
-      "personagens": []
-    },
-    "79": {
-      "parafrase": "'para alumiar os que se encontram nas trevas e na sombra da morte, e guiar os nossos pés pelo caminho da paz.'",
-      "referencias": [
-        "Isaías 9:2",
-        "Salmos 107:10"
-      ],
-      "comentario": "Citação de Is 9:2 — 'o povo que andava em trevas viu uma grande luz'. O Benedictus encerra com a paz (eirēnē), que é o estado do mundo reconciliado com Deus — o que Jesus viria trazer.",
-      "temas": [
-        "Luz nas trevas",
-        "Is 9:2",
-        "Caminho da paz"
-      ],
-      "personagens": []
-    },
-    "80": {
-      "parafrase": "O menino crescia e se fortalecia em espírito. E viveu nos desertos até ao dia em que se manifestou a Israel.",
-      "referencias": [
-        "Lucas 2:40",
-        "Lucas 3:2"
-      ],
-      "comentario": "Resumo do crescimento de João — paralelo ao de Jesus em 2:40, 52. 'Nos desertos' sugere isolamento formativo antes do ministério público. A manifestação a Israel acontecerá nos capítulos 3.",
-      "temas": [
-        "Crescimento de João",
-        "Desertos",
-        "Preparação para o ministério"
+        "Conhecimento da salvação"
       ],
       "personagens": [
-        "João Batista"
+        "João",
+        "Israel"
+      ]
+    },
+    "78": {
+      "parafrase": "por causa da profunda ternura e compaixão do nosso Deus, mediante a qual a luz da aurora vinda do alto virá ao nosso encontro,",
+      "referencias": [
+        "Malaquias 4:2",
+        "Isaías 60:1",
+        "Números 24:17"
+      ],
+      "comentario": "A imagem do sol nascente das alturas evoca Malaquias 4:2 e as profecias sobre o Renovo messiânico. A vinda do Messias é como o alvorecer que rompe uma longa noite espiritual.",
+      "temas": [
+        "Misericórdia de Deus",
+        "Luz messiânica"
+      ],
+      "personagens": [
+        "Jesus"
+      ]
+    },
+    "79": {
+      "parafrase": "para iluminar aqueles que vivem na escuridão e sob a ameaça da morte, conduzindo os nossos passos pela estrada da paz.",
+      "referencias": [
+        "Isaías 9:2",
+        "Isaías 42:7",
+        "Isaías 59:8",
+        "Mateus 4:16"
+      ],
+      "comentario": "Citando Isaías 9:2, Zacarias descreve a humanidade sem a intervenção divina como presa nas trevas e na sombra da morte. O Messias traz luz, direção segura e a paz verdadeira com Deus.",
+      "temas": [
+        "Luz nas trevas",
+        "Caminho da paz"
+      ],
+      "personagens": [
+        "Jesus"
+      ]
+    },
+    "80": {
+      "parafrase": "O garoto desenvolvia-se e tornava-se cada vez mais firme em seu espírito; e permaneceu nas regiões desérticas até o momento de apresentar-se publicamente a Israel.",
+      "referencias": [
+        "Lucas 2:40",
+        "Lucas 3:2",
+        "Mateus 3:1"
+      ],
+      "comentario": "Lucas encerra a narrativa da infância de João com um sumário de seu crescimento, paralelo ao que fará depois com Jesus em Lucas 2:40. A vida no deserto da Judeia preparou João para seu ministério austero e profético.",
+      "temas": [
+        "Crescimento espiritual",
+        "Preparação no deserto"
+      ],
+      "personagens": [
+        "João",
+        "Israel"
       ]
     }
   }

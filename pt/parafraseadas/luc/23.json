@@ -1,853 +1,930 @@
 {
   "livro": "Lucas",
   "capitulo": 23,
-  "contexto_historico": "Lucas 23 se desenrola durante a Paixão de Jesus, um período de intensa turbulência política e religiosa em Jerusalém. Jesus é julgado e condenado pelas autoridades judaicas (Sanedrim) e, posteriormente, levado a Pôncio Pilatos, o governador romano, sob a acusação de sedição (alegar ser Rei dos Judeus). Este é o clímax da oposição contra Ele, culminando na Crucificação, que ocorreu no local chamado Calvário (Gólgota), fora dos muros da cidade, sob a administração romana. O contexto é de humilhação pública, sofrimento e a execução de um inocente, tudo isso sob o olhar da população e das autoridades romanas e judaicas. 🏛️⚖️",
-  "bloco_tematico": "O Caminho para o Gólgota: Julgamento, Condenação e Início da Crucificação ✝️💔",
+  "contexto_historico": "O capítulo 23 narra o julgamento civil de Jesus diante de Pôncio Pilatos e de Herodes Antipas, sua condenação sob pressão popular, a crucificação no Calvário, sua morte e seu sepultamento antes do início do sábado. Na Judeia sob domínio romano, o Sinédrio não tinha autonomia legal para executar a pena de morte, motivo pelo qual os líderes religiosos precisaram apresentar acusações de caráter político ao governador romano. Lucas destaca de modo particular a declaração reiterada da inocência de Jesus por Pilatos, por Herodes, pelo malfeitor arrependido e pelo centurião romano, evidenciando que o Messias morreu injustamente como servo sofredor.",
+  "bloco_tematico": "Julgamento perante Pilatos e Herodes, crucificação, morte e sepultamento de Jesus",
   "versiculos": {
     "1": {
-      "parafrase": "Chegando o grande dia da festa dos Pães Não Fermentados, o dia em que o Cordeiro Pascal deveria ser sacrificado, os chefes dos sacerdotes e os mestres da Lei observavam Jesus de perto. Eles estavam fervilhando de ódio e procurando qualquer brecha, qualquer motivo, para prenderem-no e executarem-no, pois temiam a reação do povo, que o seguia apaixonadamente.",
+      "parafrase": "Todos os membros do conselho se ergueram e conduziram Jesus até a presença de Pilatos.",
       "referencias": [
-        "Êxodo 12:18",
-        "Mateus 26:3",
-        "Marcos 14:1"
+        "Mateus 27:1",
+        "Marcos 15:1",
+        "João 18:28"
       ],
-      "comentario": "O versículo introduz o cenário da Paixão, situado durante a celebração da Páscoa (Festa dos Pães Não Fermentados). O conflito central é a intenção assassina das lideranças religiosas ('chefes dos sacerdotes e mestres da Lei') versus o medo de uma revolta popular, o que força a ação deles a ser furtiva ('procuravam um modo de fazerem-no perecer').",
+      "comentario": "A assembleia reunida é o Sinédrio, que acabara de interrogar Jesus ao amanhecer. Como a administração romana reservava ao governador o direito de aplicar a pena capital, os líderes precisavam obter a sentença oficial de Pôncio Pilatos, prefeito da Judeia entre 26 e 36 d.C.",
       "temas": [
-        "Conspiração",
-        "Inimizade religiosa",
-        "Tempo litúrgico"
-      ],
-      "personagens": [
-        "Chefes dos Sacerdotes",
-        "Mestres da Lei",
-        "Jesus"
-      ]
-    },
-    "2": {
-      "parafrase": "Mas, enquanto tramavam, a dúvida roía suas mentes, pois não conseguiam encontrar um pretexto seguro para agir publicamente contra Ele. A multidão O idolatrava, tornando qualquer movimento precipitado um convite ao caos social.",
-      "referencias": [
-        "Mateus 21:46",
-        "Marcos 12:12"
-      ],
-      "comentario": "A hesitação dos opositores não era por remorso ou mudança de ideia, mas por medo estratégico da opinião pública. O termo grego 'oχλοσ' (ochlos) denota a multidão, um corpo volátil e potente que eles não queriam provocar.",
-      "temas": [
-        "Medo da multidão",
-        "Conspiração velada",
-        "Oposição"
-      ],
-      "personagens": [
-        "Lideranças",
-        "Jesus"
-      ]
-    },
-    "3": {
-      "parafrase": "Nesse ínterim, a influência maligna de Satanás se apoderou de Judas Iscariotes, um dos doze discípulos que acompanhavam Jesus. Ele foi dominado pela ideia e foi conversar com as autoridades religiosas, discutindo como poderia entregar Jesus aos seus inimigos.",
-      "referencias": [
-        "João 13:2",
-        "Atos 1:16"
-      ],
-      "comentario": "Este versículo marca a transição da conspiração externa para a traição interna. O texto afirma categoricamente que 'entrou em Judas' (ἐπεισῆλθεν), indicando posse ou influência poderosa de Satanás sobre o apóstata, preparando o palco para a maior traição da história.",
-      "temas": [
-        "Traição",
-        "Influência demoníaca",
-        "Apostasia"
-      ],
-      "personagens": [
-        "Judas Iscariotes",
-        "Satanás"
-      ]
-    },
-    "4": {
-      "parafrase": "Judas se aproximou dos chefes dos sacerdotes e dos oficiais do templo, sentindo-se seguro por estar de posse de um segredo tão valioso. Ele perguntou, com um ar de urgência perversa: 'Quanto vocês me pagarão para que eu Lhe entregue Jesus nas vossas mãos? Estou pronto para fazer isso!'",
-      "referencias": [
-        "Zacarias 11:12",
-        "Mateus 26:15"
-      ],
-      "comentario": "O foco aqui é a transação financeira. Judas inicia a negociação. O preço do sangue, embora não explicitado aqui, será confirmado em outros relatos (Mateus 26:15), reforçando o motivo material da traição.",
-      "temas": [
-        "Negociação da traição",
-        "Ganância",
-        "Entrega"
-      ],
-      "personagens": [
-        "Judas",
-        "Chefes dos Sacerdotes",
-        "Oficiais do Templo"
-      ]
-    },
-    "5": {
-      "parafrase": "Os líderes religiosos, extasiados com a oportunidade que lhes caía do céu, concordaram com o preço. Eles prometeram pagar-lhe uma quantia em dinheiro. A partir desse momento, Judas começou a procurar uma ocasião oportuna, longe dos olhos do povo, para consumar seu ato nefasto.",
-      "referencias": [
-        "Êxodo 21:32",
-        "Jeremias 32:9"
-      ],
-      "comentario": "A alegria dos conspiradores ('alegraram-se') ao ver a traição se concretizar mostra a profundidade de sua malevolência. Eles estabelecem o pagamento, e Judas começa a busca pela 'oportunidade conveniente' (εὐκαιρίαv - eukairian), um momento de acesso sem testemunhas populares.",
-      "temas": [
-        "Acordo de traição",
-        "Ganância recompensada",
-        "Busca pela oportunidade"
-      ],
-      "personagens": [
-        "Lideranças",
-        "Judas"
-      ]
-    },
-    "6": {
-      "parafrase": "Chegado o tempo da Páscoa, quando o pão ázimo deveria ser comido, Jesus chamou Seus doze mais próximos, os apóstolos, e lhes disse: 'Vamos, preparemos tudo para celebrarmos a refeição derradeira.'",
-      "referencias": [
-        "Êxodo 12:18",
-        "Mateus 26:17"
-      ],
-      "comentario": "Lucas move a narrativa para o início das preparações da Última Ceia, marcando o tempo litúrgico preciso (o dia em que se sacrificava o cordeiro da Páscoa). A ação é iniciativa de Jesus ('disse a Pedro e João: Ide').",
-      "temas": [
-        "Preparação da Páscoa",
-        "Iniciativa de Jesus",
-        "Rito sagrado"
+        "julgamento",
+        "autoridade romana",
+        "conspiração"
       ],
       "personagens": [
         "Jesus",
-        "Pedro",
-        "João"
+        "Pilatos",
+        "Sinédrio"
+      ]
+    },
+    "2": {
+      "parafrase": "Diante do governador, começaram a denunciá-lo, alegando que ele estava desorientando o povo, proibindo o pagamento de impostos a César e declarando-se o Messias, um rei.",
+      "referencias": [
+        "Lucas 20:25",
+        "João 19:12",
+        "Atos 17:7"
+      ],
+      "comentario": "Os acusadores adaptaram a queixa religiosa para um tom político capaz de alarmar Roma. A acusação sobre os tributos era abertamente falsa, pois Jesus havia ensinado a dar a César o que é de César em Lucas 20:25, e o título de Cristo foi apresentado como pretensão de rebelião contra o imperador.",
+      "temas": [
+        "falsa acusação",
+        "reino",
+        "tributos"
+      ],
+      "personagens": [
+        "Jesus",
+        "Pilatos",
+        "César"
+      ]
+    },
+    "3": {
+      "parafrase": "Pilatos indagou diretamente a Jesus se ele era o soberano dos judeus, e Jesus lhe respondeu: Você mesmo está dizendo isso.",
+      "referencias": [
+        "Mateus 27:11",
+        "Marcos 15:2",
+        "João 18:37"
+      ],
+      "comentario": "A pergunta de Pilatos foca a única acusação que representava ameaça real ao império. A resposta de Jesus confirma sua identidade messiânica sem validar a interpretação política e militar que os acusadores tentavam atribuir ao seu reino.",
+      "temas": [
+        "realeza de Jesus",
+        "interrogatório",
+        "verdade"
+      ],
+      "personagens": [
+        "Jesus",
+        "Pilatos"
+      ]
+    },
+    "4": {
+      "parafrase": "O governador declarou aos chefes dos sacerdotes e ao povo ali reunido que não encontrava nenhuma culpa naquele homem.",
+      "referencias": [
+        "Lucas 23:14",
+        "Lucas 23:22",
+        "João 18:38"
+      ],
+      "comentario": "Esta é a primeira das três declarações formais de inocência feitas por Pilatos no relato de Lucas. Mesmo após ouvir a acusação de sedição, o representante de Roma concluiu que Jesus não oferecia perigo político nem havia cometido delito passível de punição.",
+      "temas": [
+        "inocência de Jesus",
+        "justiça",
+        "julgamento"
+      ],
+      "personagens": [
+        "Pilatos",
+        "Jesus",
+        "principais sacerdotes",
+        "multidão"
+      ]
+    },
+    "5": {
+      "parafrase": "Contudo, eles reforçavam ainda mais as queixas, afirmando que Jesus agitava a população com seus ensinos por toda a região da Judeia, tendo iniciado na Galileia até chegar ali.",
+      "referencias": [
+        "Lucas 4:14",
+        "Atos 10:37"
+      ],
+      "comentario": "Diante da absolvição inicial de Pilatos, os acusadores apelam para a amplitude geográfica do ministério de Jesus, descrevendo sua pregação como um movimento de agitação popular. A menção à Galileia, região conhecida por focos de resistência contra Roma, acabou abrindo a brecha para Pilatos transferir o caso.",
+      "temas": [
+        "persistência na acusação",
+        "ensino de Jesus",
+        "Galileia"
+      ],
+      "personagens": [
+        "Jesus",
+        "Pilatos",
+        "principais sacerdotes"
+      ]
+    },
+    "6": {
+      "parafrase": "Quando escutou essa menção, Pilatos quis saber se o acusado era natural da Galileia.",
+      "referencias": [
+        "Lucas 3:1",
+        "Atos 23:34"
+      ],
+      "comentario": "No direito administrativo romano, a origem territorial do réu permitia remetê-lo à autoridade da sua província. Pilatos percebeu uma oportunidade conveniente para se livrar de um julgamento politicamente delicado.",
+      "temas": [
+        "jurisdição",
+        "política",
+        "esquiva de responsabilidade"
+      ],
+      "personagens": [
+        "Pilatos",
+        "Jesus"
       ]
     },
     "7": {
-      "parafrase": "Eles perguntaram a Ele: 'Mestre, onde Tu queres que façamos todos os preparativos para comer a refeição da Páscoa?'",
+      "parafrase": "Confirmando que Jesus pertencia ao território governado por Herodes, e sabendo que o tetrarca também se encontrava em Jerusalém naqueles dias, Pilatos o enviou até ele.",
       "referencias": [
-        "Marcos 14:13"
+        "Lucas 3:1",
+        "Lucas 13:31"
       ],
-      "comentario": "Os discípulos ainda estão presos à logística terrena, perguntando sobre o local físico, sem compreender a profundidade teológica do que estava prestes a ocorrer.",
+      "comentario": "Trata-se de Herodes Antipas, tetrarca da Galileia e da Pereia, filho de Herodes o Grande e responsável pela execução de João Batista. Ele provavelmente estava em Jerusalém para observar a festa da Páscoa e manter boa imagem junto à população judaica. Este episódio é exclusivo do Evangelho de Lucas.",
       "temas": [
-        "Logística",
-        "Perguntas dos discípulos"
+        "jurisdição",
+        "autoridade política",
+        "Páscoa"
       ],
       "personagens": [
-        "Discípulos",
+        "Pilatos",
+        "Herodes Antipas",
         "Jesus"
       ]
     },
     "8": {
-      "parafrase": "Jesus lhes respondeu, com uma sabedoria que só Ele possuía: 'Vão para a cidade. Lá vocês encontrarão um homem carregando um jarro de água, algo incomum para um homem fazer na época. Sigam-no até a casa onde ele entrar.'",
+      "parafrase": "Ao avistar Jesus, Herodes ficou extremamente satisfeito, pois fazia bastante tempo que desejava conhecê-lo por causa das notícias que chegavam até ele, esperando inclusive presenciar algum milagre.",
       "referencias": [
-        "Mateus 26:18"
+        "Lucas 9:7",
+        "Lucas 9:9"
       ],
-      "comentario": "O sinal dado por Jesus era muito específico. Carregar um jarro de água era tradicionalmente tarefa de mulheres. Este detalhe incomum servia como um 'código' infalível para identificar a casa certa, garantindo que tudo corresse conforme o plano divino.",
+      "comentario": "A curiosidade de Herodes não nascia de fé nem de arrependimento, mas de mero entretenimento diante da fama de Jesus. Desde Lucas 9:9 o tetrarca procurava vê-lo, tratando o poder de Deus como um espetáculo a ser exibido sob encomenda.",
       "temas": [
-        "Discernimento divino",
-        "Sinais sobrenaturais",
-        "Preparação secreta"
+        "curiosidade superficial",
+        "sinais",
+        "incredulidade"
       ],
       "personagens": [
-        "Jesus",
-        "Discípulos"
+        "Herodes Antipas",
+        "Jesus"
       ]
     },
     "9": {
-      "parafrase": "Dizendo isso, Ele instruiu: 'Quando chegarem lá, digam ao dono da casa: 'O Mestre pergunta: Onde está o salão onde poderei comer a Páscoa com os meus discípulos?'",
+      "parafrase": "O tetrarca fez diversas perguntas insistentes, mas Jesus permaneceu em completo silêncio.",
       "referencias": [
-        "Marcos 14:14"
+        "Isaías 53:7",
+        "Salmos 38:13",
+        "1 Pedro 2:23"
       ],
-      "comentario": "A pergunta é formulada de maneira a respeitar a privacidade do anfitrião, mas a menção a 'Mestre' (Didaskalos) é o reconhecimento de autoridade que abriria as portas.",
+      "comentario": "O silêncio de Jesus diante de Herodes cumpre a imagem do servo sofredor de Isaías 53:7 e revela que não há palavra de revelação para quem busca apenas espetáculo. Herodes já havia rejeitado e executado o profeta João Batista.",
       "temas": [
-        "Instrução precisa",
-        "Respeito",
-        "Identificação"
+        "silêncio de Jesus",
+        "servo sofredor",
+        "dignidade"
       ],
       "personagens": [
+        "Herodes Antipas",
         "Jesus"
       ]
     },
     "10": {
-      "parafrase": "O dono da casa, ao receber esta mensagem, mostrar-lhes-á imediatamente um grande cômodo no andar de cima, já arrumado e pronto para a celebração. É ali que vocês devem organizar tudo.'",
+      "parafrase": "Enquanto isso, os chefes dos sacerdotes e os mestres da Lei que estavam no local continuavam a acusá-lo com enorme intensidade.",
       "referencias": [
-        "Mateus 26:19"
+        "Lucas 22:66",
+        "Salmos 35:11"
       ],
-      "comentario": "O 'grande cenáculo' (uma sala grande no piso superior) estava preparado. Isso indica que, de alguma forma, o anfitrião já estava ciente da necessidade, ou que Jesus havia providenciado isso secretamente.",
+      "comentario": "Os acusadores acompanharam Jesus até a residência de Herodes em Jerusalém para garantir que a pressão não diminuísse. A veemência das acusações contrasta com a serenidade silenciosa de Jesus.",
       "temas": [
-        "Local da Ceia",
-        "Provisão",
-        "Acomodação"
+        "hostilidade religiosa",
+        "acusação",
+        "perseguição"
       ],
       "personagens": [
-        "Anfitrião",
-        "Discípulos"
+        "principais sacerdotes",
+        "escribas",
+        "Jesus"
       ]
     },
     "11": {
-      "parafrase": "Os discípulos seguiram as ordens de Jesus, foram até a cidade e encontraram tudo exatamente como Ele havia descrito.",
+      "parafrase": "Então Herodes e seus soldados o trataram com humilhação e zombaria; colocaram nele uma veste luxuosa e o mandaram de volta para Pilatos.",
       "referencias": [
-        "Mateus 26:20"
+        "Isaías 53:3",
+        "Lucas 18:32",
+        "Atos 4:27"
       ],
-      "comentario": "A precisão da profecia de Jesus sobre o sinal humano e o local reforça Sua onisciência e controle sobre os eventos, mesmo os mundanos.",
+      "comentario": "O manto vistoso servia para ridicularizar a alegada realeza de Jesus, tratando-o como um pretendente inofensivo e digno apenas de escárnio. Ao devolvê-lo a Pilatos sem condenação, Herodes confirmou implicitamente que não havia crime de rebelião.",
       "temas": [
-        "Obediência",
-        "Confirmação da palavra"
+        "zombaria",
+        "humilhação",
+        "rejeição"
       ],
       "personagens": [
-        "Discípulos"
+        "Herodes Antipas",
+        "soldados de Herodes",
+        "Jesus",
+        "Pilatos"
       ]
     },
     "12": {
-      "parafrase": "Ao chegarem, eles disseram ao anfitrião conforme instruído, e ele prontamente os conduziu ao amplo salão no andar superior, onde toda a preparação já estava feita, aguardando apenas a presença deles.",
+      "parafrase": "A partir daquele mesmo dia, Herodes e Pilatos tornaram-se amigos, superando a rivalidade que anteriormente os mantinha afastados.",
       "referencias": [
-        "Marcos 14:15"
+        "Salmos 2:2",
+        "Atos 4:27"
       ],
-      "comentario": "O cumprimento exato do sinal prova a autoridade de Jesus sobre as circunstâncias. Eles estavam agora no local designado para o sacrifício simbólico da Nova Aliança.",
+      "comentario": "O gesto diplomático de Pilatos ao reconhecer a jurisdição de Herodes curou atritos antigos entre os dois governantes, possivelmente ligados ao episódio dos galileus mortos por Pilatos mencionado em Lucas 13:1. Em Atos 4:27, a igreja primitiva interpreta essa aliança à luz do Salmo 2.",
       "temas": [
-        "Cumprimento",
-        "Instalação"
+        "aliança política",
+        "cumprimento profético",
+        "oposição ao Messias"
       ],
       "personagens": [
-        "Anfitrião",
-        "Discípulos"
+        "Herodes Antipas",
+        "Pilatos"
       ]
     },
     "13": {
-      "parafrase": "Então, eles voltaram e prepararam tudo para a refeição da Páscoa, aguardando a chegada do Mestre e dos demais.",
+      "parafrase": "Pilatos então convocou os chefes dos sacerdotes, os líderes e a população reunida.",
       "referencias": [
-        "Mateus 26:20"
+        "Lucas 23:4",
+        "Mateus 27:17"
       ],
-      "comentario": "O foco retorna ao preparativo final da refeição ritual, estabelecendo a cena para o momento de maior revelação da noite.",
+      "comentario": "Ao incluir o povo juntamente com as autoridades religiosas, Pilatos provavelmente esperava encontrar algum apoio popular para encerrar o caso sem condenar Jesus à morte.",
       "temas": [
-        "Finalização dos preparativos",
-        "Expectativa"
+        "julgamento público",
+        "liderança",
+        "responsabilidade"
       ],
       "personagens": [
-        "Discípulos"
+        "Pilatos",
+        "principais sacerdotes",
+        "autoridades",
+        "povo"
       ]
     },
     "14": {
-      "parafrase": "Quando o tempo certo chegou, Jesus se sentou à mesa com os Seus doze apóstolos, e a expectativa estava no ar.",
+      "parafrase": "Ele lhes declarou: Vocês trouxeram este homem acusando-o de sublevar a população; no entanto, eu o interroguei diante de vocês e não achei fundamento em nenhuma das acusações apresentadas.",
       "referencias": [
-        "Mateus 26:20",
-        "Marcos 14:17"
+        "Lucas 23:4",
+        "Lucas 23:22",
+        "Atos 3:13"
       ],
-      "comentario": "O verbo grego usado para 'assentaram-se à mesa' (ἀνέπεσεν - anepesen) descreve a postura reclinada comum nas refeições formais judaicas, um sinal de posição de honra ou intimidade.",
+      "comentario": "Esta é a segunda declaração de inocência proferida por Pilatos. O termo traduzido por agitador remete à acusação de subversão política, que o governador descarta categoricamente após o exame oficial.",
       "temas": [
-        "Início da refeição",
-        "Comunhão"
+        "inocência de Jesus",
+        "justiça romana",
+        "julgamento"
       ],
       "personagens": [
-        "Jesus",
-        "Apóstolos"
+        "Pilatos",
+        "Jesus"
       ]
     },
     "15": {
-      "parafrase": "Então, Jesus lhes disse, com uma intensidade rara: 'Com grande desejo, Eu ansiava por compartilhar esta refeição sacrificial com vocês antes que meu sofrimento comece. Eu não a comerei novamente até que ela seja plenamente realizada no Reino de Deus!'",
+      "parafrase": "Herodes chegou à mesma conclusão, tanto que o devolveu para nós; fica evidente que ele não praticou nada que mereça a pena de morte.",
       "referencias": [
-        "Mateus 26:29",
-        "1 Coríntios 11:26"
+        "Lucas 23:11",
+        "Atos 13:28"
       ],
-      "comentario": "Este é um momento de profunda revelação. O desejo de Jesus ('ἐπιθυμίᾳ ἐπεθύμησα' - epithymia epethymesa) sublinha a importância teológica deste evento. Ele está inaugurando a Nova Aliança, que só será completada na glória final do Reino.",
+      "comentario": "Pilatos utiliza o parecer tácito de Herodes Antipas como segunda testemunha jurídica para reforçar a inocência de Jesus, deixando claro que não existe base legal para a execução.",
       "temas": [
-        "Desejo profundo",
-        "Inauguração da Nova Aliança",
-        "Antecipação do Reino"
+        "inocência de Jesus",
+        "testemunho legal",
+        "injustiça"
       ],
       "personagens": [
+        "Pilatos",
+        "Herodes Antipas",
         "Jesus"
       ]
     },
     "16": {
-      "parafrase": "Ele tomou o cálice, deu graças a Deus, e disse: 'Peguem isto e dividam entre vocês. Eu lhes asseguro: não mais beberei do fruto da videira até que o Reino de Deus venha com poder total!'",
+      "parafrase": "Por essa razão, vou mandar aplicar-lhe uma punição corporal e depois colocá-lo em liberdade.",
       "referencias": [
-        "Mateus 26:29",
-        "Apocalipse 19:9"
+        "Lucas 23:22",
+        "João 19:1"
       ],
-      "comentario": "Jesus transforma o terceiro copo da refeição pascal (o copo da redenção) em um símbolo do futuro Reino. A abstinência futura está ligada ao cumprimento da promessa messiânica.",
+      "comentario": "A proposta de Pilatos revela sua fraqueza moral: mesmo reconhecendo a inocência de Jesus, ele oferece um açoite como concessão política para acalmar os acusadores e encerrar o tumulto.",
       "temas": [
-        "Profecia do Reino",
-        "Transformação do ritual",
-        "Ação de Graças"
+        "compromisso injusto",
+        "covardia política",
+        "sofrimento"
       ],
       "personagens": [
+        "Pilatos",
         "Jesus"
       ]
     },
     "17": {
-      "parafrase": "Depois de pegar um cálice (provavelmente o primeiro, o copo da santificação), Ele agradeceu a Deus e disse: 'Peguem isto e distribuam entre vocês. Não vou mais beber deste copo até que o propósito final de Deus seja cumprido.'",
+      "parafrase": "Pois o governador tinha o costume obrigatório de conceder liberdade a um prisioneiro durante a celebração da festa.",
       "referencias": [
-        "Êxodo 12:17"
+        "Mateus 27:15",
+        "Marcos 15:6",
+        "João 18:39"
       ],
-      "comentario": "Este versículo, ausente em Marcos e Mateus, é exclusivo de Lucas. Refere-se provavelmente ao primeiro copo da refeição, o 'Cálice da Santificação', distinguindo-o do cálice escatológico do versículo 18.",
+      "comentario": "Este versículo aparece entre colchetes na ARA porque não consta nos manuscritos gregos mais antigos de Lucas, tendo sido inserido em cópias posteriores para esclarecer a prática pascal da anistia já conhecida nos outros Evangelhos.",
       "temas": [
-        "Distinção de rituais",
-        "Cumprimento da Lei",
-        "Instrução cerimonial"
+        "anistia pascal",
+        "Páscoa",
+        "costume"
       ],
       "personagens": [
-        "Jesus"
+        "Pilatos"
       ]
     },
     "18": {
-      "parafrase": "Pois Eu lhes digo com certeza: não tomarei mais do sumo das uvas até ver o Reino de Deus chegar plenamente.'",
+      "parafrase": "Mas a multidão inteira respondeu em coro: Elimine este homem e liberte Barrabás para nós!",
       "referencias": [
-        "Mateus 26:29"
+        "Atos 3:14",
+        "Mateus 27:20",
+        "Marcos 15:11"
       ],
-      "comentario": "Lucas reafirma a declaração escatológica feita no versículo 16, enfatizando a exclusividade da comunhão futura com Ele no Reino consumado.",
+      "comentario": "Em vez de aceitar a libertação de Jesus, a multidão exige a soltura de Barrabás. Em Atos 3:14, Pedro denuncia essa escolha trágica como a rejeição do Santo e Justo em favor de um homicida.",
       "temas": [
-        "Compromisso futuro",
-        "Escatologia"
+        "rejeição de Jesus",
+        "substituição",
+        "pressão popular"
       ],
       "personagens": [
-        "Jesus"
+        "multidão",
+        "Jesus",
+        "Barrabás"
       ]
     },
     "19": {
-      "parafrase": "Então, chegou o momento solene. Jesus pegou o pão, elevou-o, agradeceu profundamente a Deus por ele, e o partiu em pedaços. Ele ofereceu o pão aos discípulos, dizendo: 'Peguem e comam. Este pão é o Meu corpo, que está sendo entregue por vocês. Façam isto em memória de Mim, como um ato de recordação perpétua da Minha pessoa.'",
+      "parafrase": "Esse Barrabás havia sido preso por participar de uma revolta na cidade e por cometer assassinato.",
       "referencias": [
-        "1 Coríntios 11:23",
-        "Isaías 53:5"
+        "Marcos 15:7",
+        "João 18:40",
+        "Atos 3:14"
       ],
-      "comentario": "Aqui se estabelece a instituição da Eucaristia (ou Santa Ceia). O pão representa o corpo físico de Jesus, o cordeiro sacrificial. O mandamento 'Fazei isto em memória de mim' (τοῦτο ποιεῖτε εἰς τὴν ἐμὴν ἀνάμνησιν - touto poieite eis tēn emēn anamnesin) é central para a prática cristã subsequente.",
+      "comentario": "Lucas ressalta a ironia moral da cena: Jesus fora acusado falsamente de agitação política e era inocente, enquanto Barrabás era comprovadamente culpado de insurreição armada e homicídio em Jerusalém.",
       "temas": [
-        "Instituição da Eucaristia",
-        "Sacrifício corporal",
-        "Memória"
+        "ironia",
+        "crime",
+        "injustiça"
       ],
       "personagens": [
-        "Jesus"
+        "Barrabás"
       ]
     },
     "20": {
-      "parafrase": "De maneira semelhante, após a refeição, Ele pegou o cálice, dizendo: 'Este cálice é a Nova Aliança, selada com o Meu sangue. Este sangue está sendo derramado por vocês, para a remissão dos pecados de muitos. Cada vez que beberem, façam isso para celebrar a Minha morte até que Eu retorne.'",
+      "parafrase": "Como Pilatos ainda tinha a intenção de livrar Jesus, voltou a dirigir-se ao povo.",
       "referencias": [
-        "Hebreus 9:15",
-        "Mateus 26:28"
+        "João 19:12",
+        "Atos 3:13"
       ],
-      "comentario": "O cálice representa a Nova Aliança (καινὴ διαθήκη - kainē diathēkē), estabelecida não mais com o sangue de touros e bodes, mas com o sangue divino de Cristo, visando a remissão (perdão) dos pecados. É a promessa final da salvação.",
+      "comentario": "Pilatos tenta novamente persuadir a multidão, demonstrando que compreendia perfeitamente a inocência de Jesus, embora lhe faltasse firmeza para impor a justiça contra a pressão coletiva.",
       "temas": [
-        "Nova Aliança",
-        "Sangue redentor",
-        "Remissão dos pecados"
+        "hesitação",
+        "inocência de Jesus",
+        "pressão"
       ],
       "personagens": [
+        "Pilatos",
         "Jesus"
       ]
     },
     "21": {
-      "parafrase": "No entanto, apesar de toda a beleza e significado deste momento, observem: a mão Daquele que me entregará está comigo, à mesa.",
+      "parafrase": "Eles, contudo, elevavam ainda mais a voz, bradando sem cessar: Crucifique-o! Crucifique-o!",
       "referencias": [
-        "João 13:18",
-        "Salmos 41:9"
+        "Mateus 27:22",
+        "Marcos 15:13",
+        "João 19:6"
       ],
-      "comentario": "Jesus introduz um elemento de dor aguda: a presença física e a intimidade com o traidor. O grego usa 'ἡ χεὶρ τοῦ παραδιδόντος' (hē cheir tou paradidontos), a mão do que entrega, focando no ato específico de Judas.",
+      "comentario": "A crucificação era o suplício romano mais infame, reservado a escravos, estrangeiros e rebeldes políticos. O clamor repetido mostra que os adversários não aceitavam nada menos do que a eliminação pública e vergonhosa de Jesus.",
       "temas": [
-        "Dor da traição",
-        "Intimidade com o traidor",
-        "Conhecimento prévio"
+        "crucificação",
+        "hostilidade",
+        "clamor popular"
       ],
       "personagens": [
-        "Jesus",
-        "Traído"
+        "multidão",
+        "Jesus"
       ]
     },
     "22": {
-      "parafrase": "Pois o Filho do Homem seguirá o caminho que já estava determinado por Deus, o caminho do sofrimento e da morte. Mas, ai daquele homem que O entrega; seria muito melhor para ele jamais ter nascido!'",
+      "parafrase": "Pela terceira vez, Pilatos lhes perguntou: Que crime este homem cometeu? Eu realmente não encontrei nada que justifique condená-lo à morte; vou apenas castigá-lo e soltá-lo.",
       "referencias": [
-        "Atos 2:23",
-        "Romanos 8:28"
+        "Lucas 23:4",
+        "Lucas 23:14",
+        "Atos 13:28"
       ],
-      "comentario": "Este versículo articula a soberania divina sobre o destino humano. Jesus aceita Seu destino ('o Filho do Homem vai, conforme está determinado'), mas condena a escolha moral de Judas, declarando que sua existência seria mais abençoada se fosse nula.",
+      "comentario": "Na terceira e última declaração de inocência, o número três confere solenidade jurídica ao veredito de Pilatos. Ainda assim, ele repete a proposta de açoitar um inocente para apaziguar o tumulto.",
       "temas": [
-        "Soberania Divina",
-        "Destino inevitável",
-        "Condenação moral"
+        "inocência de Jesus",
+        "justiça corrompida",
+        "julgamento"
       ],
       "personagens": [
-        "Filho do Homem (Jesus)",
-        "Judas"
+        "Pilatos",
+        "Jesus"
       ]
     },
     "23": {
-      "parafrase": "Um grande debate irrompeu entre os discípulos. Cada um começou a se perguntar, assustado: 'Será que sou eu aquele que fará uma coisa tão terrível?'",
+      "parafrase": "Porém a multidão pressionava aos brados, exigindo a crucificação, até que o barulho deles acabou vencendo.",
       "referencias": [
-        "Mateus 26:22"
+        "Mateus 27:24",
+        "Marcos 15:15",
+        "João 19:16"
       ],
-      "comentario": "A reação imediata não foi de acusação a Judas, mas de autoexame e medo. O questionamento universal demonstra a consciência de cada um sobre sua própria fragilidade humana diante da tentação.",
+      "comentario": "O verbo usado por Lucas indica que os gritos ganharam força e dominaram a situação. O medo de uma revolta durante a Páscoa, que comprometeria sua posição perante Roma, falou mais alto em Pilatos do que o dever judicial.",
       "temas": [
-        "Dúvida pessoal",
-        "Autoexame",
-        "Medo da falha"
+        "pressão popular",
+        "injustiça",
+        "covardia"
       ],
       "personagens": [
-        "Discípulos"
+        "multidão",
+        "Pilatos"
       ]
     },
     "24": {
-      "parafrase": "Mas a discussão entre eles rapidamente se transformou em outra coisa. Eles começaram a discutir quem dentre eles seria considerado o maior, o mais importante.",
+      "parafrase": "Diante disso, Pilatos sentenciou que fosse cumprido o que eles exigiam.",
       "referencias": [
-        "Marcos 9:34",
-        "Filipenses 2:3"
+        "Mateus 27:26",
+        "Atos 3:13"
       ],
-      "comentario": "Esta transição abrupta do foco no traidor para a disputa de status é reveladora da natureza humana. Mesmo diante da morte iminente de seu Mestre, a vaidade e o desejo de primazia ('magnitude' ou 'grandeza') persistem entre eles.",
+      "comentario": "A decisão oficial não se baseou em provas nem em lei, mas na vontade da turba. O governador abriu mão da justiça para preservar a ordem política imediata.",
       "temas": [
-        "Vaidade",
-        "Disputa por primazia",
-        "Incompreensão do discipulado"
+        "sentença injusta",
+        "autoridade",
+        "condenação"
       ],
       "personagens": [
-        "Discípulos"
+        "Pilatos"
       ]
     },
     "25": {
-      "parafrase": "Então Jesus interveio, corrigindo-os com autoridade suave: 'Na experiência entre os gentios, os reis e os grandes senhores governam com poder e impõem sua autoridade sobre os outros. Eles gostam de ser chamados de benfeitores, de benemerentes.'",
+      "parafrase": "Ele libertou o preso condenado por revolta e assassinato, conforme haviam pedido, e entregou Jesus ao arbítrio deles.",
       "referencias": [
-        "Mateus 20:25",
-        "Romanos 13:1"
+        "Atos 3:14",
+        "Isaías 53:6",
+        "2 Coríntios 5:21"
       ],
-      "comentario": "Jesus contrasta o modelo de liderança mundana (baseado em dominação, 'autoridade' - ἐξουσίαν) com o modelo do Reino. Ele usa a estrutura pagã (gentios) como exemplo negativo daquilo que eles não devem imitar.",
+      "comentario": "O contraste final do julgamento resume o drama da cruz: o culpado sai livre enquanto o inocente é entregue à morte. Lucas usa uma expressão forte ao dizer que Pilatos entregou Jesus à vontade deles.",
       "temas": [
-        "Contraste de liderança",
-        "Modelo pagão",
-        "Autoridade terrena"
+        "substituição",
+        "injustiça",
+        "entrega de Jesus"
       ],
       "personagens": [
+        "Pilatos",
+        "Barrabás",
         "Jesus"
       ]
     },
     "26": {
-      "parafrase": "E, enquanto seguiam, eis que um homem chamado Simão, de Cirene, vinha do campo, e o obrigaram a carregar a pesada e retorcida cruz, que Jesus não podia mais suportar sozinho, colocando-a sobre os ombros deste homem que retornava para casa.",
+      "parafrase": "Enquanto o levavam para a execução, detiveram um homem de Cirene chamado Simão, que retornava do campo, e colocaram a cruz sobre ele para que a carregasse atrás de Jesus.",
       "referencias": [
+        "Mateus 27:32",
         "Marcos 15:21",
-        "Mateus 27:32"
+        "Lucas 9:23"
       ],
-      "comentario": "O ato de forçar Simão, um cireneu (provavelmente um judeu africano ou oriundo da Cirenaica, na Líbia), a carregar a cruz revela a brutalidade do método romano de execução. Ele foi pego de surpresa, tirado de sua rotina. Este não foi um ato voluntário inicial, mas uma imposição da autoridade romana. A cruz era um madeiro de tortura, não apenas um símbolo.",
+      "comentario": "Soldados romanos tinham autoridade para requisitar civis em serviços forçados. Cirene ficava no norte da África e abrigava uma grande comunidade judaica. Para Lucas, a imagem de Simão carregando a cruz atrás de Jesus ecoa diretamente o chamado ao discipulado em Lucas 9:23 e 14:27.",
       "temas": [
-        "O fardo da cruz",
-        "Coerção",
-        "Serviço forçado"
+        "discipulado",
+        "carregar a cruz",
+        "caminho do Calvário"
       ],
       "personagens": [
         "Simão de Cirene",
-        "Jesus"
+        "Jesus",
+        "soldados"
       ]
     },
     "27": {
-      "parafrase": "Uma grande multidão de pessoas e muitas mulheres choravam e lamentavam em grande desespero, seguindo Jesus pela Via Dolorosa, vendo Seu sofrimento extremo.",
+      "parafrase": "Uma grande multidão acompanhava o cortejo, incluindo mulheres que batiam no peito em sinal de dor e choravam por ele.",
       "referencias": [
-        "Lamentações 1:12",
+        "Lucas 8:2",
+        "Lucas 23:48",
         "Zacarias 12:10"
       ],
-      "comentario": "O lamento feminino era uma expressão cultural de profundo pesar. Jesus se dirige especificamente a elas. O verbo grego para chorar aqui ('koptómenos') implica bater no peito em sinal de dor profunda, um luto público e intenso.",
+      "comentario": "Bater no peito era um gesto tradicional de lamento profundo no mundo antigo. Nem toda a população de Jerusalém celebrava a condenação de Jesus; havia pessoas sinceramente consternadas diante do seu sofrimento.",
       "temas": [
-        "Lamento",
-        "Sofrimento de Cristo",
-        "Compaixão"
+        "lamento",
+        "compaixão",
+        "sofrimento"
       ],
       "personagens": [
-        "Mulheres de Jerusalém",
+        "multidão",
+        "mulheres de Jerusalém",
         "Jesus"
       ]
     },
     "28": {
-      "parafrase": "Mas Jesus, virando-se para elas, com a voz carregada pela dor, disse: 'Filhas de Jerusalém, não chorem por Mim, a Minha provação será breve; choreis, sim, por vós mesmas e por vossos filhos!'",
+      "parafrase": "Jesus, porém, voltou-se na direção delas e declarou: Mulheres de Jerusalém, não chorem por minha causa; antes, chorem por vocês mesmas e pelos seus filhos.",
       "referencias": [
-        "Isaías 54:1",
-        "Jeremias 31:15"
+        "Lucas 19:41",
+        "Lucas 21:23"
       ],
-      "comentario": "Este é um ponto de virada crucial. Jesus redireciona o foco da compaixão superficial para o desastre espiritual e físico iminente. Ele reconhece a dor delas, mas aponta para uma dor muito maior que está por vir: a destruição de Jerusalém (o que ocorreria em 70 d.C.).",
+      "comentario": "Mesmo a caminho da cruz, Jesus demonstra compaixão pastoral e visão profética. Ele direciona a atenção das mulheres para o juízo terrível que viria sobre Jerusalém na guerra contra Roma em 70 d.C.",
       "temas": [
-        "Profecia",
-        "Julgamento futuro",
-        "Redirecionamento da dor"
+        "profecia",
+        "juízo sobre Jerusalém",
+        "compaixão"
       ],
       "personagens": [
         "Jesus",
-        "Filhas de Jerusalém"
+        "mulheres de Jerusalém"
       ]
     },
     "29": {
-      "parafrase": "Pois chegará o tempo em que as pessoas dirão: 'Felizes são as mulheres cujos ventres nunca geraram filhos, e cujos seios nunca amamentaram!'. É um tempo de tal desolação que a esterilidade será vista como uma bênção!",
+      "parafrase": "Pois chegará o tempo em que as pessoas dirão: Felizes são as mulheres que não puderam ter filhos, cujo ventre nunca gerou e cujos seios nunca amamentaram.",
       "referencias": [
-        "Oséias 10:8",
-        "Apocalipse 6:16"
+        "Lucas 21:23",
+        "Oséias 9:14"
       ],
-      "comentario": "A linguagem é hiperbólica para enfatizar a magnitude do futuro juízo. A incapacidade de ter e proteger a prole, que normalmente é vista como uma bênção em Israel, torna-se um desejo de não ter experimentado a vida diante do sofrimento que virá.",
+      "comentario": "Na cultura bíblica, a maternidade era vista como grande bênção e a esterilidade como motivo de tristeza. A inversão desse provérbio indica a gravidade extrema da calamidade que atingiria a cidade e suas famílias.",
       "temas": [
-        "Desolação",
-        "Juízo divino",
-        "Inversão de valores"
+        "tribulação",
+        "juízo",
+        "profecia"
       ],
-      "personagens": []
+      "personagens": [
+        "Jesus"
+      ]
     },
     "30": {
-      "parafrase": "Nessa hora de terror, eles implorarão às montanhas e aos montes: 'Caiam sobre nós e nos escondam!', clamando pela proteção das rochas contra a ira que se aproxima.",
+      "parafrase": "Naquela época, suplicarão às montanhas que desabem sobre eles e às colinas que os escondam.",
       "referencias": [
+        "Oséias 10:8",
         "Isaías 2:19",
-        "Apocalipse 6:15-17"
+        "Apocalipse 6:16"
       ],
-      "comentario": "Esta imagem ecoa as profecias do Antigo Testamento sobre o 'Dia do Senhor' (Yaom YHWH). O desejo de ser esmagado pela montanha, em vez de enfrentar o juízo, mostra o pavor absoluto daquele evento vindouro.",
+      "comentario": "Jesus cita a linguagem profética de Oséias 10:8, originalmente dirigida à queda de Samaria, para descrever o desespero dos habitantes de Jerusalém diante do juízo iminente. Essa mesma imagem reaparece em Apocalipse 6:16.",
       "temas": [
-        "Pavor",
-        "Dia do Senhor",
-        "Ocultação"
+        "juízo divino",
+        "desespero",
+        "cumprimento das Escrituras"
       ],
-      "personagens": []
+      "personagens": [
+        "Jesus"
+      ]
     },
     "31": {
-      "parafrase": "Porque, se fazem isto comigo, que sou a lenha verde (o inocente que sofre), o que acontecerá com o lenho seco (o pecador culpado)?",
+      "parafrase": "Afinal, se tratam assim a madeira ainda verde, o que acontecerá quando a madeira estiver seca?",
       "referencias": [
         "Ezequiel 20:47",
-        "Miquéias 7:9"
+        "1 Pedro 4:17"
       ],
-      "comentario": "Esta é uma analogia poderosa. Jesus é a 'lenha verde' (rhabdos), que deveria ser difícil de queimar, representando Sua inocência relativa (comparada aos líderes religiosos e aos criminosos crucificados ao lado). Se o justo sofre tanto, qual será a punição reservada aos ímpios, a 'lenha seca' que queima facilmente?",
+      "comentario": "Neste provérbio, o lenho verde representa o próprio Jesus, inocente e cheio de vida, enquanto o lenho seco simboliza a cidade culpada e pronta para o fogo do juízo. Se Roma agiu com tal brutalidade contra um inocente, muito pior seria o destino de uma nação em rebelião.",
       "temas": [
-        "Inocência",
-        "Justiça retributiva",
-        "Analogia da madeira"
+        "provérbio",
+        "inocência e culpa",
+        "juízo"
       ],
       "personagens": [
         "Jesus"
       ]
     },
     "32": {
-      "parafrase": "Além disso, levaram dois outros indivíduos, que eram verdadeiros malfeitores e nascidos para o crime, para serem crucificados com Ele, um de cada lado.",
+      "parafrase": "Com ele eram conduzidos também dois criminosos, destinados a morrer na mesma ocasião.",
       "referencias": [
-        "Marcos 15:27",
-        "Isaías 53:12"
+        "Isaías 53:12",
+        "Lucas 22:37"
       ],
-      "comentario": "A inserção de dois ladrões ('lestai', bandidos/rebeldes políticos ou criminosos comuns) cumpre a profecia da associação do Servo Sofredor com os transgressores. Isso contextualiza Jesus como sendo punido entre os piores elementos da sociedade.",
+      "comentario": "A execução de Jesus ao lado de dois malfeitores cumpre a profecia de Isaías 53:12, que o próprio Jesus havia citado em Lucas 22:37: ele foi contado com os transgressores.",
       "temas": [
-        "Execução",
-        "Cumprimento profético",
-        "Associação com pecadores"
+        "cumprimento profético",
+        "crucificação",
+        "identificação com pecadores"
       ],
       "personagens": [
         "Jesus",
-        "Dois criminosos"
+        "dois malfeitores"
       ]
     },
     "33": {
-      "parafrase": "Quando chegaram ao lugar chamado Caveira (Gólgota), ali O pregaram na cruz, e juntamente com Ele pregaram os dois ladrões, um à Sua direita e outro à Sua esquerda.",
+      "parafrase": "Ao alcançarem o sítio conhecido como Calvário, pregaram Jesus na cruz e fizeram o mesmo com os dois criminosos, colocando um de cada lado dele.",
       "referencias": [
-        "João 19:17",
-        "Filipenses 2:8"
+        "Mateus 27:33",
+        "Marcos 15:22",
+        "João 19:17"
       ],
-      "comentario": "Gólgota, ou 'Lugar da Caveira', era provavelmente um local de execuções públicas fora dos muros da cidade, nomeado por sua aparência ou por ser um antigo cemitério. A colocação central de Jesus reforça Sua posição como o foco principal do evento, apesar de ser o suposto criminoso.",
+      "comentario": "Lucas emprega a tradução grega Kranion (Calvário, lugar da Caveira), evitando o termo aramaico Gólgota para facilitar a compreensão dos leitores gentios. A sobriedade com que os Evangelhos descrevem a crucificação evita sensacionalismo e concentra a atenção no significado redentor do evento.",
       "temas": [
-        "Crucificação",
-        "Gólgota",
-        "Execução pública"
+        "crucificação",
+        "Calvário",
+        "sacrifício"
       ],
       "personagens": [
         "Jesus",
-        "Dois criminosos"
+        "dois malfeitores",
+        "soldados"
       ]
     },
     "34": {
-      "parafrase": "Então Jesus, fitando o céu com a alma dilacerada, proferiu as palavras que rasgam o coração: 'Meu Pai, perdoa-lhes, porque eles realmente não sabem o que estão fazendo com este ato terrível!'",
+      "parafrase": "Mesmo assim, Jesus orava: Pai, perdoa esta gente, pois eles não compreendem o que estão fazendo. Enquanto isso, os soldados dividiram as roupas dele tirando sortes.",
       "referencias": [
-        "Atos 3:17",
-        "1 Pedro 2:23"
+        "Salmos 22:18",
+        "Isaías 53:12",
+        "Atos 7:60"
       ],
-      "comentario": "Esta é a primeira das Sete Palavras da Cruz. O verbo grego para perdoar ('aphorémi') implica 'deixar ir' ou 'remitir'. É um ato de intercessão radical, demonstrando que a ignorância do carrasco (a falta de plena consciência do que estavam fazendo ao Messias) é o motivo pelo qual Ele clama por misericórdia em seu favor.",
+      "comentario": "A oração de perdão na cruz cumpre Isaías 53:12, onde o servo intercede pelos transgressores, e reflete o ensino de Jesus sobre amar os inimigos em Lucas 6:27-28. A divisão das vestes por sorteio cumpre o Salmo 22:18. Em Atos 7:60, Estêvão segue o mesmo exemplo de perdão ao morrer.",
       "temas": [
-        "Perdão",
-        "Intercessão",
-        "Ignorância"
+        "perdão",
+        "intercessão",
+        "cumprimento das Escrituras"
       ],
       "personagens": [
         "Jesus",
-        "Pai"
+        "Deus",
+        "soldados"
       ]
     },
     "35": {
-      "parafrase": "O povo que estava ali assistindo e os soldados que montavam guarda observavam, e até mesmo zombavam d'Ele, dizendo com escárnio: 'Se Ele é o Salvador enviado por Deus, que se salve a Si mesmo, se for capaz!'",
+      "parafrase": "A multidão permanecia ali observando toda a cena, enquanto os chefes religiosos zombavam dele, dizendo: Ele livrou outras pessoas; que livre a si próprio agora, se realmente é o Messias escolhido por Deus.",
       "referencias": [
-        "Salmos 22:7-8",
-        "Mateus 27:41-43"
+        "Salmos 22:7",
+        "Salmos 22:8",
+        "Lucas 9:35"
       ],
-      "comentario": "O contraste entre a súplica de perdão (v. 34) e o escárnio público (v. 35) é chocante. Os soldados, em particular, teriam desafios ou ordens para executar a sentença, e a zombaria deles visava minar qualquer pretensão messiânica.",
+      "comentario": "O escárnio das autoridades ecoa diretamente o Salmo 22:7-8. Ironia central da crucificação: justamente por não salvar a si mesmo é que Jesus realiza a salvação dos outros. O título escolhido de Deus retoma a voz celestial na transfiguração em Lucas 9:35.",
       "temas": [
-        "Zombaria",
-        "Desafio",
-        "Escárnio público"
+        "zombaria",
+        "Messias",
+        "salvação"
       ],
       "personagens": [
-        "Povo",
-        "Soldados romanos",
+        "povo",
+        "autoridades",
         "Jesus"
       ]
     },
     "36": {
-      "parafrase": "Os soldados também entraram na zombaria, oferecendo-Lhe vinagre azedo em uma esponja, dizendo: 'Toma um gole, se és o Rei dos Judeus!'",
+      "parafrase": "Os soldados romanos também faziam troça dele; chegavam perto e lhe ofereciam vinho azedo,",
       "referencias": [
         "Salmos 69:21",
-        "João 19:28"
+        "Mateus 27:48",
+        "João 19:29"
       ],
-      "comentario": "O vinho azedo (ou 'posca', uma bebida comum para legionários) servia tanto para insultar quanto, ironicamente, para prolongar a agonia. O desafio era um teste cínico à identidade que Ele afirmava ter: Rei.",
+      "comentario": "O vinagre mencionado era a bebida barata e ácida comum entre os soldados romanos. A oferta feita em tom de zombaria evoca o Salmo 69:21, onde o justo sofredor recebe vinagre em sua sede.",
       "temas": [
-        "Insulto",
-        "Realeza de Cristo",
-        "Sofrimento físico"
+        "zombaria",
+        "sofrimento",
+        "cumprimento das Escrituras"
       ],
       "personagens": [
-        "Soldados romanos",
+        "soldados",
         "Jesus"
       ]
     },
     "37": {
-      "parafrase": "E, de forma sarcástica, um dos malfeitores pendurados ao lado perguntou-Lhe, com escárnio: 'E então? Não és Tu o Cristo? Se fores, prove isso a todos nós, salvando-te a Ti mesmo e salvando-nos também!'",
+      "parafrase": "provocando-o com estas palavras: Se você é de fato o soberano dos judeus, salve a si mesmo!",
       "referencias": [
-        "Mateus 27:44"
+        "Lucas 4:3",
+        "Lucas 23:3",
+        "Mateus 27:40"
       ],
-      "comentario": "O ladrão mais ousado ecoa a zombaria dos soldados, exigindo um milagre de demonstração de poder. Ele vê a crucificação como a prova definitiva da ineficácia de Jesus, a menos que Ele desça da cruz.",
+      "comentario": "O desafio dos soldados repete o mesmo padrão das tentações no deserto em Lucas 4, exigindo uma demonstração egoísta de poder. Os líderes religiosos zombaram do título religioso de Cristo, enquanto os soldados ridicularizaram o título político de rei.",
       "temas": [
-        "Desafio",
-        "Falta de fé",
-        "Poder divino"
+        "tentação",
+        "realeza de Jesus",
+        "escárnio"
       ],
       "personagens": [
-        "Ladrão impenitente",
+        "soldados",
         "Jesus"
       ]
     },
     "38": {
-      "parafrase": "Mas o outro ladrão, que estava do lado oposto, repreendeu duramente o seu companheiro, dizendo: 'Nós recebemos a nossa punição com justiça, pois merecemos o que estamos sofrendo; este homem, contudo, não fez nada de errado!'",
+      "parafrase": "Acima da cabeça dele havia uma placa com a inscrição, redigida em grego, latim e hebraico: ESTE É O REI DOS JUDEUS.",
       "referencias": [
-        "Romanos 2:1",
-        "Tiago 1:13"
+        "Mateus 27:37",
+        "Marcos 15:26",
+        "João 19:19"
       ],
-      "comentario": "Este ladrão demonstra um despertar de consciência ('epigrafe' – um título ou placa, referindo-se talvez à placa afixada acima da cabeça de Jesus). Ele reconhece a justiça de sua própria pena e, por contraste, a inocência de Jesus. É um reconhecimento da verdade em meio ao caos.",
+      "comentario": "Era costume romano afixar na cruz o motivo oficial da condenação. Embora Pilatos tenha mandado escrever o título como advertência política, a placa acabou proclamando a verdade sobre Jesus nas línguas da cultura, do império e da fé judaica. A nota sobre os três idiomas aparece entre colchetes na ARA por variação manuscrita.",
       "temas": [
-        "Reconhecimento da culpa",
-        "Justiça",
-        "Inocência de Cristo"
+        "realeza de Jesus",
+        "proclamação universal",
+        "crucificação"
       ],
       "personagens": [
-        "Ladrão penitente",
-        "Ladrão impenitente",
         "Jesus"
       ]
     },
     "39": {
-      "parafrase": "Então, voltando-se para Jesus, o ladrão que o reconheceu em Sua inocência, pediu com humildade: 'Lembre-se de mim, Jesus, quando você entrar no Seu Reino glorioso!'",
+      "parafrase": "Um dos criminosos pendurados ali o insultava, dizendo: Você não é o Messias? Então salve a si próprio e tire a nós daqui também!",
       "referencias": [
-        "Salmos 116:5",
-        "Mateus 10:32"
+        "Mateus 27:44",
+        "Marcos 15:32"
       ],
-      "comentario": "Este ladrão exibe a mais pura fé: ele não pede resgate físico imediato, mas a inclusão na futura soberania de Jesus. Ele confessa a realeza de Jesus (Seu Reino) mesmo quando este está na sua forma mais humilhada. Este é o primeiro 'conversão' documentada no Novo Testamento.",
+      "comentario": "Um dos malfeitores une-se ao coro de zombaria dos líderes e dos soldados, encarando a salvação apenas como livramento físico imediato da morte na cruz.",
       "temas": [
-        "Fé salvadora",
-        "Reino futuro",
-        "Súplica"
+        "blasfêmia",
+        "incredulidade",
+        "desespero"
       ],
       "personagens": [
-        "Ladrão penitente",
+        "malfeitor impenitente",
         "Jesus"
       ]
     },
     "40": {
-      "parafrase": "E Jesus respondeu a ele com uma promessa solene e imediata: 'Em verdade, eu te digo hoje: hoje mesmo você estará Comigo no Paraíso, meu amigo!'",
+      "parafrase": "O outro criminoso, contudo, chamou-lhe a atenção, perguntando: Você nem sequer teme a Deus, mesmo estando debaixo da mesma condenação?",
       "referencias": [
-        "João 14:2-3",
-        "Hebreus 4:1",
-        "2 Coríntios 5:8"
+        "Provérbios 1:7",
+        "Lucas 12:5"
       ],
-      "comentario": "Esta é a segunda palavra da cruz. A ênfase está no 'hoje' ('sêmeron'). Jesus garante que a separação pela morte não será adiada para um futuro distante, mas que a união com Ele no estado abençoado ('Paraíso', referência ao jardim, o lugar de bem-aventurança) ocorrerá imediatamente após a morte.",
+      "comentario": "Este diálogo é exclusivo do Evangelho de Lucas. O segundo malfeitor demonstra temor a Deus no limiar da morte, reconhecendo que a prestação de contas diante do Criador é mais séria do que a sentença romana.",
       "temas": [
-        "Promessa imediata",
-        "Salvação",
-        "Paraíso"
+        "temor a Deus",
+        "repreensão",
+        "arrependimento"
       ],
       "personagens": [
-        "Jesus",
-        "Ladrão penitente"
+        "malfeitor arrependido",
+        "malfeitor impenitente",
+        "Deus"
       ]
     },
     "41": {
-      "parafrase": "Enquanto isso, tudo o que se referia a Jesus era um espetáculo de vergonha, pois os líderes religiosos e a multidão continuavam a zombar d'Ele, dizendo em coro: 'Ele salvou os outros, que se salve a Si mesmo, se for o Messias de Deus e o Eleito!'",
+      "parafrase": "Quanto a nós, a punição é merecida, pois estamos pagando pelo que fizemos; mas este homem não praticou nenhum mal.",
       "referencias": [
-        "Mateus 27:42",
-        "Salmos 22:1"
+        "Lucas 23:4",
+        "Lucas 23:47",
+        "1 Pedro 2:22"
       ],
-      "comentario": "A repetição do desafio visa reforçar a ideia de que o sofrimento físico deveria ceder lugar à demonstração de poder, conforme os padrões humanos e religiosos da época esperavam do Messias. A ironia é que a verdadeira salvação estava ocorrendo de forma não visível.",
+      "comentario": "O verdadeiro arrependimento começa pela confissão honesta da própria culpa sem desculpas. Ao mesmo tempo, o malfeitor torna-se mais uma testemunha da inocência absoluta de Jesus.",
       "temas": [
-        "Ironia",
-        "Desafio público",
-        "Expectativa messiânica"
+        "confissão",
+        "justiça",
+        "inocência de Jesus"
       ],
       "personagens": [
-        "Líderes religiosos",
-        "Multidão",
+        "malfeitor arrependido",
         "Jesus"
       ]
     },
     "42": {
-      "parafrase": "Finalmente, o ladrão arrependido se voltou para Jesus e Lhe disse, com uma fé que se tornava cada vez mais clara: 'Senhor, quando vieres com todo o Teu poder e glória, lembre-se de mim!'",
+      "parafrase": "Em seguida, dirigiu-se a ele: Jesus, não te esqueças de mim quando chegares ao teu reino.",
       "referencias": [
-        "Mateus 16:27",
-        "Apocalipse 19:11"
+        "Salmos 106:4",
+        "Lucas 18:13"
       ],
-      "comentario": "Nota: Este versículo 42 parece ser uma fusão ou repetição do pedido do ladrão (v. 39) em algumas tradições narrativas, mas no contexto de Lucas, ele serve para reafirmar a convicção do ladrão que acabou de receber a promessa de Jesus. Ele agora chama Jesus de 'Kyrie' (Senhor), reconhecendo Sua soberania futura.",
+      "comentario": "Em meio à derrota aparente da cruz, esse homem enxerga pela fé que Jesus é verdadeiramente um rei cujo reino ultrapassa a morte. Seu pedido humilde ecoa as orações do Antigo Testamento que pedem a Deus que se lembre com misericórdia.",
       "temas": [
-        "Reconhecimento de Soberania",
-        "Fé",
-        "Chamado de Senhor"
+        "fé",
+        "reino de Deus",
+        "misericórdia"
       ],
       "personagens": [
-        "Ladrão penitente",
+        "malfeitor arrependido",
         "Jesus"
       ]
     },
     "43": {
-      "parafrase": "E Jesus, em resposta, reafirmou Sua promessa de uma forma categórica: 'Eu garanto a você, hoje mesmo, você estará comigo no lugar da bem-aventurança eterna!'",
+      "parafrase": "Jesus lhe garantiu: Com toda a certeza te afirmo que ainda hoje estarás ao meu lado no paraíso.",
       "referencias": [
-        "João 17:24",
-        "Filipenses 1:23"
+        "2 Coríntios 12:4",
+        "Apocalipse 2:7"
       ],
-      "comentario": "Este versículo (43) é a segunda confirmação da promessa, reforçando a urgência e a certeza do 'hoje'. Embora alguns manuscritos gregos não incluam este 42 e 43, a presença deles nos textos mais robustos enfatiza a resposta imediata de Jesus ao arrependimento do homem.",
+      "comentario": "A palavra paraíso designava originalmente um jardim murado e passou a indicar na literatura judaica e no Novo Testamento o lugar de bem-aventurança na presença de Deus. A promessa de Jesus mostra que a salvação é fruto da graça mediante a fé, sem depender de méritos acumulados.",
       "temas": [
-        "Certeza da salvação",
-        "Pacto",
-        "Bem-aventurança"
+        "graça",
+        "salvação",
+        "paraíso"
       ],
       "personagens": [
         "Jesus",
-        "Ladrão penitente"
+        "malfeitor arrependido"
       ]
     },
     "44": {
-      "parafrase": "Aproximadamente ao meio-dia, uma escuridão sobrenatural e profunda cobriu toda a terra, estendendo-se até as três da tarde, como se o sol tivesse sido extinto.",
+      "parafrase": "Por volta do meio-dia, o sol perdeu o brilho e uma escuridão cobriu toda a região até as três horas da tarde.",
       "referencias": [
-        "Amós 5:18",
-        "Joel 2:31"
+        "Amós 8:9",
+        "Mateus 27:45",
+        "Marcos 15:33"
       ],
-      "comentario": "Este evento não é um eclipse comum (que não duraria três horas). É um sinal cósmico ('ekleipsis tou heliou' – apagão do sol) que aponta para o Juízo e o sofrimento extremo de Deus. A duração (do meio-dia às três da tarde) coincide com as horas de maior luz, tornando a escuridão mais impactante.",
+      "comentario": "Na contagem judaica do dia, a hora sexta corresponde ao meio-dia e a hora nona às três da tarde. Na tradição profética, como em Amós 8:9, a escuridão ao meio-dia é sinal de luto cósmico e de juízo divino.",
       "temas": [
-        "Sinais cósmicos",
-        "Juízo",
-        "Escuridão sobrenatural"
+        "sinais cósmicos",
+        "juízo",
+        "morte de Jesus"
       ],
-      "personagens": []
+      "personagens": [
+        "Jesus"
+      ]
     },
     "45": {
-      "parafrase": "Pois o véu que separava o Santo dos Santos no Templo foi rasgado de cima a baixo, num rasgo violento, simbolizando que o acesso direto a Deus estava agora aberto para todos.",
+      "parafrase": "Nesse momento, a cortina do templo rasgou-se exatamente pelo meio.",
       "referencias": [
-        "Hebreus 10:19-22",
-        "Êxodo 26:31-33"
+        "Êxodo 26:31",
+        "Hebreus 10:19",
+        "Hebreus 10:20"
       ],
-      "comentario": "Este é um evento simultâneo e de significado teológico imenso. O véu (katapétasma) impedia a entrada da maioria no Santo dos Santos. O rasgo, de cima para baixo (indicando a ação divina), sinaliza que o sacrifício de Jesus tornou obsoleta a antiga mediação sacerdotal e o sistema sacrificial. O caminho para Deus está aberto.",
+      "comentario": "O véu separava o Lugar Santo do Santo dos Santos, onde apenas o sumo sacerdote entrava uma vez por ano. Seu rasgamento simboliza tanto o fim do antigo sistema sacrificial quanto a abertura do acesso direto a Deus por meio da morte de Jesus.",
       "temas": [
-        "Ato de Deus",
-        "Novo Pacto",
-        "Acesso a Deus"
+        "acesso a Deus",
+        "templo",
+        "nova aliança"
       ],
-      "personagens": []
+      "personagens": [
+        "Jesus"
+      ]
     },
     "46": {
-      "parafrase": "E Jesus bradou com a voz forte e final, exalando Seu último suspiro: 'Pai, coloco o Meu espírito em Suas mãos!', entregando-se totalmente ao Criador.",
+      "parafrase": "Então Jesus bradou com voz forte: Pai, entrego o meu espírito em tuas mãos! Logo após dizer essas palavras, deu o último suspiro.",
       "referencias": [
         "Salmos 31:5",
+        "João 10:18",
         "Atos 7:59"
       ],
-      "comentario": "Esta é a terceira (e muitas vezes citada como quarta, dependendo da tradição) palavra da cruz. O uso de 'Pai' ('Pater') mostra a restauração do relacionamento íntimo, mesmo no momento da separação da vida terrena. A entrega do espírito ('pneuma') é um ato voluntário de rendição final à vontade do Pai.",
+      "comentario": "Jesus morre recitando o Salmo 31:5, tradicional oração judaica de confiança noturna, acrescentando o tratamento íntimo Pai. O brado em alta voz mostra que ele entregou sua vida voluntariamente e em plena comunhão com Deus.",
       "temas": [
-        "Rendição",
-        "Morte voluntária",
-        "Paternidade divina"
+        "morte de Jesus",
+        "confiança em Deus",
+        "entrega voluntária"
       ],
       "personagens": [
         "Jesus",
-        "Pai"
+        "Deus"
       ]
     },
     "47": {
-      "parafrase": "Ao testemunhar tudo o que havia acontecido, o centurião romano, que supervisionava a execução, olhou para o céu e exclamou, cheio de temor e admiração: 'Certamente este homem era Justo!'",
+      "parafrase": "Ao presenciar tudo o que acontecera, o oficial romano louvou a Deus e afirmou: Sem dúvida alguma, este homem era justo.",
       "referencias": [
         "Mateus 27:54",
-        "Números 23:10"
+        "Marcos 15:39",
+        "Atos 3:14"
       ],
-      "comentario": "A confissão do centurião, um gentio e um carrasco, é o testemunho final e mais poderoso da inocência de Jesus diante da autoridade romana. O termo grego para 'Justo' ('dikaios') reconhece a retidão moral absoluta de Jesus, contrastando com a condenação legal.",
+      "comentario": "O centurião, comandante de cerca de cem soldados romanos, glorifica a Deus e profere o veredito final sobre Jesus. Em Lucas, o destaque recai sobre a justiça e inocência de Jesus, encerrando a série de testemunhos que começou com Pilatos.",
       "temas": [
-        "Confissão gentia",
-        "Inocência reconhecida",
-        "Temor reverencial"
+        "testemunho gentílico",
+        "inocência de Jesus",
+        "louvor a Deus"
       ],
       "personagens": [
-        "Centurião",
+        "centurião",
+        "Deus",
         "Jesus"
       ]
     },
     "48": {
-      "parafrase": "Toda a multidão que se reunira para ver o espetáculo, vendo os sinais terríveis e o que havia acabado de ocorrer, bateu no peito, sentindo um profundo remorso, e voltou para casa com o coração pesado.",
+      "parafrase": "Todas as pessoas que haviam se aglomerado para assistir àquilo, ao verem o desenrolar dos fatos, foram embora batendo no peito em profundo pesar.",
       "referencias": [
-        "Joel 2:12",
-        "Miquéias 6:3"
+        "Lucas 18:13",
+        "Lucas 23:27",
+        "Zacarias 12:10"
       ],
-      "comentario": "O remorso ('typtein ta eutra' - bater no peito) é uma resposta física e emocional à revelação da identidade de Jesus (o Justo) e aos sinais cósmicos. A multidão, que talvez tenha clamado por Sua morte, agora enfrenta as consequências de sua cegueira, voltando para casa em profunda reflexão.",
+      "comentario": "A atmosfera de curiosidade e escárnio transforma-se em contrição e remorso. O gesto de bater no peito prepara o terreno espiritual para o arrependimento em massa que ocorrerá em Jerusalém no dia de Pentecostes em Atos 2.",
       "temas": [
-        "Arrependimento",
-        "Impacto dos sinais",
-        "Consciência"
+        "arrependimento",
+        "lamento",
+        "impacto da cruz"
       ],
       "personagens": [
-        "Multidão",
-        "Jesus"
+        "multidão"
       ]
     },
     "49": {
-      "parafrase": "Mas Seus amigos mais íntimos, incluindo as mulheres que O haviam seguido desde a Galileia, observavam tudo à distância, de forma respeitosa e silenciosa, testemunhando o fim.",
+      "parafrase": "Contudo, todos os que conheciam Jesus e as mulheres que o haviam acompanhado desde a Galileia ficaram a certa distância, observando tudo o que acontecia.",
       "referencias": [
-        "Marcos 15:40-41",
-        "João 19:25"
+        "Salmos 38:11",
+        "Lucas 8:2",
+        "Lucas 24:10"
       ],
-      "comentario": "Em contraste com a multidão remorsosa e os inimigos zombeteiros, o círculo íntimo de discípulos e seguidores (principalmente mulheres) permaneceu fiel, observando à distância, mantendo a dignidade e o respeito em meio ao horror.",
+      "comentario": "A presença dessas testemunhas oculares assegura a continuidade histórica entre a crucificação, o sepultamento e a descoberta do túmulo vazio no capítulo seguinte. A menção aos conhecidos distantes também evoca o Salmo 38:11.",
       "temas": [
-        "Fidelidade",
-        "Testemunho",
-        "Distância respeitosa"
+        "testemunhas oculares",
+        "fidelidade",
+        "mulheres discípulas"
       ],
       "personagens": [
-        "Amigos de Jesus",
-        "Mulheres da Galileia"
-      ]
-    },
-    "50": {
-      "parafrase": "Havia um homem justo e bom, chamado José, que era membro do Sinédrio, mas que não havia concordado com a decisão de crucificar Jesus; ele foi até Pilatos e pediu com ousadia permissão para levar o corpo do Senhor.",
-      "referencias": [
-        "Mateus 27:57",
-        "Isaías 53:9"
-      ],
-      "comentario": "José de Arimateia é apresentado como um homem de retidão ('dikaios') e boa reputação. Sua ação é corajosa, pois ele era um membro influente que se opôs à sentença (conforme outros evangelhos). Pedir o corpo era arriscado, pois envolvia associar-se publicamente a um condenado.",
-      "temas": [
-        "Ação corajosa",
-        "Sepultamento",
-        "Membro do Sinédrio"
-      ],
-      "personagens": [
-        "José de Arimateia",
-        "Pilatos",
+        "conhecidos de Jesus",
+        "mulheres da Galileia",
         "Jesus"
       ]
     },
-    "51": {
-      "parafrase": "Agora, eis que surge José de Arimateia, um homem de grande prestígio e influência na cidade, que, embora fosse um discípulo secreto de Jesus por medo das represálias da oposição, finalmente teve a coragem de se manifestar. Ele não havia concordado com as ações e decisões cruéis do Sinédrio contra o Mestre. Movido por um amor e respeito recém-despertados, José se dirige com ousadia até a autoridade romana, Pilatos, para pedir uma permissão especial e urgente.",
+    "50": {
+      "parafrase": "Havia um homem chamado José, integrante do conselho judaico, pessoa íntegra e reta,",
       "referencias": [
         "Mateus 27:57",
-        "Marcos 15:43"
+        "Marcos 15:43",
+        "João 19:38"
       ],
-      "comentario": "Este versículo introduz José de Arimateia, que, segundo os outros evangelhos, era membro do Sinédrio (conselho judaico). O termo grego para 'assessor' (Boulētēs) sugere sua posição de destaque. O fato de ser um 'discípulo secreto' indica o perigo de seguir publicamente Jesus naqueles dias. Sua ação é um ato de fé pública e corajosa, contrastando com a negação de Pedro.",
+      "comentario": "Lucas apresenta José como alguém de caráter aprovado diante de Deus, usando qualificações semelhantes às de Zacarias, Isabel e Simeão no início do Evangelho.",
       "temas": [
-        "Coragem na Fé",
-        "Confissão Pública",
-        "Justiça e Autoridade"
+        "integridade",
+        "coragem",
+        "sepultamento"
       ],
       "personagens": [
-        "José de Arimateia",
-        "Pilatos"
+        "José de Arimateia"
+      ]
+    },
+    "51": {
+      "parafrase": "que não havia apoiado a decisão nem a atitude dos demais membros; ele era natural de Arimateia, cidade da Judeia, e aguardava a chegada do reino de Deus.",
+      "referencias": [
+        "Lucas 2:25",
+        "Lucas 2:38",
+        "Marcos 15:43"
+      ],
+      "comentario": "A observação de Lucas esclarece que a condenação de Jesus no Sinédrio não contou com a aprovação de José. Ele fazia parte do remanescente fiel em Israel que aguardava a consolação e o reino de Deus.",
+      "temas": [
+        "esperança messiânica",
+        "fidelidade",
+        "reino de Deus"
+      ],
+      "personagens": [
+        "José de Arimateia"
       ]
     },
     "52": {
-      "parafrase": "José, tendo se aproximado de Pilatos, pediu-lhe audaciosamente o corpo de Jesus. Ele queria tirar Jesus daquela cruz ignominiosa e tratá-Lo com a dignidade que merecia um corpo sagrado, antes que o sol se pusesse e o sábado começasse.",
+      "parafrase": "Ele foi até Pilatos e solicitou autorização para retirar o corpo de Jesus.",
       "referencias": [
+        "Deuteronômio 21:23",
+        "Marcos 15:43",
         "João 19:38"
       ],
-      "comentario": "O pedido específico do corpo ('sōma') demonstra a crença de José na realidade da morte de Jesus, contrastando com as mentiras espalhadas pela liderança judaica. A urgência em obter o corpo antes do pôr do sol (início do Shabat) era crucial, pois a lei judaica proibia que um corpo permanecesse pendurado durante o dia de descanso santo.",
+      "comentario": "Pedir o corpo de um condenado por sedição envolvia risco pessoal e político. Além disso, a Lei em Deuteronômio 21:23 determinava que o corpo de um executado não permanecesse no madeiro durante a noite, especialmente às vésperas do sábado.",
       "temas": [
-        "Sepultamento Digno",
-        "Respeito ao Shabat",
-        "Reconhecimento da Morte"
+        "coragem",
+        "respeito",
+        "cumprimento da Lei"
       ],
       "personagens": [
         "José de Arimateia",
@@ -856,69 +933,71 @@
       ]
     },
     "53": {
-      "parafrase": "Pilatos, depois de se certificar de que Jesus realmente havia morrido (pois a crucificação normalmente era um processo lento), deu a permissão a José para que tomasse posse do cadáver. Assim, a permuta foi efetuada: o corpo de Cristo passou das mãos dos executores romanos para as mãos de um fiel seguidor.",
+      "parafrase": "Depois de descê-lo da cruz, envolveu o corpo em um tecido de linho e o colocou em uma sepultura escavada na pedra, que ainda não havia sido usada por ninguém.",
       "referencias": [
-        "Marcos 15:44"
+        "Isaías 53:9",
+        "Mateus 27:60",
+        "Atos 13:29"
       ],
-      "comentario": "A necessidade de Pilatos confirmar a morte ('eíper ei dédosmenon' – se lhe era permitido) é notável. Em casos de crucificação, era comum que as autoridades romanas tivessem certeza da morte. A entrega do corpo era um ato administrativo que agora se tornava um ato de profunda devoção.",
+      "comentario": "O sepultamento honroso em um túmulo novo cumpre Isaías 53:9 e elimina qualquer dúvida posterior sobre a identidade do corpo quando o túmulo for encontrado vazio no domingo.",
       "temas": [
-        "Autoridade Romana",
-        "Concessão da Permissão",
-        "Transição de Custódia"
+        "sepultamento",
+        "cumprimento profético",
+        "evidência histórica"
       ],
       "personagens": [
-        "Pilatos",
         "José de Arimateia",
         "Jesus"
       ]
     },
     "54": {
-      "parafrase": "Atendendo à pressa imposta pela chegada iminente do dia de repouso, José correu para realizar os ritos finais. Ele desceu Jesus da cruz, envolveu-O cuidadosamente com um lençol de linho fino e puro, como era costume para sepultamentos honrosos, e o preparou para o descanso.",
+      "parafrase": "Aquele era o dia da preparação, e o descanso do sábado já estava prestes a começar.",
       "referencias": [
-        "João 19:39-40",
-        "Isaías 53:9"
+        "Êxodo 16:23",
+        "Marcos 15:42",
+        "João 19:31"
       ],
-      "comentario": "O uso do 'sindōn' (linho fino/crepe), mencionado em outros evangelhos, indica um sepultamento de alguém de posses, não de um criminoso comum. O ato de 'descer' (katabibsas) e 'envolver' (endysas) é um ato de reverência e cuidado extremo, um contraste brutal com a violência da crucificação.",
+      "comentario": "O dia da preparação era a sexta-feira, quando os judeus deixavam tudo pronto antes do pôr do sol, momento em que se iniciava oficialmente o sábado. A proximidade do crepúsculo explica a pressa no sepultamento.",
       "temas": [
-        "Ritos Funerários",
-        "Luto",
-        "Honra Póstuma"
+        "sábado",
+        "preparação",
+        "cronologia da paixão"
+      ],
+      "personagens": []
+    },
+    "55": {
+      "parafrase": "As mulheres que tinham acompanhado Jesus desde a Galileia foram atrás, observaram a sepultura e viram exatamente de que maneira o corpo havia sido colocado ali.",
+      "referencias": [
+        "Mateus 27:61",
+        "Marcos 15:47",
+        "Lucas 24:1"
+      ],
+      "comentario": "A atenção das mulheres ao local exato do túmulo e à disposição do corpo descarta a hipótese de que elas tenham se enganado de sepultura na manhã da ressurreição.",
+      "temas": [
+        "testemunhas oculares",
+        "devoção",
+        "sepultamento"
       ],
       "personagens": [
-        "José de Arimateia",
+        "mulheres da Galileia",
         "Jesus"
       ]
     },
-    "55": {
-      "parafrase": "As mulheres que haviam acompanhado Jesus desde a Galileia, testemunhando cada detalhe da Paixão, seguiram José de perto. Elas observaram atentamente todo o processo de como o corpo do seu Mestre foi retirado da madeira e como foi preparado, gravando cada movimento em suas memórias.",
-      "referencias": [
-        "Mateus 27:55-56",
-        "Marcos 15:40-41"
-      ],
-      "comentario": "A presença das mulheres (incluindo Maria Madalena e outras) é constante, representando a fidelidade que faltou a muitos dos discípulos homens. Elas são as testemunhas primárias do sepultamento, o que se tornará fundamental para o testemunho da Ressurreição. A observação atenta ('parēkolouthēsan') delas é um ponto chave de continuidade narrativa.",
-      "temas": [
-        "Fidelidade Feminina",
-        "Testemunho",
-        "Observação dos Ritos"
-      ],
-      "personagens": [
-        "Mulheres da Galileia"
-      ]
-    },
     "56": {
-      "parafrase": "Depois que o corpo foi envolto, aquelas mulheres voltaram rapidamente para suas casas e prepararam com pressa os óleos aromáticos e os perfumes necessários para ungir o corpo de Jesus, conforme o costume judaico de preparo para o sepulcro. No entanto, elas foram forçadas a parar esse trabalho no momento em que o sol se pôs, pois o Sábado, o dia sagrado de descanso, havia finalmente chegado com toda a sua santidade e restrições.",
+      "parafrase": "Em seguida, voltaram para casa e prepararam perfumes e unguentos aromáticos; durante o sábado, porém, guardaram o repouso conforme ordenava a Lei.",
       "referencias": [
-        "Marcos 16:1",
-        "Êxodo 20:10"
+        "Êxodo 20:8",
+        "Êxodo 20:10",
+        "Lucas 24:1"
       ],
-      "comentario": "Este versículo estabelece a tensão dramática: o luto e o desejo de honrar Jesus com a unção (rito que seria concluído no domingo de manhã) são interrompidos pela observância obrigatória do Shabat. O ato de 'preparar os aromas' (aromata kai muron) mostra seu profundo desejo de prestar o último serviço ao corpo, mas a lei impôs um limite imediato ao seu serviço ativo.",
+      "comentario": "As especiarias serviam para honrar o morto e amenizar o odor da decomposição. A obediência das mulheres ao mandamento do sábado mostra que os primeiros discípulos permaneciam fiéis à Lei de Deus mesmo em meio à dor, preparando a transição para o amanhecer do primeiro dia da semana em Lucas 24.",
       "temas": [
-        "Observância do Shabat",
-        "Preparo para a Unção",
-        "Interrupção do Luto"
+        "observância do sábado",
+        "obediência à Lei",
+        "devoção"
       ],
       "personagens": [
-        "Mulheres da Galileia"
+        "mulheres da Galileia"
       ]
     }
   }
