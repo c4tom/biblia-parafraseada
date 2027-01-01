@@ -1,20 +1,22 @@
 {
   "livro": "João",
   "capitulo": 18,
-  "contexto_historico": "O capítulo 18 de João ocorre imediatamente após a longa oração sacerdotal de Jesus (capítulo 17) e a última Ceia. O cenário é a escuridão da noite, um ambiente de traição iminente e medo. Jesus, consciente de seu destino, leva os discípulos ao Jardim do Getsêmani, um lugar de oração e angústia profunda. Este capítulo marca a transição da última instrução pública de Jesus para a sua prisão, julgamento e subsequente crucificação. A atmosfera é tensa: a lealdade dos discípulos é testada, a traição de Judas se concretiza, e o poder do mundo (representado pelas autoridades judaicas e romanas) se volta contra o Cordeiro de Deus. É o início do clímax da Paixão. 🍇🌙😰",
-  "bloco_tematico": "A Captura e a Primeira Audiência: O Confronto entre o Reino da Luz e as Trevas do Mundo 👑⚖️⛓️",
+  "contexto_historico": "O capítulo 18 de João narra os acontecimentos da noite de quinta-feira e da madrugada de sexta-feira da semana da Páscoa, por volta do ano 30 d.C., em Jerusalém. Após concluir sua oração intercessória, Jesus atravessa o vale do Cedrom rumo a um jardim no monte das Oliveiras (o Getsêmani), onde é preso por uma escolta armada conduzida por Judas Iscariotes. Em seguida, passa por um interrogatório preliminar diante de Anás, ex-sumo sacerdote de grande influência política e sogro de Caifás, enquanto Pedro o nega três vezes no pátio. Ao amanhecer, as autoridades judaicas conduzem Jesus ao pretório de Pôncio Pilatos, governador romano da Judeia (26–36 d.C.), pois o Sinédrio não possuía autonomia legal para executar sentenças de morte sob o domínio imperial romano.",
+  "bloco_tematico": "Prisão de Jesus, interrogatório diante de Anás, negações de Pedro e julgamento perante Pilatos",
   "versiculos": {
     "1": {
-      "parafrase": "Depois de terminar este grande discurso, Jesus atravessou o ribeiro que chamavam de Cedrom, um pequeno riacho que marcava a fronteira de Jerusalém. Ele seguiu com seus discípulos para o lado leste da cidade, entrando em um jardim silencioso, um lugar conhecido como Getsêmani. Era um recanto de sombra e tranquilidade, um refúgio, mas Jesus sabia que ali seria palco de uma angústia indescritível.",
+      "parafrase": "Depois de concluir aquela oração, Jesus partiu na companhia dos seus seguidores e atravessou o vale do riacho Cedrom até chegar a um olival cercado, no qual ingressou com o grupo.",
       "referencias": [
-        "2 Samuel 15:23",
-        "1 Reis 1:9"
+        "Mateus 26:36",
+        "Marcos 14:32",
+        "Lucas 22:39",
+        "2 Samuel 15:23"
       ],
-      "comentario": "O verbo grego 'exelthōn' (saindo/partindo) indica a conclusão de um ato significativo (o discurso anterior, provavelmente o ensino final). O Cedrom (ou Quidrom) era um vale conhecido, muitas vezes associado à tristeza e ao juízo (Joel 3:2). O Getsêmani ('prensa de azeite') simboliza a esmagadora pressão que estava por vir.",
+      "comentario": "O ribeiro Cedrom separava o muro oriental de Jerusalém do monte das Oliveiras. Na história de Israel, Davi atravessou o mesmo vale em pranto quando fugia da traição de Absalão e de Aitofel (2 Samuel 15:23). O jardim mencionado por João corresponde ao Getsêmani dos Evangelhos sinóticos, um terreno cultivado com oliveiras onde o grupo costumava descansar.",
       "temas": [
-        "A Partida de Jesus",
-        "Geografia Sagrada",
-        "Início da Paixão"
+        "Getsêmani",
+        "Entrega voluntária",
+        "Ribeiro Cedrom"
       ],
       "personagens": [
         "Jesus",
@@ -22,147 +24,160 @@
       ]
     },
     "2": {
-      "parafrase": "Jesus já conhecia muito bem aquele jardim, pois era um lugar que costumava frequentar com seus seguidores mais íntimos, afastando-se da agitação da cidade. Ele e os doze entraram ali para orar e meditar.",
+      "parafrase": "Judas, que o entregaria, sabia exatamente onde ficava aquele recanto, pois o Mestre costumava reunir-se lá com frequência junto aos seus aprendizes.",
       "referencias": [
+        "Lucas 21:37",
         "Lucas 22:39",
-        "Mateus 26:36"
+        "João 13:27"
       ],
-      "comentario": "A familiaridade com o Getsêmani (frequentemente usado para retiro) contrasta com a gravidade do que estava prestes a acontecer. O verbo grego 'ēde' (já) sugere uma rotina que seria quebrada pela tragédia iminente.",
+      "comentario": "Jesus não procurou esconderijo para escapar da prisão. Ao dirigir-se a um local conhecido por Judas, demonstrou pleno domínio da situação e disposição para cumprir o plano do Pai, em vez de ser apanhado de surpresa.",
       "temas": [
-        "Oração e Intimidade",
-        "Solidão Escolhida",
-        "Cenário do Sofrimento"
+        "Traição",
+        "Conhecimento prévio",
+        "Obediência"
+      ],
+      "personagens": [
+        "Judas Iscariotes",
+        "Jesus",
+        "Discípulos"
+      ]
+    },
+    "3": {
+      "parafrase": "Assim, Judas conduziu até lá um destacamento de soldados e oficiais enviados pelos chefes dos sacerdotes e pelos fariseus, todos equipados com lampiões, archotes acesos e armamentos.",
+      "referencias": [
+        "Mateus 26:47",
+        "Marcos 14:43",
+        "Lucas 22:47"
+      ],
+      "comentario": "O termo grego speira designa uma coorte romana (ou parte destacada dela), reforçada pela guarda do templo subordinada ao Sinédrio. Mesmo sendo noite de lua cheia na Páscoa, levaram tochas e lanternas para vasculhar sombras entre as oliveiras, tratando o pacífico Mestre como se fosse um líder rebelde perigoso.",
+      "temas": [
+        "Prisão de Jesus",
+        "Hostilidade religiosa",
+        "Poder romano"
+      ],
+      "personagens": [
+        "Judas Iscariotes",
+        "Principais sacerdotes",
+        "Fariseus",
+        "Soldados"
+      ]
+    },
+    "4": {
+      "parafrase": "Consciente de tudo o que estava prestes a enfrentar, Jesus deu um passo à frente e indagou ao grupo: A quem vocês estão procurando?",
+      "referencias": [
+        "João 10:18",
+        "João 13:1",
+        "João 19:28"
+      ],
+      "comentario": "João destaca a soberana iniciativa de Jesus. Em vez de recuar ou aguardar ser identificado, ele mesmo vai ao encontro dos seus captores, confirmando o que ensinara antes: ninguém lhe tirava a vida, mas ele a entregava espontaneamente (João 10:18).",
+      "temas": [
+        "Coragem",
+        "Entrega voluntária",
+        "Presciência"
+      ],
+      "personagens": [
+        "Jesus"
+      ]
+    },
+    "5": {
+      "parafrase": "Eles responderam: Estamos atrás de Jesus de Nazaré. Ele afirmou: Sou eu. E Judas, que o traía, encontrava-se ali de pé no meio deles.",
+      "referencias": [
+        "Mateus 26:48-49",
+        "João 1:45",
+        "João 18:7"
+      ],
+      "comentario": "Ao identificar-se prontamente como aquele que buscavam, Jesus dispensou até mesmo a necessidade de qualquer sinal secreto para distingui-lo. A observação de que Judas permanecia junto à tropa sublinha o rompimento definitivo do traidor com o círculo dos discípulos.",
+      "temas": [
+        "Identidade de Jesus",
+        "Traição",
+        "Coragem"
+      ],
+      "personagens": [
+        "Jesus",
+        "Judas Iscariotes",
+        "Soldados"
+      ]
+    },
+    "6": {
+      "parafrase": "No exato momento em que Jesus pronunciou 'Sou eu', os homens deram passos para trás e tombaram no chão.",
+      "referencias": [
+        "Salmos 27:2",
+        "Salmos 35:4",
+        "João 10:18"
+      ],
+      "comentario": "O recuo e a queda repentina da escolta armada evidenciam que o poder de Deus acompanhava Jesus e que nenhuma força humana conseguiria prendê-lo sem a sua própria permissão. A cena ecoa a linguagem dos Salmos sobre adversários que tropeçam e caem diante do ungido do Senhor (Salmos 27:2).",
+      "temas": [
+        "Autoridade de Jesus",
+        "Poder de Deus",
+        "Soberania"
+      ],
+      "personagens": [
+        "Jesus",
+        "Soldados"
+      ]
+    },
+    "7": {
+      "parafrase": "Mais uma vez, Jesus perguntou-lhes: A quem vocês procuram? E eles tornaram a responder: A Jesus de Nazaré.",
+      "referencias": [
+        "João 18:4-5"
+      ],
+      "comentario": "A repetição da pergunta obriga os captores a reafirmarem formalmente que o mandado de prisão se dirigia exclusivamente a Jesus, preparando o terreno para que ele garantisse a liberação segura dos seus discípulos.",
+      "temas": [
+        "Proteção aos discípulos",
+        "Iniciativa de Jesus"
+      ],
+      "personagens": [
+        "Jesus",
+        "Soldados"
+      ]
+    },
+    "8": {
+      "parafrase": "Jesus lhes declarou: Eu já confirmei que sou eu. Portanto, se sou eu o alvo da busca de vocês, deixem que estes homens partam em paz.",
+      "referencias": [
+        "João 10:11",
+        "João 17:12"
+      ],
+      "comentario": "Mesmo no instante em que é detido, Jesus age como o bom pastor que se coloca entre o perigo e o rebanho (João 10:11). Sua preocupação imediata não é com a própria segurança, mas com a preservação dos seus seguidores.",
+      "temas": [
+        "Bom Pastor",
+        "Proteção",
+        "Amor sacrificial"
+      ],
+      "personagens": [
+        "Jesus",
+        "Discípulos",
+        "Soldados"
+      ]
+    },
+    "9": {
+      "parafrase": "Isso ocorreu para que se realizasse a declaração que ele havia feito antes: Dos que tu me confiaste, não deixei que nenhum se perdesse.",
+      "referencias": [
+        "João 6:39",
+        "João 17:12"
+      ],
+      "comentario": "João conecta a proteção física dos onze discípulos no jardim à oração de João 17:12. Embora aquela frase abrangesse primordialmente a preservação espiritual dos fiéis, o livramento naquela noite demonstrou concretamente o cuidado fiel de Jesus por eles.",
+      "temas": [
+        "Cumprimento da palavra",
+        "Fidelidade",
+        "Preservação"
       ],
       "personagens": [
         "Jesus",
         "Discípulos"
       ]
     },
-    "3": {
-      "parafrase": "Judas Iscariotes, o homem que o trairia, também estava a par deste local secreto. Então, ele reuniu um grupo de soldados e servos do sumo sacerdote e dos fariseus e foi até lá, carregando lanternas e tochas, pois era noite escura.",
-      "referencias": [
-        "Lucas 22:3",
-        "Marcos 14:43"
-      ],
-      "comentario": "Judas age com conhecimento privilegiado ('ēde gnōs' - já sabia). O contraste entre a luz artificial (lanternas e tochas) e a escuridão da noite simboliza a vinda da traição e do mal para confrontar a Luz do Mundo.",
-      "temas": [
-        "Traição",
-        "Conspiração",
-        "A Noite"
-      ],
-      "personagens": [
-        "Judas Iscariotes",
-        "Soldados",
-        "Servos"
-      ]
-    },
-    "4": {
-      "parafrase": "Jesus, sabendo com total clareza tudo o que estava prestes a lhe acontecer, caminhou calmamente ao encontro deles. Ele perguntou com voz firme: 'Quem vocês estão procurando?'",
-      "referencias": [
-        "João 10:18",
-        "Mateus 26:47"
-      ],
-      "comentario": "Este versículo ressalta a soberania de Jesus. Ele não é pego de surpresa; Ele conhece o 'pathos' (sofrimento) que o aguarda ('eōs pantōn tōn ginomenōn' - sabendo de todas as coisas que lhe viriam). Sua iniciativa de perguntar 'Quem buscais?' estabelece o controle da situação.",
-      "temas": [
-        "Soberania de Cristo",
-        "Entrega Voluntária",
-        "Controle da Situação"
-      ],
-      "personagens": [
-        "Jesus",
-        "A multidão"
-      ]
-    },
-    "5": {
-      "parafrase": "Eles responderam em uníssono, com a voz da autoridade terrena: 'Estamos à procura de Jesus, o Nazareno!'.",
-      "referencias": [
-        "Mateus 2:23",
-        "Atos 2:22"
-      ],
-      "comentario": "O título 'Nazareno' era frequentemente usado de forma pejorativa pelas autoridades (cf. João 1:46), marcando Jesus como alguém de pouca importância social ou origem duvidosa. A resposta deles é direta e foca na identidade que eles vieram prender.",
-      "temas": [
-        "Identificação",
-        "Desprezo Humano"
-      ],
-      "personagens": [
-        "Jesus",
-        "A multidão"
-      ]
-    },
-    "6": {
-      "parafrase": "Jesus declarou, com uma autoridade que paralisou os corações: 'Sou Eu!'. No mesmo instante em que proferiu essas palavras, a força de Sua presença fez com que todos aqueles homens recuassem e caíssem no chão, como se tivessem sido atingidos por uma força invisível.",
-      "referencias": [
-        "Êxodo 3:14",
-        "Isaías 49:25"
-      ],
-      "comentario": "Esta é uma das poucas ocorrências onde Jesus usa o 'Egō Eimi' (Eu Sou) de forma isolada, ecoando a revelação de Deus a Moisés (Êxodo 3:14). O resultado imediato (caíram por terra) demonstra o poder inerente à Sua identidade divina, subjugando a força militar.",
-      "temas": [
-        "O Poder do Nome Divino",
-        "Revelação da Glória",
-        "Submissão pela Autoridade"
-      ],
-      "personagens": [
-        "Jesus",
-        "A multidão"
-      ]
-    },
-    "7": {
-      "parafrase": "Então, Jesus repetiu a pergunta, para que não houvesse confusão sobre quem era o alvo: 'Se sou Eu quem vocês procuram, então deixem que os outros homens voltem para onde vieram.'",
-      "referencias": [
-        "Mateus 26:52",
-        "Lucas 22:51"
-      ],
-      "comentario": "Jesus assegura que a captura se concentre Nele, e não nos Seus discípulos. Ele demonstra cuidado paternal ao isolar os Seus amigos do perigo, mesmo enquanto se entrega.",
-      "temas": [
-        "Proteção dos Discípulos",
-        "Foco na Missão"
-      ],
-      "personagens": [
-        "Jesus",
-        "A multidão"
-      ]
-    },
-    "8": {
-      "parafrase": "Com isso, cumpriu-se a promessa que Ele havia feito anteriormente: de que não perderia nenhum daqueles que lhe haviam sido dados.",
-      "referencias": [
-        "João 6:39",
-        "João 17:12"
-      ],
-      "comentario": "Esta é uma declaração fundamental do cuidado de Cristo pelos Seus. O grego 'ouk apōlesa oudena' (eu não perdi ninguém) reafirma a fidelidade de Jesus em preservar aqueles que o Pai lhe entregou para a salvação.",
-      "temas": [
-        "Fidelidade Divina",
-        "Preservação Eterna"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "9": {
-      "parafrase": "Assim, a profecia se concretizou perfeitamente: de todos os homens que Ele havia escolhido e treinado, nenhum sequer foi ferido ou capturado naquele momento.",
-      "referencias": [
-        "Salmos 41:9",
-        "João 17:11"
-      ],
-      "comentario": "O versículo 9 liga o evento à previsão do próprio Jesus, confirmando que Sua entrega era um ato de vontade, e não uma falha em proteger Seus seguidores. A preservação dos apóstolos garante a continuidade da missão após Sua partida.",
-      "temas": [
-        "Profecia Cumprida",
-        "Continuidade da Missão"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
     "10": {
-      "parafrase": "Neste ponto, Simão Pedro, agindo com a impetuosidade que lhe era característica, desembainhou sua espada. Ele avançou contra o servo do sumo sacerdote e o atingiu, cortando-lhe a orelha direita. O nome daquele servo era Malco.",
+      "parafrase": "Nesse instante, Simão Pedro desembainhou uma espada que levava consigo, golpeou o empregado do sumo sacerdote e decepou-lhe a orelha direita; esse servo chamava-se Malco.",
       "referencias": [
         "Mateus 26:51",
-        "Lucas 22:50"
+        "Marcos 14:47",
+        "Lucas 22:50-51"
       ],
-      "comentario": "Pedro manifesta a fé combativa, mas terrena, típica dele antes do Pentecostes. O uso da espada viola a instrução de Jesus (cf. Mateus 5:39). O nome Malco ('meu rei' ou 'meu embaixador') é detalhe que João faz questão de registrar, humanizando o conflito.",
+      "comentario": "Apenas o Evangelho de João registra os nomes de Pedro e de Malco, o que reflete conhecimento direto do ambiente da casa do sumo sacerdote. Lucas acrescenta que Jesus tocou a orelha do ferido e o curou imediatamente (Lucas 22:51).",
       "temas": [
-        "Zelo Impulsivo",
-        "O Uso da Força",
-        "Detalhes Pessoais"
+        "Impulsividade",
+        "Violência rejeitada",
+        "Zelo mal direcionado"
       ],
       "personagens": [
         "Simão Pedro",
@@ -170,49 +185,56 @@
       ]
     },
     "11": {
-      "parafrase": "Então, Jesus repreendeu Pedro com severidade e clareza: 'Guarde a sua espada! Você acha que Eu não beberia o cálice amargo que o Pai me deu? Este é o meu destino, e eu o aceito por completo!'",
+      "parafrase": "Jesus, porém, repreendeu Pedro: Guarde essa espada de volta na bainha! Acaso deixarei de beber o cálice de sofrimento que o Pai me destinou?",
       "referencias": [
+        "Mateus 26:39",
         "Mateus 26:52",
-        "Apocalipse 16:19"
+        "Marcos 14:36",
+        "Salmos 75:8"
       ],
-      "comentario": "O 'cálice' (poteirion) é uma metáfora bíblica clássica para sofrimento, julgamento ou destino imposto por Deus (cf. Salmos 75:8). Jesus repreende Pedro por interferir no plano divino de sofrimento, que Ele aceita voluntariamente ('Ou não devo eu beber?').",
+      "comentario": "Na linguagem bíblica, o cálice simboliza a porção de juízo ou sofrimento designada por Deus (Salmos 75:8; Isaías 51:17). Jesus recusa a defesa armada e mostra que sua prisão não era um acidente a ser evitado pela força, mas a submissão consciente à vontade do Pai.",
       "temas": [
-        "Aceitação do Sofrimento",
-        "Repreensão de Pedro",
-        "O Cálice do Destino"
+        "Submissão ao Pai",
+        "Cálice de sofrimento",
+        "Não violência"
       ],
       "personagens": [
         "Jesus",
-        "Simão Pedro"
+        "Simão Pedro",
+        "Deus Pai"
       ]
     },
     "12": {
-      "parafrase": "Após o tumulto, os soldados, liderados pelos centuriões e pelos guardas judeus, prenderam Jesus. Eles o amarraram, tratando-O como um criminoso comum, e o levaram primeiro para interrogatório.",
+      "parafrase": "Em seguida, o destacamento romano, o seu oficial comandante e os guardas judaicos detiveram Jesus e amarraram suas mãos.",
       "referencias": [
-        "Atos 4:27",
-        "Marcos 14:48"
+        "Mateus 26:50",
+        "Marcos 14:46",
+        "Gênesis 22:9"
       ],
-      "comentario": "A prisão é realizada por uma força combinada: os oficiais romanos (centuriões) e a milícia do templo (guardas dos sacerdotes), indicando a seriedade política e religiosa do evento.",
+      "comentario": "O comandante citado no texto grego é o quiliarca (tribuno militar), oficial de alta patente responsável pela coorte estacionada na Fortaleza Antônia. A cena de Jesus sendo amarrado sem resistência evoca a entrega silenciosa de Isaque no altar (Gênesis 22:9) e do servo sofredor de Isaías 53:7.",
       "temas": [
-        "Prisão",
-        "Opressão Governamental"
+        "Prisão de Jesus",
+        "Submissão",
+        "Injustiça"
       ],
       "personagens": [
         "Jesus",
+        "Comandante romano",
         "Soldados",
-        "Centuriões"
+        "Guardas judaicos"
       ]
     },
     "13": {
-      "parafrase": "Primeiramente, eles o conduziram à residência de Anás, que era o sogro de Caifás. Caifás havia sido o sumo sacerdote naquele ano específico, e sua influência era imensa.",
+      "parafrase": "Levaram-no inicialmente à residência de Anás, que era sogro de Caifás, o homem que ocupava o cargo de sumo sacerdote naquele ano.",
       "referencias": [
-        "João 11:49",
-        "Lucas 3:2"
+        "Lucas 3:2",
+        "Atos 4:6",
+        "João 18:24"
       ],
-      "comentario": "Embora Caifás fosse o sumo sacerdote em exercício (designado pelos romanos), Anás (que já havia sido sumo sacerdote) mantinha grande poder e prestígio. Levar Jesus primeiro a Anás demonstra a necessidade de obter aprovação ou consultar a autoridade tradicional antes de prosseguir formalmente.",
+      "comentario": "Anás havia sido sumo sacerdote entre 6 e 15 d.C. e, mesmo deposto pelas autoridades romanas, continuava exercendo imenso prestígio como patriarca da família sacerdotal; cinco de seus filhos e seu genro Caifás ocuparam o cargo. O interrogatório preliminar diante dele visava construir uma acusação formal antes da sessão perante Caifás.",
       "temas": [
-        "Estrutura do Poder Judaico",
-        "Interrogatório Preliminar"
+        "Poder político-religioso",
+        "Interrogatório preliminar"
       ],
       "personagens": [
         "Jesus",
@@ -221,98 +243,104 @@
       ]
     },
     "14": {
-      "parafrase": "Foi Caifás quem, no ano anterior, havia aconselhado o Sinédrio, dizendo que seria melhor que um único homem morresse pelo povo, para evitar que a nação inteira sofresse a intervenção romana.",
+      "parafrase": "Foi justamente Caifás quem, tempos antes, havia aconselhado os líderes judaicos de que seria vantajoso um único homem morrer em benefício de toda a nação.",
       "referencias": [
-        "João 11:50",
-        "Números 14:21"
+        "João 11:49-52"
       ],
-      "comentario": "João faz um breve 'flashback' para lembrar o leitor do contexto da sentença de morte já decidida por Caifás. A motivação de Caifás era pragmática e política: manter a ordem pública perante Roma (o 'povo' aqui significando a ordem estabelecida).",
+      "comentario": "João recorda a declaração cínica de Caifás em João 11:49-50 para evidenciar que o veredito já estava decidido por conveniência política antes mesmo de qualquer julgamento justo. Ironicamente, Deus usou aquela fala para anunciar a morte redentora de Jesus em favor do povo.",
       "temas": [
-        "Conspiração da Morte",
-        "Política e Religião"
+        "Ironia profética",
+        "Julgamento prévio",
+        "Sacrifício substitutivo"
       ],
       "personagens": [
-        "Caifás"
+        "Caifás",
+        "Jesus"
       ]
     },
     "15": {
-      "parafrase": "Enquanto Jesus era levado a Anás, Simão Pedro, ainda receoso mas determinado a não abandonar seu Mestre, seguiu-O. Ele foi acompanhado por outro discípulo, que tinha alguma intimidade com a casa do sumo sacerdote, e este conseguiu acesso ao pátio interno.",
+      "parafrase": "Simão Pedro acompanhava Jesus a certa distância, junto com outro discípulo. Como esse segundo discípulo tinha relações de amizade na casa do sumo sacerdote, conseguiu entrar no pátio da residência acompanhando o grupo de Jesus.",
       "referencias": [
         "Mateus 26:58",
-        "Lucas 22:54"
+        "Marcos 14:54",
+        "Lucas 22:54-55"
       ],
-      "comentario": "O 'outro discípulo' é tradicionalmente identificado como o próprio João, o autor, devido ao conhecimento privilegiado da casa do sumo sacerdote (algo que só um conhecido conseguiria). A entrada de Pedro, no entanto, dependia da intercessão desse amigo.",
+      "comentario": "Muitos leitores identificam esse outro discípulo com o próprio autor do Evangelho, João, filho de Zebedeu, que evita mencionar o próprio nome. Sua familiaridade com a casa do sumo sacerdote explica como ele teve acesso ao pátio interno e pôde relatar detalhes precisos daquela noite.",
       "temas": [
-        "Fidelidade Tímida",
-        "Acesso Privilegiado",
-        "Seguindo de Longe"
+        "Lealdade",
+        "Testemunha ocular"
       ],
       "personagens": [
         "Simão Pedro",
+        "Outro discípulo",
         "Jesus",
-        "O Outro Discípulo"
+        "Sumo sacerdote"
       ]
     },
     "16": {
-      "parafrase": "Pedro, contudo, ficou do lado de fora do portão principal, onde a serva encarregada de abrir a porta estava. Ela olhou para Pedro e perguntou, reconhecendo-o talvez pela sua aparência rústica ou por ter estado perto do Mestre: 'Você não é um dos seguidores daquele homem?'",
+      "parafrase": "Pedro, contudo, permaneceu do lado de fora, próximo ao portão. Então o outro discípulo, conhecido na casa do sumo sacerdote, saiu, conversou com a mulher que vigiava a entrada e fez Pedro ingressar no pátio.",
       "referencias": [
-        "Mateus 26:69",
-        "Marcos 14:66"
+        "Mateus 26:58",
+        "Atos 12:13"
       ],
-      "comentario": "A serva ('thyraourós' - porteira/guardiã da porta) estabelece o primeiro desafio de negação a Pedro. A pergunta é direta e acusa-o de associação, forçando-o a uma decisão imediata em um ambiente hostil.",
+      "comentario": "Nas residências abastadas de Jerusalém, um portão dava acesso a um pátio interno cercado pelos aposentos principais, frequentemente vigiado por uma serva porteira (cf. Atos 12:13). A iniciativa do outro discípulo trouxe Pedro para perto de Jesus, mas também o expôs à provação que o Mestre havia predito.",
       "temas": [
-        "Negação Iminente",
-        "Identificação Externa",
-        "Ameaça"
+        "Acesso ao pátio",
+        "Provação iminente"
       ],
       "personagens": [
         "Simão Pedro",
-        "A Porteira"
+        "Outro discípulo",
+        "Porteira"
       ]
     },
     "17": {
-      "parafrase": "Pedro, sentindo o frio da noite e o perigo da situação, negou rapidamente, dizendo: 'De forma alguma! Não o conheço, nem sei do que você está falando!'",
+      "parafrase": "A serva responsável pelo portão dirigiu-se a Pedro e perguntou: Você também não faz parte dos seguidores desse homem? Ele respondeu prontamente: Não, eu não sou.",
       "referencias": [
-        "Lucas 22:57",
-        "Mateus 26:70"
+        "Mateus 26:69-70",
+        "Marcos 14:66-68",
+        "Lucas 22:56-57",
+        "João 13:38"
       ],
-      "comentario": "A negação é imediata ('arneomai' - negar com veemência). Pedro ainda age sob o medo humano, contrastando com a entrega corajosa de Jesus.",
+      "comentario": "A primeira negação de Pedro acontece diante de uma simples serva, contrastando com a coragem destemida de Jesus ao afirmar 'Sou eu' diante de uma tropa armada (v. 5). O medo do momento venceu a autoconfiança que Pedro demonstrara horas antes (João 13:37-38).",
       "temas": [
-        "Medo e Negação",
-        "Fraqueza Humana"
-      ],
-      "personagens": [
-        "Simão Pedro"
-      ]
-    },
-    "18": {
-      "parafrase": "Enquanto isso, os servos e os guardas que estavam no fogo, pois estava frio, haviam se reunido para se aquecer. Eles também se voltaram para Pedro e o confrontaram: 'Com certeza você é um deles, pois até o seu sotaque galileu não o esconde!'",
-      "referencias": [
-        "Mateus 26:73",
-        "Marcos 14:70"
-      ],
-      "comentario": "O sotaque galileu ('dialektos' - dialeto) era notório e marcava Pedro como seguidor de um pregador da Galileia. O fogo, que deveria trazer conforto, torna-se um ponto de interrogatório e exposição.",
-      "temas": [
-        "Evidência Social",
-        "Julgamento por Origem",
-        "O Frio e a Coragem"
+        "Negação de Pedro",
+        "Fraqueza humana",
+        "Medo"
       ],
       "personagens": [
         "Simão Pedro",
-        "Servos e Guardas"
+        "Porteira"
+      ]
+    },
+    "18": {
+      "parafrase": "Como a madrugada estava gelada, os criados e os oficiais haviam preparado uma fogueira de brasas e se aqueciam ao redor dela. Pedro juntou-se a eles, tentando também esquentar-se.",
+      "referencias": [
+        "Marcos 14:54",
+        "Lucas 22:55",
+        "João 21:9"
+      ],
+      "comentario": "Jerusalém está situada a cerca de 750 metros de altitude, e as noites de primavera na época da Páscoa costumam ser bastante frias. O mesmo termo grego para braseiro (anthrakia) reaparecerá em João 21:9, quando Jesus preparará brasas à beira do mar para restaurar Pedro.",
+      "temas": [
+        "Contraste espiritual",
+        "Ambientação histórica"
+      ],
+      "personagens": [
+        "Simão Pedro",
+        "Servos",
+        "Guardas"
       ]
     },
     "19": {
-      "parafrase": "Neste momento, Anás começou o interrogatório, dirigindo-se a Jesus sobre Seus ensinamentos e Seus seguidores. 'Diga-me, de onde você tirou tudo isso? Qual é a fonte da sua doutrina e quem são os seus discípulos?'",
+      "parafrase": "Enquanto isso, o sumo sacerdote passou a inquirir Jesus sobre quem eram os seus seguidores e qual era o teor do seu ensinamento.",
       "referencias": [
-        "Mateus 21:23",
-        "Atos 4:19"
+        "Lucas 22:66-70",
+        "João 18:13"
       ],
-      "comentario": "Anás, agindo como inquisidor, ataca a autoridade de Jesus. O interrogatório foca na fonte ('pothen' - de onde) da autoridade de Jesus, um ataque direto ao Seu Messianismo.",
+      "comentario": "O título de sumo sacerdote era mantido honorificamente por Anás mesmo após deixar o exercício oficial do cargo. A tentativa de interrogar o réu para extrair autoincriminação contrariava os princípios do direito judaico, que exigia o depoimento prévio de testemunhas independentes.",
       "temas": [
-        "Interrogatório Formal",
-        "Autoridade Questionada",
-        "Doutrina"
+        "Interrogatório injusto",
+        "Doutrina de Jesus"
       ],
       "personagens": [
         "Anás",
@@ -320,16 +348,18 @@
       ]
     },
     "20": {
-      "parafrase": "Jesus respondeu com dignidade, mantendo a calma diante do poder religioso: 'Eu sempre falei abertamente para todos no templo e nas sinagogas, nos lugares públicos onde todos os judeus se reúnem. Eu nunca falei nada em segredo ou em particular.'",
+      "parafrase": "Jesus respondeu com firmeza: Sempre falei abertamente diante de todo o público; ensinei regularmente nas sinagogas e no pátio do templo, locais onde todos os judeus se congregam, sem jamais propagar nada às escondidas.",
       "referencias": [
-        "João 8:28",
-        "Atos 5:42"
+        "Isaías 45:19",
+        "Isaías 48:16",
+        "Mateus 26:55",
+        "João 7:14"
       ],
-      "comentario": "A resposta de Jesus ('parrēsia' - franqueza, falar abertamente) é uma defesa de Sua integridade. Ele contrasta Sua transparência com a natureza oculta e conspiratória dos interrogadores. Ele aponta que a verdade não precisa se esconder nas sombras.",
+      "comentario": "Jesus defende a transparência absoluta do seu ministério. Diferentemente de conspiradores secretos, sua mensagem foi proclamada à luz do dia nos espaços públicos de adoração de Israel, ecoando a palavra de Deus em Isaías 45:19: 'Não falei em segredo'.",
       "temas": [
-        "Transparência de Cristo",
-        "Dignidade no Julgamento",
-        "A Verdade Pública"
+        "Transparência",
+        "Verdade pública",
+        "Integridade"
       ],
       "personagens": [
         "Jesus",
@@ -337,15 +367,16 @@
       ]
     },
     "21": {
-      "parafrase": "'Portanto', continuou Jesus, 'por que você está me perguntando algo que todos já ouviram? Pergunte àqueles que me escutaram o que eu disse a eles. Eles certamente sabem exatamente quais foram as minhas palavras.'",
+      "parafrase": "Por que você faz essas perguntas a mim? Interpelem as pessoas que escutaram o que eu ensinei; elas conhecem perfeitamente tudo o que declarei.",
       "referencias": [
-        "João 8:26",
-        "Atos 26:26"
+        "Deuteronômio 19:15",
+        "João 7:46"
       ],
-      "comentario": "Jesus redireciona a responsabilidade da testemunha para os ouvintes. Ele está sugerindo que se Anás quer saber a verdade, deve consultar as testemunhas oculares do Seu ministério público, não Seus acusadores.",
+      "comentario": "Jesus apela para o devido processo legal estabelecido pela Lei de Moisés (Deuteronômio 19:15), segundo o qual qualquer acusação precisava ser sustentada por duas ou três testemunhas, e não pela pressão sobre o acusado.",
       "temas": [
-        "Testemunho Público",
-        "Inocência Declarada"
+        "Justiça legal",
+        "Testemunho",
+        "Firmeza de Jesus"
       ],
       "personagens": [
         "Jesus",
@@ -353,32 +384,35 @@
       ]
     },
     "22": {
-      "parafrase": "No momento em que Jesus proferiu esta resposta cheia de lógica e autoridade, um dos guardas que estava ali por perto, agindo sem pensar, deu-lhe um tapa no rosto. Ele gritou, indignado com a audácia de Jesus: 'É assim que se responde ao sumo sacerdote?'",
+      "parafrase": "Mal terminou de falar, um dos oficiais presentes esbofeteou o rosto de Jesus e o repreendeu: É dessa maneira que você se dirige ao sumo sacerdote?",
       "referencias": [
+        "1 Reis 22:24",
         "Isaías 50:6",
-        "Atos 23:2"
+        "Atos 23:2-3"
       ],
-      "comentario": "Este ato violento de agressão física é a primeira resposta das autoridades ao desafio lógico de Jesus. O golpe ('rhabdismata' - pancada com bastão ou mão) é um insulto à dignidade, mas Jesus o aceita em silêncio, cumprindo profecias de sofrimento.",
+      "comentario": "A agressão gratuita contra um prisioneiro amarrado era ilegal e revelava a parcialidade do interrogatório. A cena recorda o sofrimento dos profetas fiéis, como Micaías (1 Reis 22:24) e o servo de Isaías 50:6, e antecipa episódio semelhante vivido por Paulo diante de Ananias (Atos 23:2-3).",
       "temas": [
-        "Violência no Julgamento",
-        "Insulto à Autoridade",
-        "Sofrimento Passivo"
+        "Violência injusta",
+        "Abuso de autoridade",
+        "Sofrimento do justo"
       ],
       "personagens": [
         "Jesus",
-        "Guarda"
+        "Guarda",
+        "Anás"
       ]
     },
     "23": {
-      "parafrase": "Jesus respondeu calmamente àquele ato de brutalidade: 'Se eu falei algo errado, mostre-me o erro. Mas se falei a verdade, por que você está me agredindo?'",
+      "parafrase": "Jesus retrucou com serenidade: Se eu disse algo errado, apresente provas do erro; mas, se falei com retidão, por qual motivo você me agride?",
       "referencias": [
-        "Provérbios 19:11",
+        "1 Pedro 2:23",
         "Mateus 5:39"
       ],
-      "comentario": "Jesus expõe a falha lógica e moral do guarda. A agressão física só ocorre quando não há argumentos verbais válidos. O grego 'kakōs elalesa' (eu falei mal/errado) convida a uma crítica objetiva, que o guarda não pode fornecer.",
+      "comentario": "Jesus não revida a agressão nem perde a compostura, mas também não se omite diante da injustiça. Sua resposta calma e racional expõe a falta de fundamento da acusação e demonstra que mansidão bíblica não significa conivência com o abuso.",
       "temas": [
-        "Confronto com a Injustiça",
-        "A Força da Razão"
+        "Mansidão com firmeza",
+        "Justiça",
+        "Autocontrole"
       ],
       "personagens": [
         "Jesus",
@@ -386,15 +420,16 @@
       ]
     },
     "24": {
-      "parafrase": "Assim, Anás, incapaz de condenar Jesus com base nos ensinamentos (que eram públicos), enviou-O, ainda amarrado, para Caifás, o sumo sacerdote, para que o julgamento continuasse lá.",
+      "parafrase": "Diante disso, Anás mandou que o levassem, ainda com as mãos atadas, para comparecer diante de Caifás, o sumo sacerdote em exercício.",
       "referencias": [
-        "Mateus 26:67",
-        "Atos 4:18"
+        "Mateus 26:57",
+        "Marcos 14:53",
+        "Lucas 22:54"
       ],
-      "comentario": "O interrogatório de Anás terminou sem sucesso. A passagem de Jesus para Caifás marca a transição para a fase formal do julgamento perante o Sinédrio, onde a pressão para obter uma acusação capital seria maior.",
+      "comentario": "Sem conseguir arrancar de Jesus qualquer declaração incriminadora, Anás transfere o prisioneiro para Caifás, onde o Sinédrio conduziria o julgamento formal relatado nos Evangelhos sinóticos (Mateus 26:57-68).",
       "temas": [
-        "Transferência Judicial",
-        "Fracasso da Inquisição"
+        "Transferência de julgamento",
+        "Inocência de Jesus"
       ],
       "personagens": [
         "Anás",
@@ -403,269 +438,294 @@
       ]
     },
     "25": {
-      "parafrase": "Enquanto isso, Pedro ainda estava no pátio, tentando se aquecer perto do fogo. Ele foi novamente abordado por alguém que lhe perguntou: 'Você, certamente, também faz parte daquele grupo de seguidores de Jesus, o Nazareno, não é?' Pedro, dominado pelo terror, jurou solenemente: 'Eu não sou ele! Eu juro que não o conheço!'",
+      "parafrase": "No pátio, Simão Pedro continuava de pé tentando se aquecer. Algumas pessoas ali lhe perguntaram: Você também não é um dos seguidores dele? Pedro negou outra vez, dizendo: Não sou.",
       "referencias": [
-        "Mateus 26:74",
-        "Marcos 14:71"
+        "Mateus 26:71-72",
+        "Marcos 14:69-70",
+        "Lucas 22:58"
       ],
-      "comentario": "Este é o segundo momento da negação de Pedro, uma confirmação mais veemente da primeira negação (ver v. 17), agora reforçada por um juramento ('omnumi'). O contraste entre o Mestre (que aceita a prisão) e o discípulo (que nega por medo) atinge seu ápice dramático.",
+      "comentario": "Enquanto Jesus mantém testemunho firme diante das autoridades dentro da casa, Pedro cede pela segunda vez no pátio externo. O contraste narrativo construído por João destaca a fidelidade inabalável do Mestre diante da fragilidade humana.",
       "temas": [
-        "Negação Completa",
-        "O Preço do Medo",
-        "Culminância da Fraqueza"
+        "Negação de Pedro",
+        "Contraste moral",
+        "Fraqueza"
       ],
       "personagens": [
         "Simão Pedro",
-        "Jesus"
+        "Pessoas no pátio"
       ]
     },
     "26": {
-      "parafrase": "Um dos servos do sumo sacerdote, parente daquele a quem Pedro havia cortado a orelha, se atreveu a questionar Pedro, dizendo: 'Ora, eu não te vi com Ele, no jardim, não foi? Eu te reconheço!'. A tensão pairava pesada no ar frio daquela madrugada, e a sombra da traição parecia envolver a todos.",
+      "parafrase": "Então um dos empregados do sumo sacerdote, familiar daquele homem cuja orelha Pedro havia cortado, insistiu: Eu não vi você junto com ele lá no olival?",
       "referencias": [
-        "Gênesis 21:11",
-        "Mateus 26:51"
+        "Mateus 26:73",
+        "Marcos 14:70",
+        "Lucas 22:59",
+        "João 18:10"
       ],
-      "comentario": "Este versículo destaca a ironia do julgamento. Um parente da vítima (Malco) confronta Pedro. A confirmação social, 'Eu te vi', é um gatilho para a negação subsequente de Pedro. O cenário é íntimo e perigoso, contrastando com a declaração anterior de lealdade de Pedro (Joa 13:37).",
+      "comentario": "A pressão sobre Pedro atinge o ápice quando uma testemunha ocular ligada diretamente a Malco o reconhece. O ato impulsivo de Pedro com a espada no jardim acabou expondo-o ainda mais no pátio do sumo sacerdote.",
       "temas": [
         "Confronto",
-        "Testemunho",
-        "Medo Humano"
+        "Consequências dos atos"
       ],
       "personagens": [
-        "Pedro",
-        "Servo do Sumo Sacerdote"
+        "Simão Pedro",
+        "Parente de Malco"
       ]
     },
     "27": {
-      "parafrase": "Pedro, sentindo o peso do olhar acusador e o perigo iminente de ser associado ao Mestre, reagiu instintivamente, negando tudo com veemência. Ele disse: 'Não sei do que você está falando!'. E, naquele exato momento, como se fosse um sinal sombrio, o galo cantou pela primeira vez, rompendo o silêncio da noite.",
+      "parafrase": "Pela terceira vez, Pedro rejeitou qualquer ligação com Jesus; e, exatamente naquele momento, ouviu-se o canto de um galo.",
       "referencias": [
-        "Lucas 22:61",
-        "Mateus 26:75"
+        "Mateus 26:74-75",
+        "Marcos 14:71-72",
+        "Lucas 22:60-62",
+        "João 13:38"
       ],
-      "comentario": "A negação tripla de Pedro começa aqui, espelhando a profecia de Jesus. O canto do galo (grego: 'alektor') serve como um marcador temporal crucial e um despertador profético para a consciência de Pedro. Ele nega o conhecimento, distanciando-se do risco de ser identificado como discípulo.",
+      "comentario": "O canto do galo marca o cumprimento exato da advertência de Jesus em João 13:38. Embora João não descreva aqui o choro amargo de Pedro (registrado em Mateus 26:75 e Lucas 22:62), ele preparará a restauração tríplice do discípulo no capítulo 21.",
       "temas": [
-        "Negação",
-        "Profecia Cumprida",
-        "Medo"
+        "Cumprimento da profecia",
+        "Queda espiritual",
+        "Negação de Pedro"
       ],
       "personagens": [
-        "Pedro"
+        "Simão Pedro"
       ]
     },
     "28": {
-      "parafrase": "Avançando, Jesus foi levado da casa de Caifás (onde havia sido interrogado pelo Sinédrio) para o palácio do governador romano, Pôncio Pilatos. Já era bem cedo, nas primeiras luzes da manhã. Contudo, os líderes judeus, presos em seus rituais de pureza, fizeram questão de não entrar no tribunal romano. Eles temiam se contaminar com o toque de um gentio, o que os impediria de participar da refeição sagrada da Páscoa que se aproximava.",
+      "parafrase": "Ao raiar da manhã, conduziram Jesus da residência de Caifás até o palácio do governador romano. Os líderes judaicos não ingressaram no edifício para evitar impureza cerimonial e, assim, poderem participar das refeições da Páscoa.",
       "referencias": [
-        "Atos 10:28",
-        "Levítico 11:1"
+        "Mateus 27:1-2",
+        "Marcos 15:1",
+        "Lucas 23:1",
+        "Atos 10:28"
       ],
-      "comentario": "Este é um ponto teológico crucial. A 'impureza legal' (grego: 'miasmos') era mais importante para eles do que a justiça ou a verdade sobre o Messias. Eles não queriam entrar no Pretério (o pátio do governador) por causa da lei da Páscoa (Êxodo 12:22), ilustrando a hipocrisia de priorizar a tradição sobre a mensagem de Cristo.",
+      "comentario": "O pretório era a sede oficial do governador romano em Jerusalém (provavelmente o antigo palácio de Herodes). Segundo tradições rabínicas, entrar em residência gentia tornava o judeu cerimonialmente impuro. A ironia é marcante: os acusadores evitavam a impureza ritual enquanto tramavam a morte de um inocente, justamente na festa em que o verdadeiro Cordeiro pascal seria sacrificado.",
       "temas": [
-        "Hipocrisia Religiosa",
-        "Jurisdição Romana",
-        "Pureza Ritual"
+        "Hipocrisia religiosa",
+        "Páscoa",
+        "Julgamento romano"
       ],
       "personagens": [
         "Jesus",
-        "Pôncio Pilatos"
+        "Caifás",
+        "Líderes judaicos"
       ]
     },
     "29": {
-      "parafrase": "Então, Pilatos saiu para encontrá-los no pátio externo, mantendo uma distância segura, e perguntou com a impaciência típica de um magistrado romano lidando com uma disputa religiosa local: 'Qual é a acusação que vocês trazem contra este homem?'.",
+      "parafrase": "Por isso, Pilatos veio até o lado de fora ao encontro deles e indagou: Qual é a acusação formal que vocês apresentam contra este homem?",
       "referencias": [
-        "Atos 25:14",
-        "1 Pedro 2:23"
+        "Atos 25:16",
+        "Atos 25:27"
       ],
-      "comentario": "Pilatos age como o mediador político, exigindo a formalidade legal. Ele precisava de uma base jurídica romana para agir, e não da autoridade religiosa judaica. O contraste entre o poder romano e a fúria religiosa é evidente.",
+      "comentario": "Pôncio Pilatos, prefeito romano da Judeia (26–36 d.C.), acomoda o escrúpulo religioso dos líderes saindo ao pátio externo. Como magistrado romano, ele exige uma acusação jurídica concreta (crimen) antes de abrir qualquer processo.",
       "temas": [
-        "Autoridade",
-        "Acusação Formal",
-        "Governo Romano"
+        "Procedimento jurídico",
+        "Autoridade romana"
       ],
       "personagens": [
-        "Pôncio Pilatos"
+        "Pilatos",
+        "Líderes judaicos",
+        "Jesus"
       ]
     },
     "30": {
-      "parafrase": "Os líderes religiosos, desprezando a necessidade de apresentar provas concretas sob a lei romana, responderam com desprezo e generalidades: 'Se Ele não fosse um criminoso, não O teríamos trazido até você, Senhor Governador!'. Eles esperavam que Pilatos aceitasse a condenação deles apenas por sua autoridade.",
+      "parafrase": "Eles retrucaram com evasiva: Se este indivíduo não fosse um criminoso, nós nem o teríamos trazido até o senhor.",
       "referencias": [
-        "Mateus 27:37",
-        "Atos 18:14"
+        "Lucas 23:2",
+        "João 18:29"
       ],
-      "comentario": "A resposta é um pedido de 'fiat' judicial, um endosso sem julgamento. Eles tentam usar a reputação de Pilatos como um escudo para sua própria execução sumária. O uso de 'Senhor Governador' é uma formalidade política que esconde a hostilidade subjacente.",
+      "comentario": "A resposta arrogante demonstra que o Sinédrio esperava que Pilatos apenas ratificasse a condenação sem reexaminar o caso. Sabiam que a acusação religiosa de blasfêmia não teria peso num tribunal romano, por isso tentaram evitar detalhar o processo.",
       "temas": [
-        "Submissão Falsa",
-        "Conspiração",
-        "Preconceito"
+        "Má-fé",
+        "Falsa acusação",
+        "Manipulação política"
       ],
       "personagens": [
-        "Líderes Judeus",
-        "Pôncio Pilatos"
+        "Líderes judaicos",
+        "Pilatos"
       ]
     },
     "31": {
-      "parafrase": "Pilatos, sentindo-se incomodado com o tom deles e querendo se livrar do problema rapidamente, devolveu-lhes o poder, dizendo: 'Levem-no e julguem-no vocês mesmos, de acordo com a lei de vocês'. Eles tinham o direito de julgamento em casos internos, mas não o poder de executar a pena capital sem a aprovação romana.",
+      "parafrase": "Pilatos lhes respondeu: Então levem-no vocês mesmos e julguem-no conforme a lei judaica. Mas os líderes objetaram: Não temos autorização legal para executar ninguém.",
       "referencias": [
-        "João 19:10",
-        "Atos 25:16"
+        "Mateus 20:19",
+        "João 19:6-7"
       ],
-      "comentario": "Pilatos tenta lavar as mãos do caso (antecipando a cena posterior, Joa 19:6). Ele reconhece que a acusação, como apresentada, era política e não criminal aos olhos romanos, mas, relutante em investigar, ele os empurra de volta para sua jurisdição.",
+      "comentario": "Sob a administração romana, o direito de aplicar a pena capital (jus gladii) era reservado ao governador imperial. A resposta dos líderes revela de imediato que não buscavam uma punição menor, mas exclusivamente a morte de Jesus.",
       "temas": [
-        "Transferência de Responsabilidade",
-        "Jurisdição",
-        "Relutância Judicial"
+        "Jurisdição romana",
+        "Desejo de morte",
+        "Soberania de Deus"
       ],
       "personagens": [
-        "Pôncio Pilatos",
-        "Líderes Judeus"
+        "Pilatos",
+        "Líderes judaicos"
       ]
     },
     "32": {
-      "parafrase": "Os líderes replicaram, deixando claro o motivo de terem trazido Jesus a ele: 'Mas nós não temos permissão para executar ninguém; isso seria contra a nossa lei. Para que a profecia se cumprisse sobre como Ele deveria morrer, era necessário o envolvimento de Roma'.",
+      "parafrase": "Tudo isso aconteceu para que se concretizasse o que Jesus havia anunciado a respeito do tipo de morte que sofreria.",
       "referencias": [
-        "Números 15:35",
-        "João 12:33"
+        "João 3:14",
+        "João 8:28",
+        "João 12:32-33",
+        "Mateus 20:19"
       ],
-      "comentario": "Este é o cerne da necessidade da prisão romana. A tradição judaica sob a ocupação romana limitava a pena de morte. O evangelista João enfatiza que a entrega aos gentios era necessária para cumprir a tipologia da morte de Jesus, que seria por crucificação (morte vergonhosa, ligada ao juízo romano).",
+      "comentario": "Se os judeus tivessem executado Jesus por blasfêmia segundo a lei mosaica, a pena seria o apedrejamento (Levítico 24:16). A entrega ao tribunal romano garantiu que ele fosse crucificado — 'levantado da terra' — cumprindo literalmente suas próprias palavras em João 12:32-33.",
       "temas": [
-        "Cumprimento Profético",
-        "Pena de Morte",
-        "Limites Legais"
+        "Cumprimento da profecia",
+        "Crucificação",
+        "Providência"
       ],
       "personagens": [
-        "Líderes Judeus",
         "Jesus"
       ]
     },
     "33": {
-      "parafrase": "Com isso, Jesus foi levado novamente para dentro do palácio. Pilatos, agora sozinho com Jesus, retomou a inquirição de forma mais direta e pessoal: 'Você é o Rei dos Judeus? Você é o Rei que eles tanto esperam?'.",
+      "parafrase": "Pilatos retornou ao interior do pretório, mandou trazer Jesus à sua presença e lhe perguntou diretamente: Você é o rei dos judeus?",
       "referencias": [
-        "1 Timóteo 6:13",
-        "Mateus 2:2"
+        "Mateus 27:11",
+        "Marcos 15:2",
+        "Lucas 23:3"
       ],
-      "comentario": "O foco muda da acusação política (conspiração) para a questão da realeza. Pilatos investiga a natureza do 'reino' de Jesus, usando o termo 'Rei dos Judeus', a placa que seria posta na cruz. Jesus é agora confrontado diretamente sobre sua identidade soberana.",
+      "comentario": "Pilatos vai direto ao ponto politicamente sensível para Roma: qualquer pretensão real não autorizada pelo imperador configurava sedição. A pergunta demonstra que os acusadores haviam traduzido o título messiânico de Jesus em ameaça política (cf. Lucas 23:2).",
       "temas": [
-        "Realeza de Cristo",
-        "Inquirição",
-        "Identidade"
+        "Realeza de Jesus",
+        "Acusação política"
       ],
       "personagens": [
-        "Pôncio Pilatos",
+        "Pilatos",
         "Jesus"
       ]
     },
     "34": {
-      "parafrase": "Jesus respondeu a Pilatos com uma pergunta, buscando entender o ponto de vista do governador: 'Essa pergunta vem de você, ou outros lhe contaram sobre Mim? Como você entende minha posição?'.",
+      "parafrase": "Jesus lhe devolveu a pergunta: Essa indagação nasce de uma convicção sua ou foi sugerida por outras pessoas que falaram de mim?",
       "referencias": [
-        "João 16:19",
-        "Isaías 53:2"
+        "João 18:33",
+        "1 Timóteo 6:13"
       ],
-      "comentario": "Jesus inverte a dinâmica do poder. Ele não responde 'sim' ou 'não' imediatamente, mas investiga a motivação de Pilatos. A questão implica: você está investigando por curiosidade política (sua própria iniciativa) ou baseado nas calúnias deles?",
+      "comentario": "Jesus não se esquiva da questão, mas procura esclarecer o sentido do título 'rei'. Se a pergunta viesse de Pilatos sob ótica romana, implicaria insurreição militar; se viesse dos judeus, referia-se à esperança messiânica das Escrituras.",
       "temas": [
-        "Motivação",
-        "Diálogo",
-        "Soberania"
+        "Sabedoria",
+        "Esclarecimento da verdade",
+        "Realeza messiânica"
       ],
       "personagens": [
         "Jesus",
-        "Pôncio Pilatos"
+        "Pilatos"
       ]
     },
     "35": {
-      "parafrase": "Pilatos respondeu com irritação e um tom de superioridade: 'Eu sou romano, não judeu! Seu próprio povo e seus sacerdotes O entregaram a mim. Qual foi, afinal, o crime que você cometeu? Qual a natureza do seu 'reino'?'.",
+      "parafrase": "Pilatos respondeu com desdém: Por acaso eu sou judeu? Foi o seu próprio povo e os chefes dos sacerdotes que entregaram você nas minhas mãos. O que foi que você fez?",
       "referencias": [
-        "Atos 22:25",
-        "Salmos 73:3"
+        "João 1:11",
+        "Atos 3:13"
       ],
-      "comentario": "Pilatos reafirma sua identidade cultural e sua distância dos assuntos teológicos judaicos. Ele está focado no crime político. Ele está genuinamente confuso sobre a queixa contra Jesus, pois não vê ameaça ao César em Suas palavras.",
+      "comentario": "A reação impaciente de Pilatos deixa transparecer seu desprezo pelas disputas internas judaicas e confirma que ele não via em Jesus sinais óbvios de um revolucionário. Ainda assim, precisa apurar qual delito motivou tamanha hostilidade das lideranças locais.",
       "temas": [
-        "Conflito Cultural",
-        "Ignorância Intencional",
-        "Acusação"
+        "Rejeição pelo próprio povo",
+        "Indiferença romana"
       ],
       "personagens": [
-        "Pôncio Pilatos"
+        "Pilatos",
+        "Jesus",
+        "Principais sacerdotes"
       ]
     },
     "36": {
-      "parafrase": "Jesus então revelou a natureza essencial de Sua missão, separando-a claramente dos reinos deste mundo: 'Meu Reino não pertence a este mundo, de maneira alguma! Se pertencesse, Meus seguidores estariam lutando com toda a força para que Eu não fosse entregue aos judeus. Mas Meu Reino é de outra esfera'.",
+      "parafrase": "Jesus esclareceu: O meu reinado não tem origem neste sistema mundial. Se o meu reino pertencesse a este mundo, os meus seguidores lutariam para impedir que eu fosse entregue às autoridades judaicas; porém, o meu reino não provém daqui.",
       "referencias": [
-        "Filipenses 3:20",
-        "Lucas 17:21"
+        "Daniel 2:44",
+        "Daniel 7:14",
+        "Lucas 17:20-21",
+        "João 6:15"
       ],
-      "comentario": "Esta é a distinção fundamental: Reino Terreno versus Reino Celestial (grego: 'ek tou kosmou toutou'). Jesus desmantela a suposição romana de que Ele é um líder de revolta política como os Zelotes. Seu poder não é militar, mas espiritual e eterno.",
+      "comentario": "Jesus define a natureza espiritual e celestial do reino que Deus lhe confiou (Daniel 7:14). Sua autoridade não depende de exércitos, coerção política nem revoltas armadas — como ficara provado quando impediu Pedro de usar a espada no jardim (v. 11). Isso desmontava completamente a acusação de sedição contra Roma.",
       "temas": [
-        "Natureza do Reino",
-        "Espiritualidade",
-        "Distinção do Mundo"
-      ],
-      "personagens": [
-        "Jesus"
-      ]
-    },
-    "37": {
-      "parafrase": "Pilatos, intrigado, insistiu no ponto de vista factual: 'Então, se não é deste mundo, como você é Rei?'. Jesus respondeu com majestosa clareza: 'Você diz que Eu sou Rei, e é exatamente para isso que Eu nasci e vim a este mundo: para testemunhar a Verdade. E todo aquele que é da Verdade me ouve'.",
-      "referencias": [
-        "1 Timóteo 6:16",
-        "Apocalipse 1:5"
-      ],
-      "comentario": "O propósito da Encarnação é definido: testemunhar a Verdade (grego: 'aletheia'). A realeza de Jesus está intrinsecamente ligada à Sua função de Revelador. Quem está 'da verdade' é quem reconhece e aceita esse testemunho, independentemente de filiação política.",
-      "temas": [
-        "Testemunho da Verdade",
-        "Propósito da Vinda",
-        "Reconhecimento"
+        "Reino de Deus",
+        "Natureza espiritual do reino",
+        "Não violência"
       ],
       "personagens": [
         "Jesus",
-        "Pôncio Pilatos"
+        "Pilatos"
+      ]
+    },
+    "37": {
+      "parafrase": "Então Pilatos concluiu: Sendo assim, você é rei mesmo? Jesus respondeu: Você está afirmando que sou rei. Eu nasci e vim ao mundo exatamente para isto: dar testemunho fiel da verdade. Todo aquele que pertence à verdade escuta a minha voz.",
+      "referencias": [
+        "1 Timóteo 6:13",
+        "João 8:47",
+        "João 10:27",
+        "João 14:6"
+      ],
+      "comentario": "Paulo refere-se a esta cena como a 'boa confissão' de Jesus diante de Pôncio Pilatos (1 Timóteo 6:13). Jesus confirma sua realeza, mas a vincula ao testemunho da verdade de Deus. Seu reino conquista corações não pela espada, mas pela voz da verdade que atrai os sinceros (João 10:27).",
+      "temas": [
+        "Testemunho da verdade",
+        "Realeza de Jesus",
+        "Boa confissão"
+      ],
+      "personagens": [
+        "Jesus",
+        "Pilatos"
       ]
     },
     "38": {
-      "parafrase": "Pilatos, diante de uma declaração tão elevada e tão desconectada de sua realidade pragmática, reagiu com ceticismo e sarcasmo, talvez até entediado: 'O que é a Verdade?'. Ele não esperou pela resposta, pois para ele, a Verdade era algo relativo, não uma Pessoa.",
+      "parafrase": "Pilatos replicou com ceticismo: E o que vem a ser a verdade? Logo após dizer isso, saiu novamente para falar com os líderes judaicos e declarou: Não encontro nele nenhum crime que justifique condenação.",
       "referencias": [
-        "Jó 11:7",
-        "Efésios 4:21"
+        "Lucas 23:4",
+        "João 19:4",
+        "João 19:6",
+        "1 Pedro 2:22"
       ],
-      "comentario": "A pergunta de Pilatos é a marca do ceticismo filosófico romano. Ele vê a Verdade como um conceito abstrato, não como a realidade encarnada à sua frente. Esta é uma das perguntas mais profundas e, ao mesmo tempo, mais vazias da história.",
+      "comentario": "A pergunta de Pilatos reflete o pragmatismo cético de um político romano, que encerra a conversa sem aguardar resposta. Ainda assim, seu veredito jurídico é categórico: Jesus é inocente. Esta é a primeira das três declarações de inocência feitas por Pilatos no Evangelho de João (18:38; 19:4; 19:6).",
       "temas": [
         "Ceticismo",
-        "Relativismo",
-        "Busca Filosófica"
+        "Inocência de Jesus",
+        "Verdade"
       ],
       "personagens": [
-        "Pôncio Pilatos"
+        "Pilatos",
+        "Jesus",
+        "Líderes judaicos"
       ]
     },
     "39": {
-      "parafrase": "Terminando a conversa filosófica, Pilatos tentou apelar para a tradição da Páscoa, buscando uma saída política para aliviar a pressão dos líderes: 'Mas vocês têm o costume de que eu liberte um prisioneiro no dia da festa da Páscoa. Vocês querem que eu liberte o Rei dos Judeus?'.",
+      "parafrase": "Contudo, existe entre vocês o costume de eu conceder liberdade a um prisioneiro durante a festa da Páscoa. Desejam, portanto, que eu solte para vocês o rei dos judeus?",
       "referencias": [
-        "Marcos 15:6",
-        "Deuteronômio 15:1"
+        "Mateus 27:15-17",
+        "Marcos 15:6-9",
+        "Lucas 23:17"
       ],
-      "comentario": "Pilatos recorre ao 'favor' (o costume de libertar um prisioneiro, possivelmente baseado no costume do Jubileu, adaptado). Ele tenta oferecer uma solução que satisfaria a multidão e o livraria do julgamento de Jesus, esperando que o povo rejeitasse o Rei em favor de um criminoso comum.",
+      "comentario": "Em vez de libertar imediatamente um homem que ele próprio declarou inocente, Pilatos busca uma saída política por meio da anistia pascal. Ao referir-se a Jesus como 'o rei dos judeus', provoca os líderes religiosos e compromete sua própria integridade como juiz.",
       "temas": [
-        "Costume Festivo",
-        "Saída Política",
-        "Apelo à Multidão"
+        "Covardia política",
+        "Costume pascal",
+        "Injustiça"
       ],
       "personagens": [
-        "Pôncio Pilatos"
+        "Pilatos",
+        "Jesus",
+        "Líderes judaicos"
       ]
     },
     "40": {
-      "parafrase": "Imediatamente, a multidão que havia se reunido gritou em uníssono, rejeitando a oferta e escolhendo a violência: 'Não este, mas Barrabás!'. E Barrabás era um notório bandido, um sedicioso que havia cometido assassinato durante uma revolta na cidade.",
+      "parafrase": "Mas a multidão voltou a bradar em coro: Esse homem não! Solte Barrabás! E Barrabás era um bandido envolvido em crimes violentos.",
       "referencias": [
-        "Mateus 27:20",
+        "Mateus 27:20-21",
+        "Marcos 15:7",
+        "Lucas 23:18-19",
         "Atos 3:14"
       ],
-      "comentario": "A escolha é clara: o inocente e verdadeiro Rei versus o rebelde violento e assassino (Barrabás, cujo nome pode significar 'filho do pai'). A multidão escolhe a revolta terrena em detrimento da salvação espiritual, selando o destino de Jesus e demonstrando sua rejeição total ao Messias prometido.",
+      "comentario": "A palavra grega lestes ('salteador') era frequentemente usada para rebeldes armados e insurgentes violentos (cf. Marcos 15:7; Lucas 23:19). A escolha da multidão expõe a tragédia moral daquela hora: rejeitaram o justo Príncipe da paz e pediram a libertação de um homem violento, como Pedro mais tarde denunciaria em Atos 3:14.",
       "temas": [
         "Rejeição do Messias",
-        "Escolha do Mal",
+        "Inversão moral",
         "Substituição"
       ],
       "personagens": [
-        "Multidão",
-        "Barrabás"
+        "Barrabás",
+        "Jesus",
+        "Multidão"
       ]
     }
   }
