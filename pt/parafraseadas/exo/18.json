@@ -1,480 +1,507 @@
 {
   "livro": "Êxodo",
   "capitulo": 18,
-  "contexto_historico": "Após a libertação dramática do Egito (Êxodo 1-15), os israelitas estão em jornada pelo deserto, enfrentando os desafios logísticos e espirituais da peregrinação. O povo está impaciente, duvidando da liderança de Moisés e da fidelidade de Deus. Este capítulo ocorre logo após a chegada ao Monte Sinai (ou Horebe), onde a aliança será formalizada. A preocupação imediata é a provisão básica: comida e água. Este momento testa a fé recém-adquirida no Deus que os tirou da escravidão, exigindo uma dependência diária.",
-  "bloco_tematico": "A Provisão Divina e a Estruturação da Aliança: O Deserto e o Maná 🏜️🍞",
+  "contexto_historico": "Acampado junto ao monte de Deus, na região do Sinai, Moisés recebe a visita de seu sogro Jetro, sacerdote de Midiã, que traz de volta Zípora e seus dois filhos. O encontro promove tanto a celebração do livramento do Egito quanto uma reforma administrativa fundamental: a criação de uma estrutura judicial descentralizada para atender às demandas cotidianas de uma nação numerosa.",
+  "bloco_tematico": "Visita de Jetro e a organização judicial de Israel",
   "versiculos": {
     "1": {
-      "parafrase": "Assim que Moisés terminou de falar com seu sogro, Jetro, ele se preparou para a longa jornada de volta. O Senhor o chamou em uma visão, dizendo-lhe: 'Moisés, volte agora para o Egito, pois aqueles egípcios que queriam matar você já morreram. Livre-se de todos os seus medos; agora você pode ir'.",
+      "parafrase": "Jetro, líder religioso em Midiã e sogro de Moisés, ficou sabendo de tudo o que Deus havia realizado em favor de Moisés e da nação israelita, especialmente como o Senhor os havia resgatado do território egípcio.",
       "referencias": [
-        "Êxodo 4:18",
-        "Números 10:29"
+        "Êxodo 2:16",
+        "Êxodo 3:1",
+        "Josué 2:9-10"
       ],
-      "comentario": "O versículo marca o ponto de inflexão da missão de Moisés. A permissão de retornar é dada por Deus, indicando que o obstáculo maior (o Faraó, que agora estaria mais enfraquecido pela passagem do tempo e pelas possíveis mortes ocorridas, incluindo a do seu filho, embora este detalhe não seja confirmado aqui) foi removido ou neutralizado. A ordem é imperativa: 'Volte'.",
+      "comentario": "As notícias dos grandes atos de Deus no Egito e no mar Vermelho ecoaram entre os povos vizinhos, alcançando Midiã e despertando reverência em Jetro.",
       "temas": [
-        "Chamado de Deus",
-        "Retorno ao Egito",
-        "Segurança divina"
-      ],
-      "personagens": [
-        "Moisés",
-        "Deus"
-      ]
-    },
-    "2": {
-      "parafrase": "Jetro, seu sogro, insistiu com Moisés, dizendo: 'Vá em paz! Tudo o que o Senhor o abençoou para fazer, faça com coragem e dedicação'.",
-      "referencias": [
-        "Gênesis 44:29",
-        "Jó 5:24"
-      ],
-      "comentario": "Jetro, um sacerdote de Midiã (um não-israelita), oferece uma bênção paternal e um encorajamento prático. É notável que ele reconhece a obra de Deus na vida de Moisés, mesmo antes de conhecer Yahweh plenamente, usando o termo geral 'o Senhor' (YHWH, que ele pode ter entendido através da fé de Moisés).",
-      "temas": [
-        "Bênção e despedida",
-        "Reconhecimento da obra de Deus",
-        "Sucesso na missão"
-      ],
-      "personagens": [
-        "Moisés",
-        "Jetro"
-      ]
-    },
-    "3": {
-      "parafrase": "Moisés pegou sua esposa, Zipora, e seus dois filhos, e os colocou sobre os jumentos. Então, ele partiu, voltando à terra do Egito, levando consigo a vara de Deus em suas mãos, o instrumento de seus milagres.",
-      "referencias": [
-        "Êxodo 4:20",
-        "Êxodo 7:8-12"
-      ],
-      "comentario": "O foco volta para a família e o símbolo de sua autoridade: a vara. Este objeto, que realizou sinais no Monte Horebe, é agora o emblema de sua autoridade perante Faraó e o povo. A jornada é retomada com a família, demonstrando a responsabilidade de Moisés.",
-      "temas": [
-        "Família",
-        "Símbolos de autoridade",
-        "Viagem"
-      ],
-      "personagens": [
-        "Moisés",
-        "Zipora",
-        "Filhos de Moisés"
-      ]
-    },
-    "4": {
-      "parafrase": "Moisés também disse a seu sogro: 'Se eu encontrar algum favor aos seus olhos, peço-lhe que me dê cartas de recomendação para que eu possa seguir para o Egito. Eu preciso de uma autorização para ir e falar com o Faraó em nome do povo de Israel'.",
-      "referencias": [
-        "Gênesis 32:4-5",
-        "2 Coríntios 3:1"
-      ],
-      "comentario": "Moisés pede uma carta de Jetro para legitimar sua posição perante o Faraó, talvez como um diplomata vindo de uma nação vizinha (Midiã), mesmo que o poder real venha de Deus. É um ato de prudência humana ao lado da obediência divina.",
-      "temas": [
-        "Legitimidade",
-        "Diplomacia",
-        "Prudência"
-      ],
-      "personagens": [
-        "Moisés",
-        "Jetro"
-      ]
-    },
-    "5": {
-      "parafrase": "Jetro respondeu: 'Vá em paz'. E Moisés seguiu o conselho. Naquele tempo, Deus havia instruído Moisés sobre o que fazer, e foi então que Moisés se preparou para encontrar o Faraó.",
-      "referencias": [
-        "Êxodo 3:12",
-        "Salmos 119:9"
-      ],
-      "comentario": "Mais uma vez, Jetro dá sua bênção. O texto enfatiza que, apesar de todo o conselho humano, o roteiro de ação de Moisés era ditado por Deus. A preparação final para o confronto com o Egito está completa.",
-      "temas": [
-        "Obediência",
-        "Direção divina",
-        "Preparação"
+        "Fama das obras de Deus",
+        "Livramento",
+        "Família"
       ],
       "personagens": [
         "Jetro",
         "Moisés",
-        "Deus"
+        "Israelitas",
+        "Senhor"
+      ]
+    },
+    "2": {
+      "parafrase": "Por isso, Jetro, sogro de Moisés, reuniu Zípora, esposa de Moisés, que anteriormente havia sido enviada de volta à casa paterna,",
+      "referencias": [
+        "Êxodo 2:21",
+        "Êxodo 4:20",
+        "Êxodo 4:25"
+      ],
+      "comentario": "O texto indica que, em algum momento após o retorno de Moisés ao Egito, Zípora e os filhos haviam sido enviados de volta para a segurança de Midiã, sendo agora reunidos novamente a Moisés.",
+      "temas": [
+        "Reencontro familiar",
+        "Cuidado"
+      ],
+      "personagens": [
+        "Jetro",
+        "Moisés",
+        "Zípora"
+      ]
+    },
+    "3": {
+      "parafrase": "juntamente com os dois filhos do casal: o primogênito chamava-se Gérson, nome dado por Moisés ao afirmar que vivera como estrangeiro em terra alheia,",
+      "referencias": [
+        "Êxodo 2:22",
+        "Atos 7:29",
+        "1 Crônicas 23:15"
+      ],
+      "comentario": "O nome Gérson preserva a memória do exílio de Moisés em Midiã, lembrando sua condição de peregrino antes de receber o chamado divino.",
+      "temas": [
+        "Peregrinação",
+        "Identidade",
+        "Memória"
+      ],
+      "personagens": [
+        "Gérson",
+        "Moisés",
+        "Zípora"
+      ]
+    },
+    "4": {
+      "parafrase": "e o caçula chamava-se Eliézer, pois Moisés declarara que o Deus de seu pai fora o seu auxílio e o protegera da espada do governante egípcio.",
+      "referencias": [
+        "1 Crônicas 23:15-17",
+        "Êxodo 2:15",
+        "Salmos 121:2"
+      ],
+      "comentario": "Eliézer significa Meu Deus é socorro; os nomes dos dois filhos resumem a trajetória de Moisés entre a experiência do exílio e a certeza da proteção divina.",
+      "temas": [
+        "Proteção divina",
+        "Gratidão",
+        "Livramento"
+      ],
+      "personagens": [
+        "Eliézer",
+        "Moisés",
+        "Faraó"
+      ]
+    },
+    "5": {
+      "parafrase": "Jetro dirigiu-se então ao deserto, levando a esposa e os filhos de Moisés até o lugar onde ele estava acampado, próximo ao monte de Deus.",
+      "referencias": [
+        "Êxodo 3:1",
+        "Êxodo 3:12",
+        "Êxodo 19:1-2"
+      ],
+      "comentario": "O encontro ocorre junto ao monte de Deus, cumprindo o sinal prometido a Moisés na sarça ardente de que o povo voltaria àquele monte para servir ao Senhor.",
+      "temas": [
+        "Cumprimento de promessa",
+        "Reencontro"
+      ],
+      "personagens": [
+        "Jetro",
+        "Moisés",
+        "Zípora",
+        "Gérson",
+        "Eliézer"
       ]
     },
     "6": {
-      "parafrase": "Enquanto Moisés estava a caminho, Deus apareceu a ele no deserto e disse: 'Olhe, eu quero que você se lembre de tudo o que eu lhe mostrei e de todos os sinais que você realizou. Vá e reúna todos os anciãos de Israel, os líderes do povo'.",
+      "parafrase": "Ele enviou antes um recado a Moisés avisando: Eu, seu sogro Jetro, estou chegando ao seu encontro trazendo sua esposa e os dois filhos dela.",
       "referencias": [
-        "Êxodo 4:1-9",
-        "Deuteronômio 31:6"
+        "Gênesis 46:28",
+        "Êxodo 18:2"
       ],
-      "comentario": "Deus reafirma a comissão e insiste que Moisés se aproprie das evidências de seu poder (os sinais). O próximo passo não é confrontar o Faraó, mas sim consolidar a liderança interna de Israel, chamando os 'Zekenim' (anciãos), que representam a autoridade patriarcal.",
+      "comentario": "O aviso prévio reflete a cortesia oriental, permitindo que o líder de Israel saísse formalmente ao encontro de seu sogro com a devida honra.",
       "temas": [
-        "Reafirmação da missão",
-        "Liderança de Israel",
-        "Memória dos sinais"
+        "Cortesia",
+        "Respeito familiar"
       ],
       "personagens": [
-        "Deus",
-        "Moisés"
+        "Jetro",
+        "Moisés",
+        "Zípora"
       ]
     },
     "7": {
-      "parafrase": "Moisés então se dirigiu a eles e lhes transmitiu esta mensagem direta de Deus: 'Reúnam-se, pois o tempo chegou! O Deus de seus pais, o Deus de Abraão, Isaque e Jacó, me enviou a vocês para dizer: Eu vi o que está acontecendo com vocês no Egito e como estão sofrendo muito com a opressão'.",
+      "parafrase": "Moisés saiu imediatamente para receber o sogro, curvou-se em respeito e o saudou com um beijo; depois de perguntarem pela saúde um do outro, entraram na tenda.",
       "referencias": [
-        "Gênesis 15:13-14",
-        "Êxodo 3:16"
+        "Gênesis 29:13",
+        "Gênesis 33:4",
+        "Levítico 19:32"
       ],
-      "comentario": "A transmissão da mensagem é feita com uma ênfase poderosa na linhagem da aliança ('Deus de Abraão, Isaque e Jacó'). Este é o argumento teológico central: a promessa feita aos patriarcas está prestes a ser cumprida através de Moisés.",
+      "comentario": "Mesmo ocupando a posição de maior autoridade em Israel, Moisés trata Jetro com profunda deferência e afeto, dando exemplo de humildade e honra aos mais velhos.",
       "temas": [
-        "Aliança Patriarcal",
-        "Identidade de Deus",
-        "Visão do sofrimento"
+        "Humildade",
+        "Hospitalidade",
+        "Honra"
       ],
       "personagens": [
         "Moisés",
-        "Anciãos de Israel",
-        "Abraão",
-        "Isaque",
-        "Jacó"
+        "Jetro"
       ]
     },
     "8": {
-      "parafrase": "E eu decidi resgatá-los das mãos dos egípcios, tirando-os dessa terra miserável e levando-os para uma terra boa e vasta, uma terra que jorra leite e mel, o lugar prometido àqueles que vieram antes de vocês, como Canã, Hititas, Amorreus, Perizeus,:'', Hivitas e Jebuseus.'",
+      "parafrase": "Ali, Moisés relatou ao sogro todos os atos que o Senhor executara contra Faraó e o Egito em defesa de Israel, bem como as dificuldades enfrentadas na caminhada e a maneira como o Senhor os resgatara.",
       "referencias": [
-        "Êxodo 3:8",
-        "Deuteronômio 6:3"
+        "Salmos 66:16",
+        "Salmos 105:1-2",
+        "Êxodo 15:1-18"
       ],
-      "comentario": "O texto reitera a promessa da Terra Prometida, usando a descrição clássica da fertilidade ('leite e mel'). A lista das nações cananeias serve para demarcar o território geográfico que Deus está doando, estabelecendo o escopo da futura conquista.",
+      "comentario": "O testemunho pessoal de Moisés não oculta as dificuldades do percurso, mas coloca no centro a fidelidade libertadora do Senhor diante de cada obstáculo.",
       "temas": [
-        "Terra Prometida",
-        "Libertação (Exodo)",
-        "Herança de Abraão"
+        "Testemunho",
+        "Gratidão",
+        "Fidelidade divina"
       ],
       "personagens": [
-        "Deus"
+        "Moisés",
+        "Jetro",
+        "Senhor",
+        "Faraó",
+        "Israelitas"
       ]
     },
     "9": {
-      "parafrase": "Moisés terminou de falar, e o povo acreditou. Eles ouviram sua mensagem e se curvaram em adoração, agradecendo a Deus pela libertação que estava por vir.",
+      "parafrase": "Jetro ficou profundamente feliz ao ouvir sobre toda a bondade que o Senhor demonstrara a Israel, resgatando a nação do domínio egípcio.",
       "referencias": [
-        "Êxodo 4:31",
-        "Atos 7:34"
+        "Salmos 126:2-3",
+        "Isaías 66:10"
       ],
-      "comentario": "Este versículo é crucial. A primeira audiência de Moisés o aceita imediatamente. A fé do povo é estabelecida com base na autoridade divina da mensagem, não apenas no poder de Moisés.",
+      "comentario": "A alegria de Jetro diante da salvação de Israel antecipa a bênção que o testemunho do povo de Deus deve gerar entre pessoas de outras nações.",
       "temas": [
-        "Fé do povo",
-        "Reconhecimento da autoridade",
-        "Adoração"
+        "Alegria",
+        "Bondade de Deus",
+        "Livramento"
       ],
       "personagens": [
-        "Moisés",
-        "Povo de Israel"
+        "Jetro",
+        "Senhor",
+        "Israelitas"
       ]
     },
     "10": {
-      "parafrase": "Então, Moisés e os anciãos foram até o Faraó, o governante do Egito, e lhe disseram de maneira firme e respeitosa: 'Assim diz o Senhor, o Deus dos Hebreus: Permita que nosso povo vá três dias de jornada para o deserto, a fim de fazerem um sacrifício solene ao Senhor, nosso Deus!'",
+      "parafrase": "Então exclamou: Louvado seja o Senhor, que libertou vocês do poder dos egípcios e da opressão de Faraó!",
       "referencias": [
-        "Êxodo 3:18",
-        "Salmos 136:23"
+        "Gênesis 14:20",
+        "Salmos 72:18",
+        "Lucas 1:68"
       ],
-      "comentario": "O confronto inicial. A exigência é modesta (três dias de festa religiosa no deserto), visando estabelecer a soberania de Yahweh sobre a autoridade egípcia, antes da reivindicação total da saída permanente.",
+      "comentario": "A bendição pronunciada por Jetro reconhece explicitamente o Senhor como o autor da libertação, atribuindo a Ele toda a glória pelo êxodo.",
       "temas": [
-        "Confronto com Faraó",
-        "Soberania de Deus",
-        "Pedido de libertação temporária"
+        "Louvor",
+        "Reconhecimento",
+        "Libertação"
       ],
       "personagens": [
-        "Moisés",
-        "Anciãos de Israel",
+        "Jetro",
+        "Senhor",
         "Faraó"
       ]
     },
     "11": {
-      "parafrase": "Mas o Faraó respondeu com total desprezo e arrogância: 'Quem é este Senhor, para que eu deva obedecer à sua voz e liberar Israel de minhas mãos? Eu, pessoalmente, não conheço este Deus, e certamente não deixarei o povo de Israel sair daqui!'",
+      "parafrase": "Agora tenho plena convicção de que o Senhor supera todas as divindades, pois resgatou este povo do controle egípcio justamente naquilo em que eles agiram com soberba contra os israelitas.",
       "referencias": [
-        "Êxodo 5:2",
-        "Isaías 37:23"
+        "Êxodo 15:11",
+        "Deuteronômio 10:17",
+        "Salmos 95:3"
       ],
-      "comentario": "Esta é a declaração fundamental da soberba faraônica. O verbo hebraico para 'conhecer' (yada') aqui implica submissão e reconhecimento da autoridade. Faraó nega o conhecimento prático e a autoridade de Yahweh.",
+      "comentario": "Jetro confessa a supremacia absoluta do Senhor sobre os deuses do Egito, observando a justiça poética com que Deus abateu a arrogância egípcia.",
       "temas": [
-        "Arrogância de Faraó",
-        "Negação de Deus",
-        "Autoridade terrena versus divina"
+        "Supremacia de Deus",
+        "Justiça divina",
+        "Fé"
       ],
       "personagens": [
-        "Faraó",
-        "Senhor (YHWH)"
+        "Jetro",
+        "Senhor",
+        "Israelitas"
       ]
     },
     "12": {
-      "parafrase": "E eles responderam: 'O Deus dos Hebreus nos encontrou e nos ordenou ir ao deserto para oferecer sacrifícios ao Senhor. Precisamos ir, pois se não formos, ele poderá nos ferir com pragas ou nos atacar com a espada!'.",
+      "parafrase": "Em seguida, Jetro, sogro de Moisés, apresentou uma oferta queimada e sacrifícios a Deus; Arão e todos os líderes de Israel compareceram para partilhar uma refeição solene com ele na presença de Deus.",
       "referencias": [
-        "Êxodo 3:18",
-        "1 Samuel 15:22"
+        "Gênesis 31:54",
+        "Êxodo 24:11",
+        "Deuteronômio 12:7"
       ],
-      "comentario": "Moisés e os anciãos apresentam o ultimato: a desobediência resultará em intervenção divina destrutiva. Eles estão apresentando a consequência teológica da recusa de Faraó.",
+      "comentario": "A refeição comunitária após o sacrifício sela a comunhão espiritual e a aliança de paz entre Jetro e a liderança de Israel diante do Senhor.",
       "temas": [
-        "Consequências da desobediência",
-        "Ultimato divino",
-        "Poder destrutivo de Deus"
+        "Adoração",
+        "Comunhão",
+        "Sacrifício"
       ],
       "personagens": [
+        "Jetro",
         "Moisés",
-        "Anciãos de Israel",
-        "Senhor"
+        "Arão",
+        "Anciãos de Israel"
       ]
     },
     "13": {
-      "parafrase": "Mas o Faraó, irritado com a insistência, virou-se para eles e gritou: 'Por que vocês, israelitas, estão tentando me impedir de realizar meu trabalho? Voltem imediatamente para suas tarefas árduas!'",
+      "parafrase": "Na manhã seguinte, Moisés ocupou seu posto para dirimir as causas da população, enquanto a multidão permanecia de pé ao seu redor desde o amanhecer até o pôr do sol.",
       "referencias": [
-        "Êxodo 6:9",
-        "Romanos 9:18"
+        "Juízes 4:5",
+        "1 Reis 3:16-28"
       ],
-      "comentario": "A reação de Faraó é de fúria e possessividade. Ele vê o pedido como um ataque direto à sua economia e controle ('impedir de realizar meu trabalho'). O povo de Israel é visto apenas como mão de obra escrava.",
+      "comentario": "O ritmo exaustivo de atendimento centralizado revela tanto a dedicação de Moisés quanto a inviabilidade prática de um único homem administrar sozinho toda a justiça nacional.",
       "temas": [
-        "Ira de Faraó",
-        "Opressão",
-        "Domínio econômico"
+        "Justiça",
+        "Sobrecarga",
+        "Administração"
       ],
       "personagens": [
-        "Faraó"
+        "Moisés",
+        "Israelitas"
       ]
     },
     "14": {
-      "parafrase": "Então, Faraó ordenou aos supervisores egípcios: 'Não permitam que eles coletem a palha para fazer tijolos. De agora em diante, eles mesmos terão que ir buscar o material para seus tijolos!'.",
+      "parafrase": "Ao observar todo o esforço que Moisés despendia com o povo, seu sogro indagou: Que método é esse que você está aplicando? Por que fica sentado sozinho enquanto toda essa gente permanece em pé diante de você do raiar do dia até o entardecer?",
       "referencias": [
-        "Êxodo 5:16",
-        "Lamentações 3:9"
+        "Números 11:14",
+        "Deuteronômio 1:9"
       ],
-      "comentario": "Este é o primeiro ato de retaliação direta. Ao remover a palha (que servia como agente ligante e combustível), Faraó torna a produção de tijolos exponencialmente mais difícil, aumentando o sofrimento dos escravos.",
+      "comentario": "A pergunta franca de Jetro demonstra olhar pastoral e administrativo aguçado: ele percebe o desgaste silencioso que a rotina intensa escondia de Moisés.",
       "temas": [
-        "Retaliação",
-        "Aumento do fardo",
-        "Tijolos e palha"
+        "Sabedoria prática",
+        "Conselho",
+        "Observação"
       ],
       "personagens": [
-        "Faraó",
-        "Supervisores egípcios"
+        "Jetro",
+        "Moisés",
+        "Israelitas"
       ]
     },
     "15": {
-      "parafrase": "Os capatazes israelitas, sobrecarregados com a nova ordem, foram imediatamente procurar Moisés e Arão e perguntaram, cheios de desespero: 'Por que vocês nos trouxeram essa aflição? Vocês vieram nos dizer que Deus os enviou, mas Faraó nos ouve e nos trata pior do que antes!'",
+      "parafrase": "Moisés justificou-se ao sogro dizendo que as pessoas vinham procurá-lo justamente para buscar a orientação de Deus;",
       "referencias": [
-        "Êxodo 6:21",
-        "Lucas 19:23"
+        "1 Samuel 9:9",
+        "Levítico 24:12"
       ],
-      "comentario": "A reação do povo não é de gratidão, mas de frustração e acusação contra seus libertadores. Eles sentem que a intervenção de Moisés piorou a situação imediata, um padrão comum em momentos de grande transição de fé.",
+      "comentario": "Moisés agia por zelo genuíno, entendendo seu papel como mediador da vontade divina para cada situação trazida pelo povo.",
       "temas": [
-        "Desespero do povo",
-        "Acusação contra Moisés",
-        "Piora aparente"
+        "Mediação",
+        "Busca por Deus",
+        "Zelo"
       ],
       "personagens": [
-        "Capatazes israelitas",
         "Moisés",
-        "Arão",
-        "Faraó"
+        "Jetro",
+        "Israelitas"
       ]
     },
     "16": {
-      "parafrase": "Os capatazes se queixaram a Faraó: 'Não fazemos ideia do porquê o senhor está tratando seus servos de forma tão cruel. A palha nos foi negada, mas ainda se espera de nós a cota de tijolos que sempre produzimos!'.",
+      "parafrase": "sempre que surgia uma disputa entre eles, recorriam a ele para que decidisse quem tinha razão e lhes ensinasse os decretos e as instruções de Deus.",
       "referencias": [
-        "Jó 19:7",
-        "Salmos 69:20"
+        "Deuteronômio 17:8-11",
+        "Malaquias 2:7"
       ],
-      "comentario": "Aqui, os capatazes (que eram israelitas, mas supervisionavam o trabalho) tentam usar a lógica administrativa para apelar à razão do Faraó, focando na impossibilidade logística de cumprir a cota sem o material essencial.",
+      "comentario": "A função judicial em Israel unia resolução de conflitos e ensino espiritual, aplicando os princípios de Deus à vida cotidiana.",
       "temas": [
-        "Apelação à lógica",
-        "Injustiça flagrante",
-        "Cota de tijolos"
+        "Ensino da lei",
+        "Resolução de conflitos",
+        "Justiça"
       ],
       "personagens": [
-        "Capatazes israelitas",
-        "Faraó"
+        "Moisés",
+        "Israelitas"
       ]
     },
     "17": {
-      "parafrase": "Eles continuaram a argumentar: 'Vossos servos estão sendo açoitados porque não há palha suficiente! A culpa, na verdade, é do seu próprio povo, e não de nós!'.",
+      "parafrase": "Contudo, o sogro de Moisés avaliou com franqueza: Essa forma de conduzir o trabalho não é adequada.",
       "referencias": [
-        "Deuteronômio 28:33",
-        "Miquéias 3:3"
+        "Provérbios 27:6",
+        "Provérbios 11:14"
       ],
-      "comentario": "A queixa se torna uma acusação direta de que o Faraó e seu povo são os verdadeiros culpados pela interrupção da produção. O açoite ('golpeado') é o resultado direto da política real.",
+      "comentario": "O conselho sábio sabe distinguir entre boas intenções e métodos sustentáveis; servir a Deus com zelo não exige desprezar a boa organização.",
       "temas": [
-        "Culpa",
-        "Açoite",
-        "Interrupção do trabalho"
+        "Discernimento",
+        "Correção fraterna",
+        "Gestão"
       ],
       "personagens": [
-        "Capatazes israelitas",
-        "Faraó"
+        "Jetro",
+        "Moisés"
       ]
     },
     "18": {
-      "parafrase": "Faraó lhes respondeu, zombando: 'Trabalho escravo é o que vocês querem! Por isso estão dizendo: 'Vamos sair e oferecer sacrifícios ao Senhor'. Vão trabalhar! A palha não será dada a vocês, mas a cota de tijolos deve ser cumprida na íntegra!'",
+      "parafrase": "Com certeza você vai se esgotar, assim como toda essa população que o acompanha, pois essa responsabilidade excede suas forças e você não consegue sustentá-la sozinho.",
       "referencias": [
-        "Isaías 58:3",
-        "Tiago 2:15-16"
+        "Números 11:14",
+        "Deuteronômio 1:12",
+        "Atos 6:2-4"
       ],
-      "comentario": "Faraó expõe o cerne de sua visão: para ele, a religiosidade do povo é apenas uma desculpa conveniente para a preguiça. Ele redefine o problema como uma falta de vontade de trabalhar, não uma falta de material. O 'sacrifício' é visto como lazer.",
+      "comentario": "A centralização excessiva prejudica duas partes ao mesmo tempo: esgota o líder e faz o povo esperar indefinidamente por justiça.",
       "temas": [
-        "Zombaria real",
-        "Religião como desculpa",
-        "Trabalho forçado"
+        "Limites humanos",
+        "Esgotamento",
+        "Responsabilidade compartilhada"
       ],
       "personagens": [
-        "Faraó"
+        "Jetro",
+        "Moisés",
+        "Israelitas"
       ]
     },
     "19": {
-      "parafrase": "Os supervisores egípcios viram que a situação era grave, pois os israelitas estavam em desespero ao saberem que não poderiam falhar na produção de tijolos sem sofrerem castigo.",
+      "parafrase": "Portanto, escute o meu conselho e que Deus o acompanhe: permaneça como representante da nação diante de Deus, apresentando a Ele as questões do povo,",
       "referencias": [
-        "Provérbios 12:10",
-        "Gênesis 42:36"
+        "Êxodo 4:16",
+        "Deuteronômio 5:5",
+        "Atos 6:4"
       ],
-      "comentario": "Os supervisores egípcios percebem o desespero ('mal') da situação. Eles são testemunhas da opressão e das duras consequências impostas pela ordem faraônica, mesmo que não se importem com a causa, apenas com a produtividade.",
+      "comentario": "Jetro não sugere que Moisés abandone sua vocação principal, mas que a proteja, concentrando-se na intercessão e na representação espiritual do povo perante o Senhor.",
       "temas": [
-        "Desespero",
-        "Consequências imediatas",
-        "Vigilância do trabalho"
+        "Prioridades",
+        "Intercessão",
+        "Vocação"
       ],
       "personagens": [
-        "Supervisores egípcios",
+        "Jetro",
+        "Moisés",
         "Israelitas"
       ]
     },
     "20": {
-      "parafrase": "Quando os capatazes israelitas estavam saindo de perto de Faraó, eles encontraram Moisés e Arão parados lá, e eles os confrontaram diretamente, dizendo: 'Que o Senhor olhe para vocês e os julgue! Vocês nos colocaram em uma situação terrível diante do Faraó e de seus servos, entregando-nos uma espada para nos matar, e o Senhor não os ouviu quando clamamos por ajuda!'",
+      "parafrase": "instrua-os nos decretos e nas leis divinas, mostrando-lhes claramente a conduta que devem seguir e os deveres que precisam cumprir.",
       "referencias": [
-        "Lamentações 2:20",
-        "Números 11:11"
+        "Deuteronômio 4:1",
+        "Deuteronômio 6:1-2",
+        "Neemias 9:13-14"
       ],
-      "comentario": "O povo volta sua ira e desespero contra Moisés e Arão. A expressão 'que o Senhor olhe para vocês e os julgue' é um lamento profundo, uma acusação de que a intervenção divina resultou em 'cheiro de morte' em vez de libertação imediata.",
+      "comentario": "O ensino preventivo da lei reduz conflitos futuros ao formar a consciência moral do povo quanto ao caminho agradável a Deus.",
       "temas": [
-        "Confronto com líderes",
-        "Desespero e acusação",
-        "Julgamento"
+        "Ensino",
+        "Ética",
+        "Formação espiritual"
       ],
       "personagens": [
-        "Capatazes israelitas",
+        "Jetro",
         "Moisés",
-        "Arão",
-        "Senhor"
+        "Israelitas"
       ]
     },
     "21": {
-      "parafrase": "Moisés, ao ouvir isso, voltou-se para o Senhor, profundamente perturbado, e perguntou: 'Senhor, por que o Senhor fez tanto mal a este povo? Por que o Senhor me enviou?'.",
+      "parafrase": "Além disso, selecione no meio da comunidade homens competentes, que temam a Deus, sejam íntegros e rejeitem o ganho desonesto; nomeie-os como líderes de grupos de mil, de cem, de cinquenta e de dez pessoas.",
       "referencias": [
-        "Jonas 4:3",
-        "Jeremias 20:14"
+        "Deuteronômio 1:13-15",
+        "Deuteronômio 16:18-19",
+        "Atos 6:3",
+        "1 Timóteo 3:2-8"
       ],
-      "comentario": "Moisés replica a queixa do povo, mas diretamente a Deus. Ele questiona a eficácia e a justiça de sua própria missão diante do sofrimento intensificado. É um momento de profunda crise de fé e liderança para Moisés.",
+      "comentario": "Os quatro critérios estabelecidos por Jetro — capacidade, temor a Deus, veracidade e aversão à corrupção — formam o padrão bíblico permanente para qualquer liderança justa.",
       "temas": [
-        "Crise de Moisés",
-        "Questionamento de Deus",
-        "Sofrimento intensificado"
+        "Qualificações de liderança",
+        "Integridade",
+        "Delegação"
       ],
       "personagens": [
+        "Jetro",
         "Moisés",
-        "Senhor"
+        "Juízes de Israel"
       ]
     },
     "22": {
-      "parafrase": "Moisés então se queixou ao Senhor, dizendo: 'Desde que eu fui falar com o Faraó em seu nome, ele só fez mal a este povo. E, de fato, o Senhor não livrou seu povo de maneira alguma até agora!'",
+      "parafrase": "Eles atenderão às causas do povo continuamente: os assuntos complexos serão encaminhados a você, mas as questões simples serão resolvidas por eles mesmos; assim seu fardo ficará mais leve e eles dividirão o peso com você.",
       "referencias": [
-        "Êxodo 5:23",
-        "Mateus 27:44"
+        "Números 11:17",
+        "Deuteronômio 1:17",
+        "Gálatas 6:2"
       ],
-      "comentario": "A reclamação de Moisés se torna mais específica: o mal foi introduzido *depois* de sua intervenção. Ele sente que o ato de trazer a palavra de Deus resultou em repressão, e não em alívio, questionando se Deus cumpriu Sua promessa de libertar ('livrar').",
+      "comentario": "O princípio da subsidiariedade jurídica garante agilidade nas causas cotidianas e preserva a instância superior para casos de maior gravidade ou precedente.",
       "temas": [
-        "Aparência de fracasso",
-        "Cumprimento da promessa",
-        "Confronto com a autoridade"
+        "Delegação",
+        "Eficiência",
+        "Cooperação"
       ],
       "personagens": [
+        "Jetro",
         "Moisés",
-        "Faraó",
-        "Senhor"
+        "Juízes de Israel"
       ]
     },
     "23": {
-      "parafrase": "O Senhor, então, respondeu a Moisés: 'Agora você verá o que farei ao Faraó. Devido ao meu poder, ele será forçado a deixá-los ir. E mais, por causa do meu poder, ele não apenas os deixará sair, mas os expulsará de sua terra completamente!'",
+      "parafrase": "Se você adotar esse modelo, e se Deus assim o aprovar, conseguirá resistir à carga de trabalho e toda a comunidade poderá retornar em tranquilidade para suas tendas.",
       "referencias": [
-        "Êxodo 6:1",
-        "Isaías 26:12"
+        "Provérbios 16:3",
+        "Tiago 4:15",
+        "1 Coríntios 14:33"
       ],
-      "comentario": "Deus reafirma a vitória vindoura, contrastando a percepção humana de fracasso. A promessa é ampliada: não será apenas uma permissão para sair, mas uma expulsão forçada pelo poder de Deus.",
+      "comentario": "Jetro submete humildemente sua proposta à aprovação divina, lembrando que a boa organização resulta tanto na preservação do líder quanto na paz social do povo.",
       "temas": [
-        "Promessa de intervenção",
-        "Poder de Deus",
-        "Expulsão forçada"
+        "Vontade de Deus",
+        "Paz",
+        "Sustentabilidade"
       ],
       "personagens": [
-        "Senhor",
+        "Jetro",
         "Moisés",
-        "Faraó"
+        "Israelitas"
       ]
     },
     "24": {
-      "parafrase": "E Deus continuou, falando com Moisés: 'Eu sou o Senhor. Eu me revelei a Abraão, a Isaque e a Jacó como El-Shaddai, o Deus Todo-Poderoso. Embora eu não tenha revelado meu nome sagrado, YHWH, a eles de forma clara, eu agora o farei a você!'",
+      "parafrase": "Moisés acolheu a orientação de seu sogro e colocou em prática todas as recomendações recebidas.",
       "referencias": [
-        "Êxodo 3:14-15",
-        "Gênesis 17:1"
+        "Provérbios 12:15",
+        "Provérbios 19:20"
       ],
-      "comentario": "Deus se apresenta com dois títulos: 'Eu Sou o Senhor' (YHWH, o Ser Eterno) e 'El-Shaddai' (Deus Todo-Poderoso, a quem os patriarcas conheciam). Este é o momento da revelação completa do Nome, garantindo a Moisés a base da sua autoridade: Aquele que É, envia.",
+      "comentario": "A disposição de Moisés em ouvir e aplicar um conselho externo comprova sua maturidade espiritual e ausência de orgulho na condução de Israel.",
       "temas": [
-        "Revelação do Nome (YHWH)",
-        "Aliança com os Patriarcas",
-        "Onipotência divina"
+        "Humildade",
+        "Sabedoria",
+        "Obediência"
       ],
       "personagens": [
-        "Deus",
         "Moisés",
-        "Abraão",
-        "Isaque",
-        "Jacó"
+        "Jetro"
       ]
     },
     "25": {
-      "parafrase": "Eu também estabeleci minha Aliança com eles, prometendo dar-lhes a terra de Canaã. Agora, eu me lembro da minha aliança e estou agindo para cumpri-la para o bem do meu povo oprimido no Egito!'",
+      "parafrase": "Ele escolheu homens qualificados dentre todo o Israel e os estabeleceu como autoridades sobre a nação: chefes de mil, chefes de cem, chefes de cinquenta e chefes de dez.",
       "referencias": [
-        "Gênesis 15:18",
-        "Salmos 105:8-9"
+        "Deuteronômio 1:15",
+        "Números 11:16"
       ],
-      "comentario": "A ação divina é motivada pelo cumprimento da Aliança (*Brit*). Deus não está agindo de forma arbitrária, mas respondendo à sua própria promessa feita aos ancestrais. O sofrimento de Israel é o gatilho que aciona a fidelidade de Deus à sua palavra.",
+      "comentario": "A implementação imediata da estrutura hierárquica prepara a nação recém-saída da escravidão para funcionar como sociedade organizada sob a lei de Deus.",
       "temas": [
-        "Fidelidade à Aliança",
-        "Memória de Deus",
-        "Justiça redentora"
+        "Organização social",
+        "Liderança",
+        "Governança"
       ],
       "personagens": [
-        "Deus"
+        "Moisés",
+        "Juízes de Israel",
+        "Israelitas"
       ]
     },
     "26": {
-      "parafrase": "Então Moisés instruiu o povo sobre a preparação para o grande dia. Ele ordenou que os homens fossem até as partes mais altas da montanha, onde Deus se manifestaria em glória, e estabeleceu limites muito claros e firmes. Era proibido a qualquer um sequer tocar na base da montanha, onde o fogo consumia e a escuridão envolvia a presença divina.  Qualquer pessoa, homem ou mulher, que ousasse transpor essa fronteira sagrada, mesmo por um instante, morreria instantaneamente. Era um aviso severo, para que a santidade de Deus fosse respeitada acima de todo desejo humano de proximidade imprudente. ⚡️",
+      "parafrase": "Esses juízes passaram a atender o povo de forma permanente: encaminhavam a Moisés os casos mais difíceis, enquanto eles próprios decidiam todas as demandas menores.",
       "referencias": [
-        "Levítico 15:12",
-        "Números 1:48",
-        "Isaías 6:5"
+        "Deuteronômio 1:17",
+        "2 Crônicas 19:5-10"
       ],
-      "comentario": "O versículo 26 estabelece a demarcação física da santidade. O hebraico para 'limite' ou 'fronteira' aqui é uma demarcação clara que não pode ser violada (Hebraico: 'gebul'). Esta ação de Moisés serve como um prenúncio do Antigo Pacto: a santidade de Deus é tão absoluta que a aproximação descuidada é fatal. Isso ecoa o princípio de que o pecado separa o homem da presença divina (Isaías 59:2). A proibição se aplica a todos ('homem ou mulher'), enfatizando a universalidade da necessidade de reverência perante o Santo.",
+      "comentario": "O sistema entra em operação com clareza de competências, combinando acesso contínuo à justiça com unidade de direção sob Moisés.",
       "temas": [
-        "Santidade de Deus",
-        "Obediência à Lei",
-        "Limites Sagrados"
+        "Justiça",
+        "Ordem",
+        "Delegação"
       ],
       "personagens": [
+        "Juízes de Israel",
         "Moisés",
         "Israelitas"
       ]
     },
     "27": {
-      "parafrase": "Depois que as instruções foram dadas, um sacerdote ou um dos anciãos do povo tinha que subir a montanha. Essa pessoa deveria ir apenas até o ponto onde era seguro estar, para poder testemunhar o esplendor da glória do Senhor, mas sem se aproximar demais do centro da manifestação. A promessa era que, ao verem a majestade de Deus, eles não morreriam. Essa subida controlada era uma permissão especial, um privilégio concedido para que pudessem relatar ao povo a intensidade e o poder da teofania, confirmando a seriedade dos avisos dados anteriormente. ⛰️✨",
+      "parafrase": "Depois disso, Moisés despediu-se de seu sogro, e Jetro retornou para a sua própria terra.",
       "referencias": [
-        "Êxodo 19:21",
-        "Números 4:15",
-        "Deuteronômio 4:3"
+        "Números 10:29-30",
+        "Juízes 1:16"
       ],
-      "comentario": "Este versículo contrasta drasticamente com o anterior. Enquanto a maioria é proibida de tocar a montanha sob pena de morte, uma comissão específica (sacerdotes ou anciãos, representando a liderança) é autorizada a ascender parcialmente. O termo para 'subir' é 'alah'. O objetivo é testemunhar a glória ('kabod') de Deus, mas de uma distância segura. Isso prefigura o sacerdócio, que atuava como mediador entre o povo impuro e o Deus santo, permitindo uma interação mediada onde o contato direto era perigoso (como visto na morte de Nadabe e Abiú mais tarde).",
+      "comentario": "Jetro regressa a Midiã deixando um legado duradouro na estrutura administrativa de Israel, encerrando o episódio que prepara o cenário para a chegada solene ao monte Sinai no capítulo seguinte.",
       "temas": [
-        "Mediação",
-        "Glória Divina",
-        "Diferença entre o Sagrado e o Profano"
+        "Despedida",
+        "Legado",
+        "Transição"
       ],
       "personagens": [
-        "Sacerdotes",
-        "Anciãos"
+        "Moisés",
+        "Jetro"
       ]
     }
   }

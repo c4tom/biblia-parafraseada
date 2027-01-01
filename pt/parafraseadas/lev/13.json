@@ -1,956 +1,845 @@
 {
   "livro": "Levítico",
   "capitulo": 13,
-  "contexto_historico": "O Livro de Levítico, situado no coração do Pentateuco, serve como um manual de santidade para a recém-formada nação de Israel, recém-saída do Egito e estabelecida no Sinai. Este livro detalha os rituais, leis e estatutos necessários para que um povo imperfeito pudesse habitar na presença de um Deus santo. O Capítulo 13, especificamente, surge após as leis sobre sacrifícios (caps. 1-7) e a ordenação dos sacerdotes (caps. 8-10), focando agora na pureza física e social, essencial para manter a santidade do acampamento. As leis aqui tratadas visam proteger a comunidade de doenças contagiosas, especialmente a lepra (ou sinais de doenças de pele), que eram vistas não apenas como problemas médicos, mas também como manifestações de impureza espiritual ou ritual. 📜🩺",
-  "bloco_tematico": "A Lei da Segregação: Mantendo a Pureza Ritual e Comunitária 🛡️🍎",
+  "contexto_historico": "Manual diagnóstico entregue a Moisés e Arão no deserto do Sinai para orientar os sacerdotes na identificação de doenças dermatológicas graves (chamadas coletivamente de tsaraat, traduzido tradicionalmente como lepra) e de fungos ou bolores em tecidos e couros, preservando a pureza ritual do acampamento.",
+  "bloco_tematico": "Leis de pureza ritual: diagnóstico de doenças de pele e mofo em vestes",
   "versiculos": {
     "1": {
-      "parafrase": "Então, o Senhor chamou Moisés, e falou-lhe diretamente da Tenda do Encontro, dizendo: 'Comunique estas instruções ao povo de Israel. Quando alguém notar que sua pele soltou alguma secreção ou chaga, ou que ficou com uma mancha brilhante, e essa área se transformar em um foco de lepra, ele deve ser trazido imediatamente à presença do sacerdote, que é Aarão ou um de seus filhos. Eles são os responsáveis por examinar a pele para determinar se é verdadeiramente a doença da lepra, um sinal de impureza sagrada. 😮‍💨",
+      "parafrase": "O SENHOR dirigiu-se a Moisés e a Arão, dizendo:",
       "referencias": [
-        "Deuteronômio 24:8",
-        "Números 12:10"
+        "Levítico 11:1",
+        "Levítico 15:1"
       ],
-      "comentario": "O versículo estabelece o procedimento inicial para a detecção da 'tsara'ath' (muitas vezes traduzida como lepra, mas que abrange várias afecções cutâneas). A primeira ação é a apresentação ao sacerdote, pois a pureza ritual era uma questão legal e médica sob a alçada sacerdotal, não apenas uma preocupação de saúde pública.",
+      "comentario": "Arão é incluído diretamente nesta revelação porque caberia a ele e aos seus descendentes sacerdotes a responsabilidade prática de examinar lesões e emitir pareceres oficiais de pureza ou impureza.",
       "temas": [
-        "Pureza Ritual",
-        "Diagnóstico",
-        "Autoridade Sacerdotal"
+        "Revelação divina",
+        "Autoridade sacerdotal"
       ],
       "personagens": [
-        "Senhor",
+        "SENHOR",
         "Moisés",
-        "Sacerdote"
+        "Arão"
       ]
     },
     "2": {
-      "parafrase": "O sacerdote deverá examinar cuidadosamente a lesão na pele. Se vir que o pelo da área afetada ficou branco ou amarelado, e a mancha parece mais funda do que a pele circundante, indicando uma invasão profunda, ele deve declarar a pessoa ritualmente impura. Esta é a decisão final sobre a contaminação. 🧐",
+      "parafrase": "Quando alguém apresentar na pele algum inchaço, erupção ou mancha brilhante que pareça evoluir para a praga de lepra, essa pessoa deverá ser conduzida até o sacerdote Arão ou a um dos seus filhos que exercem o sacerdócio.",
       "referencias": [
-        "Levítico 14:3",
-        "Lamentações 4:1"
+        "Deuteronômio 24:8",
+        "Mateus 8:4",
+        "Lucas 17:14"
       ],
-      "comentario": "A brancura do cabelo e a profundidade da lesão ('mais funda que a pele') são sinais cruciais de 'tsara'ath' estabelecida. O sacerdote age como juiz divino, cuja declaração tem força de lei imediata sobre o status ritual da pessoa.",
+      "comentario": "O termo hebraico tsaraat abrangia diversas afecções cutâneas sérias, não apenas a hanseníase moderna. O sacerdote atuava como inspetor ritual, garantindo que ninguém fosse excluído sem critério objetivo.",
       "temas": [
-        "Sinais de Impureza",
-        "Julgamento",
-        "Observação Detalhada"
+        "Pureza ritual",
+        "Ministério sacerdotal",
+        "Saúde comunitária"
       ],
       "personagens": [
-        "Sacerdote"
+        "Arão",
+        "Filhos de Arão"
       ]
     },
     "3": {
-      "parafrase": "No caso de o sacerdote observar uma mancha na pele que não parece funda e não tem o pelo embranquecido, ele isolará a pessoa sob observação rigorosa por um período de sete dias. Esta é uma quarentena preventiva. ⏳",
+      "parafrase": "O sacerdote inspecionará a lesão na pele; se os pelos na área afetada tiverem ficado brancos e a ferida parecer mais funda do que a superfície da pele, trata-se de praga de lepra. Depois de examiná-lo, o sacerdote o declarará ritualmente impuro.",
       "referencias": [
-        "Números 12:14",
-        "2 Reis 7:3"
+        "Levítico 13:20",
+        "Números 12:10"
       ],
-      "comentario": "O isolamento de sete dias permite observar a progressão ou regressão da enfermidade. O contraste entre a lesão superficial e a lesão profunda (v. 2) define a necessidade de espera.",
+      "comentario": "Dois sinais clínicos claros determinavam o diagnóstico imediato: a despigmentação dos pelos sobre a mancha e a aparência de depressão abaixo do nível normal da derme.",
       "temas": [
-        "Isolamento",
-        "Observação",
-        "Quarentena"
+        "Diagnóstico sacerdotal",
+        "Impureza ritual"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "4": {
-      "parafrase": "Ao final desses sete dias de confinamento, o sacerdote fará uma nova inspeção. Se a mancha não tiver se espalhado pela pele da pessoa, ela será declarada limpa da aflição e, se for o caso, deverá lavar suas vestes e se purificar, voltando à comunhão. ✨",
+      "parafrase": "Por outro lado, se a mancha brilhante na pele for branca, mas não aparentar estar mais funda do que a pele e os pelos não tiverem embranquecido, o sacerdote isolará a pessoa suspeita durante sete dias.",
       "referencias": [
-        "Levítico 14:4-7",
-        "Salmos 32:5"
+        "Números 12:14-15"
       ],
-      "comentario": "A recuperação ou a ausência de progressão após o período de teste resulta na declaração de pureza. O lavar das vestes simboliza a necessidade de purificação externa após a recuperação interna.",
+      "comentario": "Quando os sintomas eram inconclusivos, a lei evitava decisões precipitadas e determinava uma quarentena de observação de uma semana para acompanhar a evolução do quadro.",
       "temas": [
-        "Purificação",
-        "Retorno à Comunidade",
-        "Ciclo de Sete Dias"
+        "Quarentena",
+        "Prudência",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "5": {
-      "parafrase": "Contudo, se, durante o segundo exame, o sacerdote constatar que a mancha, embora não tenha feito o pelo ficar branco, se alargou visivelmente na pele, então a pessoa deve ser declarada impura sem mais delongas. 💔",
+      "parafrase": "No sétimo dia, o sacerdote fará uma nova avaliação; se constatar que a lesão estacionou e não avançou pela pele, ordenará que a pessoa permaneça isolada por mais sete dias.",
       "referencias": [
-        "Mateus 8:2",
-        "Lucas 17:12"
+        "Levítico 13:4",
+        "Levítico 13:33"
       ],
-      "comentario": "A disseminação da lesão, mesmo sem a mudança na cor do pelo, é um sinal de avanço da doença, levando à declaração imediata de impureza. A progressão visual é o fator decisivo aqui.",
+      "comentario": "A estabilidade da mancha após a primeira semana ainda não garantia cura definitiva, exigindo um segundo período de sete dias para confirmar a regressão da anomalia.",
       "temas": [
-        "Progressão da Doença",
-        "Declaração de Impureza",
-        "Sinais Visíveis"
+        "Quarentena",
+        "Discernimento"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "6": {
-      "parafrase": "Se o sacerdote a tiver examinado novamente após a progressão e perceber que a mancha realmente empalideceu, e não se alastrou mais, a pessoa será considerada pura, devendo então lavar suas roupas e, assim, retornar ao convívio normal. 🕊️",
+      "parafrase": "Passados esses outros sete dias, o sacerdote a examinará novamente; se a mancha tiver perdido o brilho e não tiver se espalhado pela pele, ele a declarará pura. Trata-se apenas de uma erupção comum; o indivíduo lavará suas roupas e estará limpo.",
       "referencias": [
-        "2 Reis 5:14",
-        "Salmos 103:3"
+        "Levítico 11:25",
+        "Levítico 13:34"
       ],
-      "comentario": "Este versículo trata de um cenário onde a condição inicial de impureza é revertida ou estabilizada após o segundo período de observação. A cor 'empalideceu' (Hebraico: 'hizah') sugere uma melhora no aspecto da lesão.",
+      "comentario": "Com o esmaecimento da lesão e a ausência de propagação, o diagnóstico descartava a doença grave. A lavagem das vestes simbolizava o encerramento do período de suspeita e o retorno à vida normal.",
       "temas": [
-        "Melhora Clínica",
-        "Reabilitação Ritual",
-        "Paciência"
+        "Purificação",
+        "Restauração"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "7": {
-      "parafrase": "Porém, se a doença persistir e continuar a se espalhar pela pele após o segundo exame, não há dúvida: a pessoa está definitivamente marcada pela impureza da lepra e deve permanecer separada. 🚫",
+      "parafrase": "Entretanto, se a erupção se alastrar bastante pela pele depois de a pessoa já ter sido examinada e declarada pura pelo sacerdote, ela precisará apresentar-se a ele mais uma vez.",
       "referencias": [
-        "1 Coríntios 5:13",
-        "Hebreus 12:15"
+        "Levítico 13:35"
       ],
-      "comentario": "Esta é a etapa final da determinação de impureza crónica ou persistente. Uma vez declarada, a separação era necessária para manter a santidade do acampamento israelita.",
+      "comentario": "A responsabilidade pela pureza do acampamento era contínua; uma melhora aparente seguida de agravamento exigia pronta reavaliação sacerdotal.",
       "temas": [
-        "Contaminação Crônica",
-        "Separação",
-        "Santidade do Acampamento"
+        "Responsabilidade",
+        "Vigilância"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "8": {
-      "parafrase": "Caso a 'tsara'ath' contamine toda a pele, desde a cabeça até os pés, ou em qualquer parte que o olho do sacerdote consiga alcançar e ver que toda a superfície está coberta, então o sacerdote deve reconhecer que a enfermidade transformou a pessoa inteira. 🛑",
+      "parafrase": "O sacerdote a inspecionará e, confirmando que a erupção realmente se espalhou pela pele, declarará a pessoa impura, pois é lepra.",
       "referencias": [
-        "2 Reis 5:10",
-        "Jó 2:7"
+        "Levítico 13:22",
+        "Levítico 13:27"
       ],
-      "comentario": "A cobertura total da pele pela lesão é um sinal inequívoco de que o corpo foi inteiramente afetado, levando à declaração imediata e final de impureza, independentemente dos estágios anteriores de observação.",
+      "comentario": "A progressão ativa da lesão pela superfície cutânea era critério decisivo para confirmar a impureza ritual.",
       "temas": [
-        "Afetação Total",
-        "Incurabilidade (no contexto ritual)",
-        "Visão Sacerdotal"
+        "Diagnóstico sacerdotal",
+        "Impureza ritual"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "9": {
-      "parafrase": "Quando for confirmado que a pessoa está completamente marcada pela lepra, ela deve ser levada para fora das fronteiras do acampamento e morar em local isolado. Ela será considerada impura de forma permanente. 🏕️",
+      "parafrase": "Sempre que surgir em alguém uma praga de lepra, essa pessoa deverá ser levada à presença do sacerdote.",
       "referencias": [
-        "Números 5:3",
-        "Hebreus 13:11-13"
+        "Levítico 13:2",
+        "Deuteronômio 24:8"
       ],
-      "comentario": "A expulsão do acampamento era a consequência social e religiosa da impureza total. Isso garantia a separação física do sagrado (o acampamento) e do profano/contaminado.",
+      "comentario": "Inicia-se aqui o exame de casos crônicos ou antigos da doença, reforçando o princípio de que apenas o sacerdote tinha autoridade para julgar o caso.",
       "temas": [
-        "Exclusão Social",
-        "Afastamento",
-        "Regras de Quarentena Extrema"
+        "Autoridade sacerdotal",
+        "Obediência"
       ],
       "personagens": [
-        "Pessoa Leprosa",
         "Sacerdote"
       ]
     },
     "10": {
-      "parafrase": "Se uma mancha branca surgir na pele e o pelo dessa mancha ficar branco, mas a lesão não for mais profunda que a pele, a pessoa precisa ser apresentada ao sacerdote para avaliação da impureza. 😟",
+      "parafrase": "O sacerdote a examinará: se notar um inchaço esbranquiçado na pele que deixou os pelos brancos, havendo também carne viva exposta nesse inchaço,",
       "referencias": [
-        "Levítico 14:54",
-        "Êxodo 4:6"
+        "Levítico 13:3",
+        "Levítico 13:14"
       ],
-      "comentario": "Este versículo e os seguintes tratam de uma condição específica: a lesão é visível, o pelo está branco, mas a profundidade não é a de um caso grave estabelecido (como no v. 2).",
+      "comentario": "A presença de tecido ulcerado ou carne viva associada ao inchaço branco indicava uma afecção ativa e profundamente estabelecida.",
       "temas": [
-        "Sinais de Alerta",
-        "Aparência da Lesão",
-        "Avaliação Inicial"
+        "Diagnóstico sacerdotal",
+        "Pureza ritual"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "11": {
-      "parafrase": "O sacerdote deve inspecioná-la e, se notar que a mancha é superficial, sem sinais de profundidade, e a cor não for um branco profundo, ele deve separá-la por sete dias. 🧐",
+      "parafrase": "trata-se de lepra crônica instalada na pele. Por isso, o sacerdote o declarará impuro de imediato, sem colocá-lo em quarentena, pois a impureza já está comprovada.",
       "referencias": [
-        "Levítico 14:35-37",
-        "Gênesis 17:14"
+        "Levítico 13:3",
+        "Levítico 13:44"
       ],
-      "comentario": "Novamente, o período de sete dias é estabelecido para observar se a lesão superficial progride para uma condição mais séria ou se regride.",
+      "comentario": "Quando os sinais clínicos eram inequívocos, o isolamento temporário de observação tornava-se desnecessário, passando-se diretamente à declaração formal de impureza.",
       "temas": [
-        "Observação Ritual",
-        "Superficialidade",
-        "Teste de Tempo"
+        "Impureza ritual",
+        "Discernimento"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "12": {
-      "parafrase": "Se, após a semana de isolamento, a mancha não se espalhou pela pele, o sacerdote a declarará pura, pois ela não se tornou uma chaga contagiosa. Ela precisará lavar suas vestes e estará apta a retornar à vida normal. ✅",
+      "parafrase": "Mas, se a doença se alastrar completamente pela pele e cobrir o corpo inteiro do enfermo, da cabeça aos pés, em tudo o que o sacerdote consegue observar,",
       "referencias": [
-        "Romanos 8:2",
-        "Salmos 51:7"
+        "Êxodo 4:6",
+        "2 Reis 5:27"
       ],
-      "comentario": "A ausência de progressão durante o isolamento garante a declaração de pureza, mesmo com a marca inicial de pelo branco, indicando que a condição era benigna ou transitória.",
+      "comentario": "O texto descreve um quadro em que a descamação ou despigmentação atingiu toda a extensão visível do corpo sem feridas abertas.",
       "temas": [
-        "Restabelecimento",
-        "Ausência de Contágio",
-        "Limpeza das Vestes"
+        "Diagnóstico sacerdotal",
+        "Pureza ritual"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "13": {
-      "parafrase": "Mas, se a mancha tiver crescido e se espalhado visivelmente pela pele, mesmo que o pelo não tenha ficado branco, o sacerdote deve declará-la impura imediatamente. É a evidência de que a aflição se manifestou plenamente. 🚨",
+      "parafrase": "o sacerdote fará a inspeção; constatando que a afecção tomou toda a superfície do corpo, declarará pura a pessoa atingida. Como toda a pele ficou branca, ela está limpa.",
       "referencias": [
-        "Tiago 1:15",
-        "Jó 19:20"
+        "Levítico 13:17"
       ],
-      "comentario": "Aqui, a propagação ('se espalhar') é o critério decisivo para impureza, superando a cor do pelo. A doença se tornou ativa e visível em sua expansão.",
+      "comentario": "A uniformidade branca sem carne viva indicava que a fase ativa e corrosiva havia cessado (como ocorre em certas condições descamativas ou despigmentação total), razão pela qual o indivíduo era declarado ritualmente puro.",
       "temas": [
-        "Expansão da Lesão",
-        "Impureza Ativa",
-        "Critérios de Julgamento"
+        "Pureza ritual",
+        "Restauração"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "14": {
-      "parafrase": "Em qualquer caso onde uma ferida aberta e pulsante (uma chaga viva) apareça na pele, sinalizando carne exposta, a pessoa deve ser imediatamente considerada impura. 🩸",
+      "parafrase": "Contudo, no momento em que voltar a surgir carne viva em seu corpo, essa pessoa se tornará impura.",
       "referencias": [
-        "Isaías 1:6",
-        "Apocalipse 16:2"
+        "Levítico 13:10"
       ],
-      "comentario": "A ocorrência de carne viva ou 'carne que se move' (Hebraico: 'basar chaiah') era um sinal irrefutável de doença grave e impureza, pois indicava uma condição ativa e aberta, sem necessidade de observação prolongada.",
+      "comentario": "O reaparecimento de ferida aberta revertia o estado de pureza, sinalizando que o processo patológico continuava ativo.",
       "temas": [
-        "Carne Viva",
-        "Impuridade Imediata",
-        "Condição Aberta"
+        "Impureza ritual",
+        "Vigilância"
       ],
-      "personagens": [
-        "Sacerdote"
-      ]
+      "personagens": []
     },
     "15": {
-      "parafrase": "Quando o sacerdote vir essa carne aberta, ele a julgará impura, e não precisa esperar sete dias. Ele anunciará a impureza, e a pessoa será separada do convívio sagrado. 😠",
+      "parafrase": "Ao constatar a presença de carne viva, o sacerdote a declarará impura; a carne viva caracteriza impureza, pois é lepra.",
       "referencias": [
-        "Levítico 10:10",
-        "Ezequiel 44:23"
+        "Levítico 13:10-11"
       ],
-      "comentario": "A regra do isolamento de sete dias é suspensa quando há carne viva, pois a evidência de contaminação é imediata e inquestionável.",
+      "comentario": "A declaração oficial acompanha a evidência física: a ulceração ativa era tratada como marca inequívoca de contaminação cerimonial.",
       "temas": [
-        "Julgamento Rápido",
-        "Separação Imediata",
-        "Evidência Clínica"
+        "Diagnóstico sacerdotal",
+        "Impureza ritual"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "16": {
-      "parafrase": "Se, por acaso, essa carne viva se transformar e a área afetada se tornar branca novamente, a pessoa deve retornar ao sacerdote para uma nova análise de sua condição. 🧐",
+      "parafrase": "Se, porém, a carne viva regredir e tornar a ficar branca, a pessoa retornará ao sacerdote,",
       "referencias": [
-        "Salmos 30:5",
-        "2 Coríntios 4:16"
+        "Levítico 13:13"
       ],
-      "comentario": "A reversão da carne viva para uma mancha branca indica uma cura parcial ou uma mudança na natureza da lesão, exigindo uma nova avaliação dos critérios de pureza/impureza.",
+      "comentario": "A lei mantinha sempre aberta a possibilidade de reavaliação caso o quadro clínico evoluísse favoravelmente.",
       "temas": [
-        "Transformação da Lesão",
-        "Nova Avaliação",
-        "Reexame"
+        "Restauração",
+        "Obediência"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "17": {
-      "parafrase": "Se o sacerdote, ao examinar essa área branqueada, constatar que a lesão desapareceu completamente, ele declarará a pessoa pura, pois ela foi restaurada. A pessoa deve lavar suas roupas e estará apta. 🙌",
+      "parafrase": "que a examinará novamente. Verificando que a lesão voltou a ficar branca, o sacerdote declarará pura a pessoa antes afetada; ela estará limpa.",
       "referencias": [
-        "2 Reis 4:34",
-        "Lucas 7:22"
+        "Levítico 13:13",
+        "Mateus 8:4"
       ],
-      "comentario": "O ciclo se completa com a declaração de pureza após a cura total, refletindo a restauração completa da pessoa ao seu estado ritualmente aceitável.",
+      "comentario": "A cicatrização da carne viva devolvia ao israelita a condição de pureza ritual perante a comunidade.",
       "temas": [
-        "Cura Completa",
-        "Restauração",
-        "Ato de Purificação"
+        "Pureza ritual",
+        "Restauração"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "18": {
-      "parafrase": "Se, por outro lado, aparecer uma ferida ou bolha de inflamação na pele que, após o tratamento inicial, se transformar em uma mancha clara, a pessoa contaminada deve ser apresentada ao sacerdote para o veredito final. 🔥",
+      "parafrase": "Quando alguém tiver na pele uma úlcera que já cicatrizou,",
       "referencias": [
-        "Gênesis 3:19",
-        "1 Pedro 1:6-7"
+        "Êxodo 9:9",
+        "2 Reis 20:7"
       ],
-      "comentario": "Este versículo trata da 'tsara'ath' que surge de uma lesão anterior (furúnculo ou inflamação), focando na transformação da mancha resultante.",
+      "comentario": "Esta nova seção trata de complicações cutâneas surgidas especificamente sobre cicatrizes de furúnculos ou úlceras anteriores.",
       "temas": [
-        "Lesão Secundária",
-        "Transformação da Chaga",
-        "Observação Pós-Inflamação"
+        "Pureza ritual",
+        "Saúde comunitária"
       ],
-      "personagens": [
-        "Sacerdote"
-      ]
+      "personagens": []
     },
     "19": {
-      "parafrase": "O sacerdote examinará atentamente. Se a mancha for clara e parecer mais funda que a pele normal, revelando uma estrutura mais profunda, ele a declarará impura, pois é um sinal de lepra manifesta. 😥",
+      "parafrase": "e no local daquela úlcera surgir um inchaço branco ou uma mancha brilhante de tom branco-avermelhado, a pessoa deverá apresentar-se ao sacerdote.",
       "referencias": [
-        "Mateus 11:5",
-        "Marcos 1:40"
+        "Levítico 13:2",
+        "Levítico 13:24"
       ],
-      "comentario": "A profundidade é novamente o sinal de alerta máximo, indicando que a doença ultrapassou a epiderme e atingiu camadas mais significativas, configurando impureza.",
+      "comentario": "A alteração de cor e relevo sobre uma ferida já fechada exigia inspeção sacerdotal para distinguir uma simples cicatriz de uma praga ativa.",
       "temas": [
-        "Profundidade da Lesão",
-        "Sinal de Contaminação Profunda",
-        "Avaliação Sacerdotal"
+        "Diagnóstico sacerdotal",
+        "Vigilância"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "20": {
-      "parafrase": "Se o sacerdote constatar que a mancha é superficial, sem o pelo branco, e ela não tiver se alargado, a pessoa deve ser isolada por mais sete dias, como um teste adicional. ⏱️",
+      "parafrase": "O sacerdote fará o exame; se a mancha aparentar estar mais profunda do que a pele e os pelos ali tiverem ficado brancos, ele o declarará impuro, pois se trata de praga de lepra que surgiu a partir da úlcera.",
       "referencias": [
-        "Levítico 14:49",
-        "Jó 33:18"
+        "Levítico 13:3",
+        "Levítico 13:25"
       ],
-      "comentario": "Mesmo com características aparentemente menos graves, a regra de isolamento de sete dias é mantida para confirmar a estabilidade ou a regressão da condição.",
+      "comentario": "Os mesmos critérios fundamentais do versículo 3 (profundidade aparente e pelos brancos) são aplicados para confirmar a infecção secundária na cicatriz.",
       "temas": [
-        "Isolamento de Confirmação",
-        "Estabilidade da Lesão",
-        "Padrões de Quarentena"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "21": {
-      "parafrase": "No entanto, se o sacerdote notar que a mancha se espalhou durante esse novo período de observação, ele deve imediatamente decretar a impureza da pessoa. Não há como escapar dessa declaração se a doença progredir. 😠",
+      "parafrase": "Mas se, ao inspecioná-la, o sacerdote não encontrar pelos brancos nem profundidade maior que a da pele, notando antes que a mancha está opaca, deixará a pessoa isolada por sete dias.",
       "referencias": [
-        "Provérbios 24:16",
-        "Tiago 2:13"
+        "Levítico 13:4",
+        "Levítico 13:26"
       ],
-      "comentario": "A progressão da mancha durante o segundo período de observação é o fator que sela o veredito de impureza.",
+      "comentario": "Na ausência dos sinais agravantes, aplica-se a quarentena preventiva de sete dias para observar se há expansão.",
       "temas": [
-        "Progressão da Impureza",
-        "Veredito Final",
-        "Irreversibilidade"
+        "Quarentena",
+        "Prudência"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "22": {
-      "parafrase": "Mas, se a mancha permanecer no mesmo lugar e não se expandir, a pessoa será considerada pura, devendo lavar suas roupas e, então, retornar à vida normal no meio do povo. 😌",
+      "parafrase": "Se a mancha avançar pela pele, o sacerdote declarará o homem impuro, pois é lepra.",
       "referencias": [
-        "Filipenses 4:5",
-        "Hebreus 10:25"
+        "Levítico 13:8",
+        "Levítico 13:27"
       ],
-      "comentario": "A estabilidade da lesão, mesmo que não desapareça totalmente, após a observação completa, permite a declaração de pureza ritual, pois não há propagação.",
+      "comentario": "O crescimento da área afetada durante a observação confirmava o caráter maligno e ritualmente impuro da lesão.",
       "temas": [
-        "Estabilidade da Lesão",
-        "Pureza Ritual Restabelecida",
-        "Convivência"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "23": {
-      "parafrase": "Caso uma mancha branca se forme no local de uma queimadura ou cicatriz deixada pelo fogo, e a lesão permanecer clara, mas sem parecer mais funda que a pele circundante, ela deve ser isolada novamente. 🔥➡️⚪",
+      "parafrase": "Se, todavia, a mancha brilhante permanecer estacionada sem se espalhar, trata-se apenas da cicatriz da úlcera; nesse caso, o sacerdote o declarará puro.",
       "referencias": [
-        "Isaías 65:17",
-        "2 Timóteo 2:19"
+        "Levítico 13:28"
       ],
-      "comentario": "Este cenário específico trata de lesões secundárias resultantes de queimaduras. Se a mancha resultante for superficial e clara, segue-se o protocolo de observação.",
+      "comentario": "Uma marca estável e delimitada era reconhecida como processo normal de cicatrização, liberando o israelita de qualquer restrição.",
       "temas": [
-        "Cicatrizes e Manchas",
-        "Queimaduras",
-        "Observação Pós-Trauma"
+        "Pureza ritual",
+        "Restauração"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "24": {
-      "parafrase": "Se o sacerdote verificar que a mancha da queimadura não se aprofundou e o pelo não ficou branco, ele a colocará sob custódia por sete dias. É o tempo necessário para avaliar a natureza dessa marca. 🧐",
+      "parafrase": "Quando houver na pele uma queimadura causada por fogo, e a carne viva dessa queimadura se transformar em uma mancha brilhante, seja branco-avermelhada ou totalmente branca,",
       "referencias": [
-        "Salmos 27:14",
-        "1 Tessalonicenses 5:17"
+        "Levítico 13:19"
       ],
-      "comentario": "O sacerdote segue o mesmo padrão de isolamento de sete dias para lesões que não apresentam sinais evidentes de impureza ('sem pelo branco' e 'não mais funda').",
+      "comentario": "O protocolo estende-se agora às lesões decorrentes de queimaduras térmicas, diferenciando cicatrizes comuns de afecções dermatológicas graves.",
       "temas": [
-        "Isolamento Padrão",
-        "Acompanhamento",
-        "Confirmação da Superficialidade"
+        "Pureza ritual",
+        "Diagnóstico sacerdotal"
       ],
-      "personagens": [
-        "Sacerdote"
-      ]
+      "personagens": []
     },
     "25": {
-      "parafrase": "E se, após a segunda inspeção, o sacerdote notar que a mancha se espalhou pela pele, então ele deve declará-la impura. A pessoa está contaminada pela 'tsara'ath' que se manifestou na cicatriz. 😭",
+      "parafrase": "o sacerdote a inspecionará. Se os pelos na mancha brilhante tiverem embranquecido e ela parecer mais funda do que a pele, é lepra que irrompeu na queimadura. O sacerdote o declarará impuro, pois é a praga de lepra.",
       "referencias": [
-        "Romanos 1:32",
-        "Judas 1:4"
+        "Levítico 13:3",
+        "Levítico 13:20"
       ],
-      "comentario": "A propagação da mancha, mesmo que originada em uma queimadura, indica que a contaminação ritual se estabeleceu, forçando a declaração de impureza e separação.",
+      "comentario": "Novamente, a combinação de pelos despigmentados e depressão cutânea define a impureza sem necessidade de aguardar quarentena.",
       "temas": [
-        "Propagação na Cicatriz",
-        "Impureza Estabelecida",
-        "Consequência da Progressão"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
         "Sacerdote"
       ]
     },
     "26": {
-      "parafrase": "Vocês não devem comer carne que tenha sido sacrificada a algum ídolo, nem devem praticar adivinhação, nem buscar presságios ou agouros malignos. É proibido se envolver com essas práticas que cheiram a impureza espiritual. Não contaminem a sua alma com estas abominações que faziam as nações vizinhas.",
+      "parafrase": "Contudo, se o sacerdote a examinar e verificar que não há pelos brancos na mancha brilhante, que ela não está mais profunda que a pele e apresenta tonalidade opaca, colocará o homem em isolamento durante sete dias.",
       "referencias": [
-        "Deuteronômio 18:10",
-        "Atos 15:29"
+        "Levítico 13:21"
       ],
-      "comentario": "Este versículo trata de proibições diretas contra a idolatria e práticas ocultistas. O hebraico para 'adivinhação' é 'nākhásh' (נָחַשׁ), que significa observar sinais ou presságios, frequentemente associado a cobras ou encantamentos. O comando é manter uma santidade absoluta, separada das práticas pagãs circundantes.",
+      "comentario": "O procedimento paralelo ao da úlcera assegura consistência e imparcialidade no exame sacerdotal.",
       "temas": [
-        "Idolatria",
-        "Práticas Ocultas",
-        "Santidade Ritual"
+        "Quarentena",
+        "Prudência"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "27": {
-      "parafrase": "Quando cortarem as laterais da cabeça, não toquem nas pontas do cabelo que crescem perto das têmporas, e não façam cortes no corpo em sinal de luto ou homenagem aos mortos. Essas marcas corporais são proibidas.",
+      "parafrase": "Ao completar o sétimo dia, o sacerdote o reexaminará; caso a mancha tenha se alastrado pela pele, ele o declarará impuro, pois se trata de praga de lepra.",
       "referencias": [
-        "Jeremias 16:6",
-        "Levítico 19:27"
+        "Levítico 13:8",
+        "Levítico 13:22"
       ],
-      "comentario": "As proibições sobre os cabelos (cortar as 'pontas' ou 'quinas') e cortes no corpo eram costumes fúnebres comuns entre os egípcios e cananeus. O termo hebraico para 'cortar' é 'tāghāḥ' (תַּגַּח), referindo-se a um ato deliberado de mutilação ritual. O povo de Deus deveria ter uma aparência distinta, marcada pela moderação e pela negação dos rituais de luto pagãos.",
+      "comentario": "A expansão após sete dias de isolamento confirma a natureza progressiva da praga.",
       "temas": [
-        "Rituais Fúnebres",
-        "Pureza Corporal",
-        "Diferenciação Cultural"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "28": {
-      "parafrase": "Vocês também não farão incisões na pele por causa dos seus mortos, nem se tatuarão. Estas são ações que pertencem aos costumes das nações que Eu estou expulsando da terra.",
+      "parafrase": "Mas, se a mancha brilhante não sair do lugar, não se espalhar pela pele e tiver perdido o brilho, trata-se apenas de um inchaço da queimadura. O sacerdote o declarará puro, porque é somente a cicatriz deixada pelo fogo.",
       "referencias": [
-        "Jeremias 47:5",
-        "Levítico 19:28"
+        "Levítico 13:23"
       ],
-      "comentario": "Esta é uma proibição clara contra tatuagens ('escrevendo algo em si') e rituais de dor pós-morte. O texto estabelece um limite rígido: a identidade de Israel deve ser definida pela aliança com YHWH, não pelas marcas de devoção a deuses ou rituais pagãos. A marca deve ser interna, não externa, no que tange à devoção.",
+      "comentario": "A ausência de avanço e o esmaecimento da cor confirmam que a pele está apenas cicatrizando normalmente.",
       "temas": [
-        "Tatuagens",
-        "Rituais de Dor",
-        "Identidade Sagrada"
+        "Pureza ritual",
+        "Restauração"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "29": {
-      "parafrase": "Não profanem a sua filha, fazendo-a se prostituir; isso profanaria toda a terra e encheria o país de imoralidade e maldade.",
+      "parafrase": "Quando um homem ou uma mulher apresentar uma lesão no couro cabeludo ou na região da barba,",
       "referencias": [
-        "Oséias 4:14",
-        "Ezequiel 23:30"
+        "Levítico 13:38"
       ],
-      "comentario": "Esta passagem foca na prostituição cultual (sacra). A 'profanação' aqui se refere à degradação da pureza da família e, por extensão, da santidade da terra que Deus lhes deu. O termo hebraico usado para 'prostituir' (zānáh - זָנָה) frequentemente carrega o duplo sentido de imoralidade sexual e infidelidade espiritual (idolatria).",
+      "comentario": "A legislação passa a abordar afecções em áreas pilosas (couro cabeludo e barba), incluindo explicitamente homens e mulheres no escopo da norma.",
       "temas": [
-        "Prostituição Cultual",
-        "Integridade Familiar",
-        "Profanação da Terra"
+        "Pureza ritual",
+        "Saúde comunitária"
       ],
-      "personagens": [
-        "O Povo de Israel",
-        "Filhas de Israel"
-      ]
+      "personagens": []
     },
     "30": {
-      "parafrase": "Guardem os meus sábados e tenham reverência pelo meu santuário. Eu sou o Senhor, o Deus de vocês.",
+      "parafrase": "o sacerdote avaliará a lesão; se ela aparentar ser mais profunda que a pele e nela houver pelos amarelados e finos, o sacerdote declarará a pessoa impura. Trata-se de tinha, isto é, lepra da cabeça ou da barba.",
       "referencias": [
-        "Êxodo 20:8",
-        "Hebreus 4:9"
+        "Levítico 13:3",
+        "Levítico 13:36"
       ],
-      "comentario": "Aqui, a lei moral e o código de santidade se unem. O sábado ('Shabbat') e o santuário ('miqdāsh' - מִקְדָּשׁ) são os pilares visíveis da relação de Israel com Deus. Honrar o Santuário é um reconhecimento de Sua presença física entre eles. A cláusula final serve como uma âncora teológica para todas as proibições anteriores.",
+      "comentario": "Em áreas de cabelo ou barba, o sinal característico não era o pelo branco, mas o surgimento de fios finos e amarelados acompanhados de depressão na pele.",
       "temas": [
-        "Guarda do Sábado",
-        "Reverência a Deus",
-        "Presença Divina"
+        "Diagnóstico sacerdotal",
+        "Impureza ritual"
       ],
       "personagens": [
-        "Deus (YHWH)"
+        "Sacerdote"
       ]
     },
     "31": {
-      "parafrase": "Não procurem médiuns que consultam os mortos, nem busquem a sabedoria dos que fazem previsões através de espíritos. Isso é algo abominável aos meus olhos e vocês devem fugir disso.",
+      "parafrase": "Porém, se ao inspecionar a lesão de tinha o sacerdote perceber que ela não parece mais funda do que a pele e que não há pelos escuros nela, deverá isolar a pessoa afetada por sete dias.",
       "referencias": [
-        "Deuteronômio 18:11",
-        "Isaías 8:19"
+        "Levítico 13:4",
+        "Levítico 13:37"
       ],
-      "comentario": "Reforça a proibição do versículo 26, focando especificamente nos necromantes. O termo para 'médium que consulta os mortos' é '’ōḇ' (אוֹב), um termo que se refere a um espírito familiar ou a um praticante de necromancia. Deus exige confiança Nele como fonte única de conhecimento profético e orientação, e não nas 'vozes dos mortos'.",
+      "comentario": "A ausência de pelos pretos saudáveis na área suspeita impedia a liberação imediata, motivando a observação semanal.",
       "temas": [
-        "Necromancia",
-        "Busca por Conhecimento",
-        "Abominação Espiritual"
+        "Quarentena",
+        "Prudência"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "32": {
-      "parafrase": "Levantem-se diante das pessoas de cabelos brancos e mostrem respeito aos anciãos. Sejam reverentes para com o seu Deus. Eu sou o Senhor!",
+      "parafrase": "No sétimo dia, o sacerdote tornará a examinar a lesão; se a tinha não tiver se alastrado, não apresentar pelos amarelados nem parecer mais funda do que a pele,",
       "referencias": [
-        "Provérbios 16:31",
-        "Levítico 19:32"
+        "Levítico 13:5"
       ],
-      "comentario": "A lei se move da pureza ritual para a pureza social. O respeito aos mais velhos ('se’bāh' - שֵׂבָה, velhice) é um reflexo do respeito a Deus. A sabedoria da velhice é valorizada como um reflexo da ordem estabelecida por Deus. A ordem social deve espelhar a ordem divina.",
+      "comentario": "A reavaliação verifica os três sinais de gravidade antes de avançar para a etapa seguinte de observação.",
       "temas": [
-        "Respeito aos Idosos",
-        "Ordem Social",
-        "Honra"
+        "Diagnóstico sacerdotal",
+        "Discernimento"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "33": {
-      "parafrase": "Quando um estrangeiro se estabelecer em sua terra e viver ao lado de vocês, não o explorem nem o maltratem de forma alguma.",
+      "parafrase": "o indivíduo deverá raspar os pelos ao redor, preservando sem raspar o local exato da tinha; em seguida, o sacerdote o manterá isolado por mais sete dias.",
       "referencias": [
-        "Êxodo 22:21",
-        "Malaquias 3:5"
+        "Levítico 13:5",
+        "Levítico 14:8"
       ],
-      "comentario": "Este é um mandamento fundamental de hospitalidade e justiça social. O estrangeiro ('gēr' - גֵּר), aquele que reside temporariamente, deve ser tratado com os mesmos direitos e dignidade que um cidadão. A regra de ouro não é apenas interna, mas se estende ao forasteiro.",
+      "comentario": "Raspar a região vizinha deixava clara a borda da lesão, facilitando ao sacerdote verificar se havia expansão na semana seguinte sem irritar a ferida central.",
       "temas": [
-        "Justiça Social",
-        "Tratamento do Estrangeiro",
-        "Hospitalidade"
+        "Quarentena",
+        "Cuidado"
       ],
       "personagens": [
-        "O Estrangeiro",
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "34": {
-      "parafrase": "Lembrem-se de que vocês mesmos foram estrangeiros na terra do Egito! Por isso, tratem o estrangeiro que vive entre vocês como se fosse um nativo, e amem-no profundamente, pois o amor que devem ter por ele é o mesmo que devem ter por vocês mesmos. Eu sou o Senhor, seu Deus.",
+      "parafrase": "Ao fim desses outros sete dias, o sacerdote inspecionará a tinha novamente; se ela não se estendeu pela pele nem parece mais profunda que a superfície cutânea, ele declarará o homem puro. Este lavará suas roupas e estará limpo.",
       "referencias": [
-        "Êxodo 12:49",
-        "Romanos 13:9"
+        "Levítico 13:6"
       ],
-      "comentario": "A base para a ética social é a memória histórica da escravidão. A experiência da opressão (ser 'gēr' no Egito) deve gerar empatia. A frase 'amá-lo-ás como a ti mesmo' é uma extensão do Grande Mandamento, aplicando-o à relação com o não-israelita residente, mostrando que a misericórdia de Deus se traduz em justiça humana.",
+      "comentario": "Após duas semanas sem agravamento, a pessoa era oficialmente declarada pura e encerrava o rito lavando suas vestes.",
       "temas": [
-        "Memória Histórica",
-        "Empatia",
-        "Amor ao Próximo"
+        "Purificação",
+        "Restauração"
       ],
       "personagens": [
-        "Deus (YHWH)",
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "35": {
-      "parafrase": "Não usem balanças falsas ou pesos enganosos para medir grãos ou líquidos. Não aceitem sistemas de medida adulterados.",
+      "parafrase": "Contudo, se depois de ter sido declarado puro a tinha voltar a se espalhar bastante pela pele,",
       "referencias": [
-        "Provérbios 11:1",
-        "Miquéias 6:11"
+        "Levítico 13:7"
       ],
-      "comentario": "A santidade se estende ao comércio. O hebraico para 'balanças falsas' é 'miznayim 'āvel' (מֹאזְנֵי אָוֶל), pesos ou medidas que representam a falsidade. A desonestidade comercial é vista como um roubo contra o próximo e uma afronta à ordem justa de Deus.",
+      "comentario": "Assim como nas erupções cutâneas do versículo 7, uma recidiva após a liberação anulava o parecer anterior.",
       "temas": [
-        "Honestidade Comercial",
-        "Pesos e Medidas",
-        "Justiça Econômica"
+        "Vigilância",
+        "Responsabilidade"
       ],
-      "personagens": [
-        "O Povo de Israel"
-      ]
+      "personagens": []
     },
     "36": {
-      "parafrase": "Usem pesos verdadeiros e justos, e medidas exatas, tanto para comprar quanto para vender. Assim, vocês terão uma vida longa e próspera na terra que o Senhor, seu Deus, está lhes dando.",
+      "parafrase": "o sacerdote fará nova inspeção; confirmando que a tinha se alastrou pela pele, nem precisará procurar por pelos amarelados, pois a pessoa está impura.",
       "referencias": [
-        "Deuteronômio 25:15",
-        "Provérbios 20:23"
+        "Levítico 13:8",
+        "Levítico 13:30"
       ],
-      "comentario": "A retidão comercial é apresentada como um caminho para a bênção territorial. O uso de pesos justos ('mishqel 'emet' - מִשְׁקַל אֱמֶת) assegura a estabilidade social e honra a fidelidade de Deus, que garante a posse da terra.",
+      "comentario": "O avanço evidente da lesão já bastava como prova conclusiva de impureza, dispensando a busca por outros sintomas secundários.",
       "temas": [
-        "Integridade no Comércio",
-        "Bênçãos de Deus",
-        "Retidão"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
-        "Deus (YHWH)"
+        "Sacerdote"
       ]
     },
     "37": {
-      "parafrase": "Obedeçam a todos os meus estatutos e a todos os meus decretos. Pratiquem-nos fielmente. Eu sou o Senhor!",
+      "parafrase": "Se, porém, na avaliação do sacerdote a tinha estacionou e nela voltaram a crescer pelos pretos, a lesão está curada; o indivíduo está limpo, e o sacerdote o declarará puro.",
       "referencias": [
-        "Deuteronômio 4:14",
-        "Salmos 119:4"
+        "Levítico 13:31"
       ],
-      "comentario": "Este versículo atua como um resumo e um apelo final para a obediência holística. 'Estatutos' (ḥuqqōth) e 'decretos' (mišpāṭīm) cobrem as leis cerimoniais e civis, respectivamente. A fidelidade a todos eles, sem exceção, é a prova da relação de aliança.",
+      "comentario": "O renascimento de pelos escuros e normais dentro da área afetada era o sinal definitivo de recuperação saudável.",
       "temas": [
-        "Obediência Integral",
-        "Fidelidade à Aliança",
-        "Decretos Divinos"
+        "Cura",
+        "Pureza ritual"
       ],
       "personagens": [
-        "Deus (YHWH)"
+        "Sacerdote"
       ]
     },
     "38": {
-      "parafrase": "Lembra-te disto, ó Israel: Eu sou o Senhor teu Deus, aquele que tirou vocês da escravidão do Egito para serem Meu povo santo. Portanto, guardem cada uma destas minhas estipulações e decretos com o maior cuidado e reverência, como se fossem o tesouro mais valioso que possuem.",
+      "parafrase": "Quando um homem ou uma mulher apresentar manchas brilhantes na pele,",
       "referencias": [
-        "Êxodo 6:6-7",
-        "Deuteronômio 5:6"
+        "Levítico 13:2",
+        "Levítico 13:29"
       ],
-      "comentario": "O versículo 38 estabelece a base da aliança e da autoridade divina. O mandato ('Lembra-te') apela à memória da libertação (Êxodo). O termo hebraico para 'Deus' aqui é YHWH (o Senhor), enfatizando a identidade pessoal de quem está ordenando. A obediência não é um favor a Deus, mas a retribuição pela redenção.",
+      "comentario": "O texto distingue manchas benignas superficiais das doenças graves que geravam exclusão do acampamento.",
       "temas": [
-        "Memória da Aliança",
-        "Autoridade Divina",
-        "Fundamento da Lei"
+        "Pureza ritual",
+        "Diagnóstico sacerdotal"
       ],
-      "personagens": [
-        "Senhor (YHWH)",
-        "Israel"
-      ]
+      "personagens": []
     },
     "39": {
-      "parafrase": "Se porventura, em meio à sua comunidade, algum de vocês empobrecer a ponto de precisar vender a si mesmo ou a um familiar para saldar dívidas, jamais o tratem como um escravo comum. Não os forcem a realizar trabalhos servis e penosos, como se fossem meros escravos estrangeiros.",
+      "parafrase": "o sacerdote fará o exame; se as manchas que surgiram na pele forem esbranquiçadas e opacas, trata-se apenas de uma impigem branca inofensiva que apareceu na pele; a pessoa está pura.",
       "referencias": [
-        "Êxodo 21:2",
-        "Jeremias 34:14"
+        "Levítico 13:6"
       ],
-      "comentario": "Este versículo introduz as leis de misericórdia para com o hebreu endividado. A palavra chave aqui é 'servo' (heb. *'ebed*), que implica uma relação de servidão temporária, distinta da escravidão perpétua de um estrangeiro. A proibição de 'trabalho de escravo' (lit. 'trabalho de servo de cativeiro') visa preservar a dignidade de um irmão de pacto.",
+      "comentario": "Condições benignas de pele (como manchas claras superficiais) eram prontamente diferenciadas para evitar estigmatização injusta.",
       "temas": [
-        "Dignidade Humana",
-        "Servidão por Dívida",
-        "Misericórdia"
+        "Pureza ritual",
+        "Justiça"
       ],
       "personagens": [
-        "O Povo de Israel"
+        "Sacerdote"
       ]
     },
     "40": {
-      "parafrase": "Eles deverão servir vocês apenas como trabalhadores contratados anualmente ou como agregados, em um regime de serviço justo e temporário. A servidão só deve perdurar até que chegue o Ano do Jubileu, ou até que a dívida original seja completamente paga, o que ocorrer primeiro.",
+      "parafrase": "Quando os cabelos de um homem caírem da cabeça, trata-se simplesmente de calvície; ele continua ritualmente puro.",
       "referencias": [
-        "Levítico 25:39-43",
-        "Êxodo 21:1-2"
+        "Levítico 13:41"
       ],
-      "comentario": "Define a duração do serviço temporário. O 'trabalhador contratado' (*sakir*) e o 'agregado' (*tôshab*) são termos que implicam um contrato com prazo definido, em contraste com a servidão permanente. A libertação está ligada ao ciclo de sete anos (Ano Sabático) ou ao Jubileu (Ano do Jubileu), um mecanismo econômico e social para evitar a formação de uma classe empobrecida permanente.",
+      "comentario": "A lei deixa claro que a queda natural de cabelo não tem relação alguma com impureza ritual.",
       "temas": [
-        "Ciclos de Libertação",
-        "Serviço Contratado",
-        "Justiça Econômica"
+        "Pureza ritual",
+        "Discernimento"
       ],
-      "personagens": [
-        "O Empregado Hebreu"
-      ]
+      "personagens": []
     },
     "41": {
-      "parafrase": "Mesmo após a libertação, não o enviem de volta para sua casa de mãos vazias. Vocês devem prover generosamente para que ele possa recomeçar a vida com dignidade e sustento para sua família.",
+      "parafrase": "Da mesma forma, se os cabelos caírem na parte frontal da cabeça, é apenas calvície frontal; ele também está puro.",
       "referencias": [
-        "Deuteronômio 15:13-14",
-        "Êxodo 12:36"
+        "Levítico 13:40"
       ],
-      "comentario": "Este é um mandamento de generosidade obrigatória. O ato de libertar não era suficiente; era preciso garantir a reintegração econômica. Isso reflete a ética do Deus que tirou Israel do Egito dando-lhes bens dos egípcios (saque).",
+      "comentario": "Tanto a calvície posterior quanto a frontal são tratadas como fenômenos naturais sem qualquer implicação cerimonial.",
       "temas": [
-        "Generosidade",
-        "Reintegração Social",
-        "Provimento"
+        "Pureza ritual",
+        "Discernimento"
       ],
-      "personagens": [
-        "O Patrão"
-      ]
+      "personagens": []
     },
     "42": {
-      "parafrase": "Lembrem-se sempre: eles são meus servos, tirados da terra do Egito, e não devem ser tratados como escravos comprados em leilão ou subjugados com tirania.",
+      "parafrase": "Todavia, se na área calva ou na calvície frontal surgir uma ferida branca de tom avermelhado, trata-se de lepra manifestando-se nessa região.",
       "referencias": [
-        "Êxodo 20:2",
-        "Deuteronômio 7:7-8"
+        "Levítico 13:19",
+        "Levítico 13:24"
       ],
-      "comentario": "Reiteração da prerrogativa divina sobre os israelitas. A identidade de 'servo de Deus' é superior e protetora contra a opressão humana. A menção ao Egito reforça a memória da escravidão que eles próprios experimentaram, servindo como um imperativo de empatia.",
+      "comentario": "A ausência de cabelo na região calva não impedia o surgimento de uma lesão genuína de tsaraat, que era reconhecida pela coloração branco-avermelhada.",
       "temas": [
-        "Identidade de Israel",
-        "Empatia",
-        "Anti-Tirania"
+        "Diagnóstico sacerdotal",
+        "Impureza ritual"
       ],
-      "personagens": [
-        "Servo de Deus"
-      ]
+      "personagens": []
     },
     "43": {
-      "parafrase": "Não exerçam domínio sobre eles com dureza ou crueldade. Mantenham o respeito mútuo em todas as suas interações, temendo sempre a presença do seu Deus.",
+      "parafrase": "O sacerdote o examinará; se o inchaço da lesão na calvície posterior ou frontal for branco com nuances avermelhadas, com o mesmo aspecto da lepra na pele do corpo,",
       "referencias": [
-        "Colossenses 4:1",
-        "Tiago 5:4"
+        "Levítico 13:42"
       ],
-      "comentario": "O domínio não deve ser exercido com 'ferocidade' (heb. *be-parkhut*), indicando rigor excessivo ou tirania. O medo de Deus (*Yir'at Elohim*) é o mecanismo de freio contra a opressão e a desumanização do próximo, independentemente da condição social dele.",
+      "comentario": "O sacerdote compara a aparência da lesão no couro cabeludo calvo com os padrões já conhecidos da doença na pele comum.",
       "temas": [
-        "Domínio Responsável",
-        "Temor a Deus",
-        "Respeito Mútuo"
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
-        "O Dominador"
+        "Sacerdote"
       ]
     },
     "44": {
-      "parafrase": "Quanto aos escravos que vocês podem adquirir, estes devem vir de entre as nações vizinhas, aquelas que não fazem parte da aliança de Israel. Aos filhos das pessoas que vivem ao redor de vocês, estes podem ser comprados como propriedade hereditária.",
+      "parafrase": "esse homem tem lepra e está impuro; o sacerdote deverá declará-lo impuro, pois a praga se instalou em sua cabeça.",
       "referencias": [
-        "Gênesis 17:27",
-        "Números 31:28-30"
+        "Levítico 13:11",
+        "2 Crônicas 26:19-20"
       ],
-      "comentario": "Este versículo estabelece uma distinção clara no direito de propriedade de servos baseada na origem étnica/nacional. 'Das nações' (heb. *ha-goyim*) refere-se aos povos não-israelitas. A aquisição de servos entre os vizinhos era permitida sob regras específicas, implicando que a lei de libertação prioritária se aplicava apenas aos hebreus, seus irmãos de pacto.",
+      "comentario": "Em 2 Crônicas 26:19-20, o rei Uzias foi atingido exatamente na testa, sendo imediatamente reconhecido pelos sacerdotes como impuro.",
       "temas": [
-        "Servidão de Estrangeiros",
-        "Distinção de Pacto",
-        "Direito de Propriedade"
+        "Impureza ritual",
+        "Autoridade sacerdotal"
       ],
       "personagens": [
-        "Estrangeiros"
+        "Sacerdote"
       ]
     },
     "45": {
-      "parafrase": "Eles também podem ser herdados pelos seus filhos, tornando-se parte da herança familiar, como se fossem bens adquiridos. Assim, vocês podem usá-los em serviço permanente, pois eles foram conquistados com o seu trabalho e esforço dentro de sua terra.",
+      "parafrase": "A pessoa confirmada com a praga de lepra deverá andar com as roupas rasgadas e os cabelos soltos e desarrumados; cobrirá a região do bigode e gritará: Impuro! Impuro!",
       "referencias": [
-        "Josué 17:13",
-        "Provérbios 22:7"
+        "Levítico 10:6",
+        "Ezequiel 24:17",
+        "Lucas 17:12"
       ],
-      "comentario": "A posse de servos estrangeiros era tratada como parte da herança territorial (*nachalah*). Diferentemente do servo hebreu, o estrangeiro (*zar*) não era coberto pelas leis de libertação anuais/jubilares, sendo considerado propriedade permanente, desde que as leis de tratamento humano fossem observadas.",
+      "comentario": "Os sinais externos lembravam o luto pelos mortos, expressando a gravidade da condição e alertando quem se aproximasse para evitar contaminação ritual involuntária.",
       "temas": [
-        "Herança de Propriedade",
-        "Servidão Perpétua (Estranho)",
-        "Aplicação da Lei"
+        "Impureza ritual",
+        "Luto",
+        "Proteção comunitária"
       ],
-      "personagens": [
-        "Os Filhos"
-      ]
+      "personagens": []
     },
     "46": {
-      "parafrase": "Contudo, lembrem-se: vocês não devem exercer domínio sobre os seus irmãos israelitas com força bruta, mas sim como se estivessem administrando uma propriedade que o Senhor lhes confiou para um tempo determinado.",
+      "parafrase": "Enquanto a praga permanecer nela, continuará impura; por estar impura, viverá isolada, mantendo sua moradia do lado de fora do acampamento.",
       "referencias": [
-        "Gênesis 1:28",
-        "Salmos 24:1"
+        "Números 5:2-3",
+        "Números 12:14-15",
+        "2 Reis 7:3",
+        "2 Crônicas 26:21"
       ],
-      "comentario": "Este versículo serve como um corretivo parental à tentação de aplicar a regra do versículo 44 (servidão perpétua) aos irmãos. Tudo o que Israel possui, inclusive pessoas e terra, pertence primariamente a Deus. A administração (heb. *'avad*) é temporária e deve ser feita com responsabilidade perante o verdadeiro Dono.",
+      "comentario": "O afastamento para fora do arraial preservava a santidade do acampamento onde habitava o tabernáculo do SENHOR, até que o enfermo fosse curado e purificado conforme o capítulo 14.",
       "temas": [
-        "Mordomia Divina",
-        "Administração da Terra",
-        "Liderança Responsável"
+        "Isolamento",
+        "Santidade do acampamento",
+        "Impureza ritual"
       ],
-      "personagens": [
-        "Israelitas"
-      ]
+      "personagens": []
     },
     "47": {
-      "parafrase": "Se um estrangeiro que vive entre vocês se tornar tão próspero que possa comprar um servo, ou se um vizinho estrangeiro que ali reside se vender a ele por causa da pobreza, o israelita que o adquiriu deve tratá-lo com respeito, como se fosse um de seus próprios trabalhadores contratados.",
+      "parafrase": "Também quando surgir uma praga de lepra em alguma peça de roupa, seja feita de lã ou de linho,",
       "referencias": [
-        "Deuteronômio 29:11",
-        "Mateus 25:40"
+        "Levítico 14:34",
+        "Judas 1:23"
       ],
-      "comentario": "A lei mostra flexibilidade. Se um estrangeiro se torna economicamente capaz, ele pode comprar servos; se ele cai na pobreza, pode vender-se. Nestas circunstâncias, ele recebe o mesmo tratamento de dignidade e temporariedade que um israelita pobre (como nos vv. 39-40), indicando que o princípio da dignidade humana prevalece sobre a origem.",
+      "comentario": "O termo tsaraat aplica-se igualmente a fungos, mofos ou bolores destrutivos que atacavam tecidos e artigos de couro, exigindo inspeção análoga à da pele.",
       "temas": [
-        "Inclusão Social",
-        "Dignidade Universal",
-        "Regras de Aquisição"
+        "Pureza ritual",
+        "Cuidado material"
       ],
-      "personagens": [
-        "Estrangeiro Próspero",
-        "Vizinho"
-      ]
+      "personagens": []
     },
     "48": {
-      "parafrase": "Mesmo sendo comprado, ele terá o direito de ser resgatado por um de seus parentes, ou por ele mesmo, se conseguir juntar o dinheiro necessário para pagar o preço de sua compra, mais os anos de serviço que faltavam para o Jubileu, como se fosse um contrato de aluguel pago antecipadamente.",
+      "parafrase": "quer apareça nos fios longitudinais ou nos fios transversais do linho ou da lã, quer em couro ou em qualquer objeto confeccionado de couro,",
       "referencias": [
-        "Rute 3:12-13",
-        "Gênesis 48:5"
+        "Levítico 13:52",
+        "Levítico 13:59"
       ],
-      "comentario": "O direito de resgate (*go'el*) é estendido ao servo estrangeiro comprado sob as condições de vulnerabilidade (v. 47). O preço de resgate deve ser calculado com base no valor do serviço restante até o ano de Jubileu, um conceito de 'remissão proporcional' (custo do tempo restante). Isso garante que a escravidão não seja eterna, mesmo para não-israelitas em situações específicas.",
+      "comentario": "A expressão abrange toda a estrutura do tecido (urdidura e trama) e qualquer artefato de pele animal usado no cotidiano do acampamento.",
       "temas": [
-        "Direito de Resgate (Go'el)",
-        "Remissão Proporcional",
-        "Economia da Redenção"
+        "Pureza ritual",
+        "Vida cotidiana"
       ],
-      "personagens": [
-        "O Resgatador"
-      ]
+      "personagens": []
     },
     "49": {
-      "parafrase": "Se o resgate não acontecer até que o tempo termine naturalmente, ele e seus filhos, que nasceram durante o serviço, serão libertos no Ano do Jubileu, voltando à sua liberdade plena.",
+      "parafrase": "se a mancha apresentar tonalidade esverdeada ou avermelhada na veste, no couro, na urdidura, na trama ou em qualquer artigo de couro, é praga de lepra e deverá ser levada ao exame do sacerdote.",
       "referencias": [
-        "Levítico 25:10",
-        "Isaías 61:1"
+        "Levítico 14:37"
       ],
-      "comentario": "Confirma a libertação automática no Jubileu para todos os que estavam em servidão temporária (seja por dívida ou por venda na pobreza, conforme v. 47). O Jubileu é a restauração total, o 'ano de liberdade' que apaga as marcas da dívida e da servidão.",
+      "comentario": "As cores esverdeada e avermelhada são típicas de colônias de fungos e bolores que deterioram fibras naturais e couros em ambientes úmidos.",
       "temas": [
-        "Jubileu",
-        "Restituição Total",
-        "Liberdade Incondicional"
+        "Diagnóstico sacerdotal",
+        "Pureza ritual"
       ],
       "personagens": [
-        "Os Filhos do Servo"
+        "Sacerdote"
       ]
     },
     "50": {
-      "parafrase": "Pois, afinal de contas, todos eles são meus servos, que tirei do Egito. Eles não devem ser tratados como escravos brutais, mas sim com a dignidade devida a quem pertence ao Senhor.",
+      "parafrase": "O sacerdote avaliará a mancha e deixará o objeto atingido guardado em isolamento durante sete dias.",
       "referencias": [
-        "Romanos 6:22",
-        "Apocalipse 5:9"
+        "Levítico 13:4"
       ],
-      "comentario": "Conclusão teológica do bloco. A razão final para a misericórdia e as regras de libertação é a origem comum de todos os servos: a libertação do Egito. Este ato fundacional de YHWH estabelece um padrão universal de tratamento humano para todos os que estão sob Seu cuidado, independentemente de sua situação contratual imediata.",
+      "comentario": "O mesmo princípio de quarentena de sete dias aplicado às pessoas é usado para verificar se o bolor está em crescimento ativo.",
       "temas": [
-        "Origem Comum (Egito)",
-        "Santidade no Relacionamento",
-        "Dignidade Final"
+        "Quarentena",
+        "Prudência"
       ],
       "personagens": [
-        "Servo de Deus (Universal)"
+        "Sacerdote"
       ]
     },
     "51": {
-      "parafrase": "Quando vocês, após entrarem na terra prometida e a conquistarem, designarem partes dela como herança para as tribos de Israel, haverá momentos em que vocês precisarão separar uma porção especial para Deus, um dízimo do dízimo, se preferir. Este pedaço consagrado, tomado da terra que já é de vocês, deve ser dedicado ao Senhor, pois a terra pertence primariamente a Ele.",
+      "parafrase": "No sétimo dia, ele examinará a mancha; se ela tiver se alastrado na roupa, na urdidura, na trama ou no couro — qualquer que seja o uso do objeto —, trata-se de lepra corrosiva e o item está impuro.",
       "referencias": [
-        "Gênesis 17:8",
-        "Números 34:13"
+        "Levítico 13:52"
       ],
-      "comentario": "Este versículo estabelece o princípio da 'oferta da terra' (truma), uma porção consagrada que deve ser separada da herança territorial. O termo hebraico para 'oferta' é 'terumah' (תְּרוּמָה), que significa algo 'elevado' ou 'separado' para Deus. É uma confirmação da soberania divina sobre a posse final da terra de Canaã, mesmo após a conquista israelita.",
+      "comentario": "A propagação da mancha em uma semana demonstrava que o agente contaminante estava ativo e destruindo o material.",
       "temas": [
-        "Soberania de Deus",
-        "Consagração da Terra",
-        "Primeiras Ofertas"
+        "Impureza ritual",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
-        "Israelitas"
+        "Sacerdote"
       ]
     },
     "52": {
-      "parafrase": "Desta porção sagrada que vocês separarem para Deus, vocês deverão separar um pedaço específico do produto do solo e das árvores frutíferas para ser destinado ao uso do sacerdócio, os levitas. Esta parte é a porção reservada aos descendentes de Arão, pois eles não receberam terras como as outras tribos, e sua subsistência depende dos proventos dedicados ao Templo.",
+      "parafrase": "Por essa razão, a peça contaminada deverá ser destruída no fogo — seja a urdidura, a trama, de lã ou de linho, ou qualquer objeto de couro onde estiver a praga —, pois é lepra maligna e precisa ser queimada por completo.",
       "referencias": [
-        "Números 18:24",
-        "Deuteronômio 18:2"
+        "Levítico 13:55",
+        "Levítico 13:57"
       ],
-      "comentario": "Aqui, a 'oferta da terra' (Levítico 27:10, 12) é especificada como o meio de sustento para os levitas e sacerdotes. Diferente dos dízimos gerais (Levítico 27:30), esta é uma 'oferta da oferta' (dízimo do dízimo), garantindo a manutenção da classe sacerdotal que servia no Tabernáculo/Templo.",
+      "comentario": "A incineração total impedia que o fungo destrutivo se espalhasse para outras vestes e bens no acampamento.",
       "temas": [
-        "Sustento do Sacerdócio",
-        "Distribuição de Bens",
-        "Dízimo"
-      ],
-      "personagens": [
-        "Sacerdotes",
-        "Levitas"
-      ]
-    },
-    "53": {
-      "parafrase": "Em troca desta porção que será dada ao serviço do Senhor, o povo de Israel não poderá resgatar ou trocar esta parte da terra consagrada. Se tentarem fazer uma permuta, trocando o que foi separado por algo comum, o item oferecido originalmente (a terra ou seu produto) será considerado santificado irrevogavelmente, perdendo seu valor de troca.",
-      "referencias": [
-        "Mateus 23:19",
-        "Ezequiel 48:14"
-      ],
-      "comentario": "A terra consagrada (terumah) não poderia ser 'redimida' ou trocada por dinheiro ou outra terra, diferentemente de algumas outras ofertas (Levítico 27:1-27). A santidade imposta a esta porção era absoluta. O conceito de santificação em Levítico implica uma separação que não pode ser desfeita por transação humana, exceto sob condições específicas e raras, indicando a pureza do que pertence a Deus.",
-      "temas": [
-        "Imutabilidade da Santidade",
-        "Redenção",
-        "Propriedade Divina"
+        "Purificação",
+        "Proteção comunitária"
       ],
       "personagens": []
     },
-    "54": {
-      "parafrase": "O produto que for colhido desta porção especial, separada para o santuário, deverá ser consumido pelos sacerdotes e suas famílias. Eles deverão comê-lo nos lugares santos designados para o culto, pois é o sustento que lhes é devido pela dedicação ao serviço do Senhor.",
+    "53": {
+      "parafrase": "Se, porém, ao examinar o objeto, o sacerdote constatar que a mancha não se espalhou na roupa, na urdidura, na trama nem no artigo de couro,",
       "referencias": [
-        "Números 18:31",
-        "1 Coríntios 9:13"
+        "Levítico 13:50"
       ],
-      "comentario": "Este versículo detalha o destino do produto da 'oferta da oferta'. A permissão para comer essa porção nos 'lugares santos' (o pátio do Tabernáculo/Templo) reforça a ideia de que o consumo desses bens sagrados era um ato litúrgico, uma parte integral do serviço levítico. Era um privilégio, mas também uma responsabilidade de comer o que era santo.",
+      "comentario": "Quando não havia avanço da mancha, a lei preservava o patrimônio do israelita, buscando recuperá-lo mediante lavagem.",
       "temas": [
-        "Alimentação Sacra",
-        "Dever Sacerdotal",
-        "Adoração"
+        "Prudência",
+        "Diagnóstico sacerdotal"
       ],
       "personagens": [
-        "Sacerdotes"
+        "Sacerdote"
+      ]
+    },
+    "54": {
+      "parafrase": "ordenará que se lave a peça afetada e a manterá isolada por mais sete dias.",
+      "referencias": [
+        "Levítico 13:5"
+      ],
+      "comentario": "A lavagem acompanhada de um segundo período de sete dias testava se a mancha era superficial e removível ou profundamente enraizada.",
+      "temas": [
+        "Purificação",
+        "Quarentena"
+      ],
+      "personagens": [
+        "Sacerdote"
       ]
     },
     "55": {
-      "parafrase": "Ao fazerem estas separações de terras e produtos, vocês deverão sempre se lembrar de que Eu sou o Senhor, seu Deus, Aquele que os tirou da terra do Egito para lhes dar esta nova terra. O cumprimento rigoroso destes estatutos é uma resposta de gratidão à Minha fidelidade.",
+      "parafrase": "Depois de lavada a peça, o sacerdote tornará a examiná-la; se a mancha não tiver mudado de cor, mesmo sem ter se espalhado, o objeto está impuro e deverá ser queimado no fogo, pois é praga corrosiva, quer esteja do lado avesso ou do lado direito.",
       "referencias": [
-        "Êxodo 20:2",
-        "Deuteronômio 5:15"
+        "Levítico 13:52",
+        "Levítico 13:57"
       ],
-      "comentario": "Este versículo serve como a base teológica para todos os estatutos subsequentes de Levítico: o relacionamento de Aliança. A lembrança do Êxodo ('Eu sou o Senhor que os tirou do Egito') é o argumento central para a obediência, transformando a lei de um mero regulamento em um ato de resposta ao amor redentor de Deus.",
+      "comentario": "A persistência da cor original após a lavagem mostrava que o bolor havia penetrado permanentemente as fibras, exigindo a destruição do item.",
       "temas": [
-        "Memória do Êxodo",
-        "Obediência por Gratidão",
-        "Fundamento da Lei"
+        "Impureza ritual",
+        "Purificação"
       ],
       "personagens": [
-        "Deus (O Senhor)"
+        "Sacerdote"
       ]
     },
     "56": {
-      "parafrase": "A santidade que vocês aplicarem aos produtos da terra deve ser a mesma que aplicam às suas vidas. Não cometam práticas abomináveis ou ímpias que contaminem a terra ou a vossa comunhão Comigo. Caso contrário, vocês serão expulsos desta terra que lhes dei, pois a impureza destrói a relação de posse.",
+      "parafrase": "Mas se o sacerdote examinar a mancha e notar que ela desbotou após a lavagem, ele cortará e removerá a parte manchada da roupa, do couro, da urdidura ou da trama.",
       "referencias": [
-        "Levítico 18:24-28",
-        "Apocalipse 21:27"
+        "Levítico 13:54"
       ],
-      "comentario": "O mandamento 'Não façam coisas detestáveis' (termo hebraico 'to'evah', que significa práticas repugnantes, geralmente relacionadas à idolatria ou imoralidade sexual) conecta a pureza ritual (o dízimo) com a pureza ética/moral. A terra, sendo um dom de Deus, exige um padrão de vida correspondente. A desobediência acarreta o risco de exílio, o oposto da promessa da posse.",
+      "comentario": "A remoção localizada do trecho afetado permitia salvar o restante da vestimenta ou do artefato de couro.",
       "temas": [
-        "Pureza Ética e Ritual",
-        "Práticas Abomináveis",
-        "Consequências do Pecado"
+        "Prudência",
+        "Restauração"
       ],
-      "personagens": []
+      "personagens": [
+        "Sacerdote"
+      ]
     },
     "57": {
-      "parafrase": "E por fim, vocês deverão considerar como coisas profanas e sem valor tudo aquilo que for dedicado aos seus falsos deuses, aos ídolos que vocês criarem. Nenhuma oferta, seja de animais ou de bens, feita a essas imagens de madeira ou pedra, poderá ser oferecida a Mim, o Deus verdadeiro.",
+      "parafrase": "Contudo, se a praga voltar a manifestar-se na roupa, na urdidura, na trama ou em qualquer objeto de couro, é sinal de que a praga está se propagando; você queimará no fogo tudo o que estiver contaminado.",
       "referencias": [
-        "Êxodo 23:13",
-        "Deuteronômio 12:30-31"
+        "Levítico 13:52",
+        "Levítico 13:55"
       ],
-      "comentario": "Este é um mandamento severo contra o sincretismo e a idolatria. Qualquer item que tenha sido santificado ou oferecido a um ídolo ('ídolos de vocês' ou 'deuses falsos') é considerado 'profano' (o oposto de 'kadosh' - santo) e contaminado. Tais bens não podem ser 'redimidos' ou trazidos para o serviço de Yahweh, pois a devoção a ídolos é o oposto da santidade que Ele exige.",
+      "comentario": "O retorno da mancha após o recorte provava que toda a peça estava comprometida, não restando alternativa senão o fogo.",
       "temas": [
-        "Rejeição à Idolatria",
-        "Contaminação Ritual",
-        "Monoteísmo Exclusivo"
+        "Impureza ritual",
+        "Proteção comunitária"
       ],
       "personagens": []
     },
     "58": {
-      "parafrase": "Se alguém contaminado com a sarna (ou qualquer impureza da pele) tocar em qualquer utensílio de madeira, ou em qualquer objeto feito de couro, ou mesmo em qualquer recipiente que precise ser usado diariamente, esse objeto se tornará imediatamente impuro. E, por causa dessa impureza, o objeto contaminado deverá ser destruído pelo fogo, pois não há como limpá-lo; ele deve ser queimado.",
+      "parafrase": "Por outro lado, se a mancha desaparecer completamente da roupa, da urdidura, da trama ou de qualquer artigo de couro depois de lavado, a peça será lavada uma segunda vez e estará ritualmente limpa.",
       "referencias": [
-        "Levítico 11:32",
-        "Levítico 15:12",
-        "Números 31:22"
+        "Levítico 13:6",
+        "Levítico 13:34"
       ],
-      "comentario": "Este versículo detalha a estrita lei de impureza cerimonial (tum'ah) para objetos. A impureza transmitida pela sarna (tsara'ath, que muitas vezes é traduzida como lepra, mas que abrange várias doenças de pele) era altamente contagiosa no sentido ritualístico. O fator crucial aqui é a natureza do material: madeira (que é porosa) e couro (usado para recipientes, como odres). Diferentemente de utensílios de metal ou barro cozido (mencionado em versículos anteriores), que poderiam ser purificados, objetos porosos como madeira e couro, uma vez tocados pelo impuro, absorviam a contaminação de maneira irremediável. A sentença é a destruição pelo fogo, indicando que a impureza é tão profunda que apenas a aniquilação total do objeto pode conter sua 'propagação' ritual.",
+      "comentario": "A segunda lavagem funcionava como rito final de purificação, liberando o objeto para o uso cotidiano sem restrições.",
       "temas": [
-        "Pureza Ritual",
-        "Contágio Cerimonial",
-        "Destruição de Bens Impuros"
+        "Purificação",
+        "Restauração"
       ],
-      "personagens": [
-        "Nenhum especificado"
-      ]
+      "personagens": []
     },
     "59": {
-      "parafrase": "Esta mesma regra de aniquilação aplica-se a qualquer recipiente feito de couro que tenha sido tocado pela pessoa que carrega a impureza. Se este item de couro for usado para conter líquidos ou qualquer outra coisa, ele precisa ser imediatamente levado para o fogo e consumido, pois a contaminação aderiu a ele de forma permanente e não pode ser removida por imersão ou limpeza comum.",
+      "parafrase": "Essa é a legislação relativa à praga de lepra em vestimentas de lã ou de linho, na urdidura ou na trama, e em qualquer artigo feito de couro, para que sejam declarados puros ou impuros.",
       "referencias": [
-        "Levítico 6:28",
-        "Números 19:15"
+        "Levítico 11:46",
+        "Levítico 12:7",
+        "Levítico 14:54-57"
       ],
-      "comentario": "O versículo 59 reforça e especifica o tipo de objeto de couro que está sob a sentença de destruição, focando especificamente em recipientes. Na cultura antiga, recipientes de couro eram comuns para armazenar líquidos (água, azeite, vinho). A ênfase na destruição pelo fogo (Hebraico: 'u-bi'er oto ba'esh') sublinha a severidade da lei para objetos que poderiam ser facilmente introduzidos no convívio diário, garantindo que a contaminação não se espalhasse inadvertidamente para pessoas ou materiais puros. É uma medida extrema de santidade preventiva.",
+      "comentario": "O versículo de encerramento resume toda a seção sobre vestes e couros, preparando o terreno para os rituais de purificação do capítulo 14.",
       "temas": [
-        "Santidade",
-        "Itens de Uso Doméstico",
-        "Sanções Rituais"
+        "Legislação sacerdotal",
+        "Pureza ritual"
       ],
-      "personagens": [
-        "Nenhum especificado"
-      ]
+      "personagens": []
     }
   }
 }
